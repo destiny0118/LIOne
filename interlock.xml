@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Interlock xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Action do="DO_HV_Enable" value="true" tip="HV Enable open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_CG_PM" value="true" tip="CG PM open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_GasBox_Diff_SW" value="true" tip="DI_GasBox_Diff_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_GasBox_Door_SW" value="true" tip="DI_GasBox_Door_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_House_Cover_SW" value="true" tip="DI_House_Cover_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Scrubber_Alarm" value="true" tip="DI_Scrubber_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_DP_Alarm" value="false" tip="DI_DP_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Vent_or_MFC_Verify_Mode" value="true" tip="DI_Vent_or_MFC_Verify_Mode fails condition check" tip.zh-CN="" tip.en-US="" group="0"/>
+    <Limit di="DI_CHG_VAC" value="true" tip="DI_CHG_VAC fails condition check" tip.zh-CN="" tip.en-US="" group="0"/>
+    <Limit di="DI_Vent_or_MFC_Verify_Mode" value="true" tip="DI_Vent_or_MFC_Verify_Mode fails condition check" tip.zh-CN="" tip.en-US="" group="1"/>
+    <Limit di="DI_SFV_Closed" value="false" tip="DI_SFV_Closed fails condition check" tip.zh-CN="" tip.en-US="" group="1"/>
+  </Action>
+  <Action do="DO_EG_PM" value="true" tip="EG PM open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_GasBox_Diff_SW" value="true" tip="DI_GasBox_Diff_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_GasBox_Door_SW" value="true" tip="DI_GasBox_Door_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_House_Cover_SW" value="true" tip="DI_House_Cover_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Scrubber_Alarm" value="true" tip="DI_Scrubber_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_DP_Alarm" value="false" tip="DI_DP_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Vent_or_MFC_Verify_Mode" value="true" tip="DI_Vent_or_MFC_Verify_Mode fails condition check" tip.zh-CN="" tip.en-US="" group="0"/>
+    <Limit di="DI_CHG_VAC" value="true" tip="DI_CHG_VAC fails condition check" tip.zh-CN="" tip.en-US="" group="0"/>
+    <Limit di="DI_Vent_or_MFC_Verify_Mode" value="true" tip="DI_Vent_or_MFC_Verify_Mode fails condition check" tip.zh-CN="" tip.en-US="" group="1"/>
+    <Limit di="DI_SFV_Closed" value="false" tip="DI_SFV_Closed fails condition check" tip.zh-CN="" tip.en-US="" group="1"/>
+  </Action>
+  <Action do="DO_Tuning_PM" value="true" tip="Tuning PM open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_GasBox_Diff_SW" value="true" tip="DI_GasBox_Diff_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_GasBox_Door_SW" value="true" tip="DI_GasBox_Door_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_House_Cover_SW" value="true" tip="DI_House_Cover_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Scrubber_Alarm" value="true" tip="DI_Scrubber_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_DP_Alarm" value="false" tip="DI_DP_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Vent_or_MFC_Verify_Mode" value="true" tip="DI_Vent_or_MFC_Verify_Mode fails condition check" tip.zh-CN="" tip.en-US="" group="0"/>
+    <Limit di="DI_CHG_VAC" value="true" tip="DI_CHG_VAC fails condition check" tip.zh-CN="" tip.en-US="" group="0"/>
+    <Limit di="DI_Vent_or_MFC_Verify_Mode" value="true" tip="DI_Vent_or_MFC_Verify_Mode fails condition check" tip.zh-CN="" tip.en-US="" group="1"/>
+    <Limit di="DI_SFV_Closed" value="false" tip="DI_SFV_Closed fails condition check" tip.zh-CN="" tip.en-US="" group="1"/>
+  </Action>
+  <Action do="DO_ISO_0.1Torr" value="true" tip="ISO 0.1Torr open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_CHG_VAC" value="true" tip="DI_CHG_VAC fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_TBV_TMP" value="true" tip="TBV TMP open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_FRV_Close" value="true" tip="DI_FRV_Close fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_FLG_VAC" value="true" tip="DI_FLG_VAC fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_RP_Start_Status" value="true" tip="DI_RP_Start_Status fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_DP_Alarm" value="false" tip="DI_DP_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_SRV_PM" value="true" tip="SRV PM open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_FRV_Close" value="true" tip="DI_FRV_Close fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_TBV_Close" value="true" tip="DI_TBV_Close fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_RP_Start_Status" value="true" tip="DI_RP_Start_Status fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_DP_Alarm" value="false" tip="DI_DP_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_FRV_PM" value="true" tip="FRV PM open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_TBV_Close" value="true" tip="DI_TBV_Close fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_FLG_VAC" value="true" tip="DI_FLG_VAC fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_RP_Start_Status" value="true" tip="DI_RP_Start_Status fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_SRV_PM" value="false" tip="DI_SRV_PM fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_DP_Alarm" value="false" tip="DI_DP_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Purge_TMP" value="true" tip="Purge TMP open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_TBV_Open" value="true" tip="DI_TBV_Open fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_FLG_VAC" value="true" tip="DI_FLG_VAC fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_DP_Alarm" value="false" tip="DI_DP_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Source_Gen_En_Intlk" value="true" tip="Source Gen En Intlk open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_2MHz_VDC" value="true" tip="DI_2MHz_VDC fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="SourceGenOnline" value="true" tip="SourceGenOnline fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Window_Fan_is_On" value="true" tip="DI_Window_Fan_is_On fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_13.56MHz_VDC" value="true" tip="DI_13.56MHz_VDC fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Source_Match_ITL" value="true" tip="DI_Source_Match_ITL fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_House_Cover_SW" value="true" tip="DI_House_Cover_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_CHG_VAC" value="true" tip="DI_CHG_VAC fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PC_Online" value="true" tip="DI_PC_Online fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_DP_Alarm" value="false" tip="DI_DP_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Bias_Gen_En_Intlk" value="true" tip="Bias Gen En Intlk open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_2MHz_VDC" value="true" tip="DI_2MHz_VDC fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="BiasGenOnline" value="true" tip="BiasGenOnline fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_13.56MHz_VDC" value="true" tip="DI_13.56MHz_VDC fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Bias_Dual_Match_ITL" value="true" tip="DI_Bias_Dual_Match_ITL fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_House_Cover_SW" value="true" tip="DI_House_Cover_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_CHG_VAC" value="true" tip="DI_CHG_VAC fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PC_Online" value="true" tip="DI_PC_Online fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_DP_Alarm" value="false" tip="DI_DP_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_TP_Start_En" value="true" tip="TP Start En open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_TBV_Open" value="true" tip="DI_TBV_Open fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Chamber_PCW_SITL" value="true" tip="DI_Chamber_PCW_SITL fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_RP_Start_Status" value="true" tip="DI_RP_Start_Status fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_DP_Alarm" value="false" tip="DI_DP_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_APC_Open_En" value="true" tip="APC Open En open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_FRV_Close" value="true" tip="DI_FRV_Close fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_CHG_VAC" value="true" tip="DI_CHG_VAC fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_TP_Speed" value="true" tip="DI_TP_Speed fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_TP_Alarm" value="true" tip="DI_TP_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_TBV_Open" value="true" tip="DI_TBV_Open fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_FLG_VAC" value="true" tip="DI_FLG_VAC fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_DP_Alarm" value="false" tip="DI_DP_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_ATM_SW" value="false" tip="DI_ATM_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_SRV_PM" value="false" tip="DI_SRV_PM fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_FV0010" value="false" tip="DI_FV0010 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_FV0011" value="false" tip="DI_FV0011 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Gasline_Heater_En" value="true" tip="Gasline Heater En open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_GB_Heater_Line1_Limit" value="true" tip="DI_GB_Heater_Line1_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_GB_Heater_Line2_Limit" value="true" tip="DI_GB_Heater_Line2_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_GB_Heater_Line3_Limit" value="true" tip="DI_GB_Heater_Line3_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Foreline_Heater_En" value="true" tip="Foreline Heater En open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_Foreline_Heater1_Limit_Alarm" value="true" tip="DI_Foreline_Heater1_Limit_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Foreline_Heater2_Limit_Alarm" value="true" tip="DI_Foreline_Heater2_Limit_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Foreline_Heater3_Limit_Alarm" value="true" tip="DI_Foreline_Heater3_Limit_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Gauge_Heater_1_PM_Limit" value="true" tip="DI_Gauge_Heater_1_PM_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Gauge_Heater_2_PM_Limit" value="true" tip="DI_Gauge_Heater_2_PM_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Facility_Heat_En" value="true" tip="Facility Heat En open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_CHG_VAC" value="true" tip="DI_CHG_VAC fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Facility_Heater_Control_Limit" value="true" tip="DI_Facility_Heater_Control_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Facility_Heater_Monitor_Limit" value="true" tip="DI_Facility_Heater_Monitor_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Focus_Ring_Heater_Control_Limit" value="true" tip="DI_Focus_Ring_Heater_Control_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Focus_Ring_Heater_Monitor_Limit" value="true" tip="DI_Focus_Ring_Heater_Monitor_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_ATM_SW" value="false" tip="DI_ATM_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Chamber_Heat_En" value="true" tip="Chamber Heat En open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_Chamber_Wall_Heater_L_Control_Limit" value="true" tip="DI_Chamber_Wall_Heater_L_Control_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Chamber_Wall_Heater_L_Monitor_Limit" value="true" tip="DI_Chamber_Wall_Heater_L_Monitor_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_House_Cover_SW" value="true" tip="DI_House_Cover_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_CHG_VAC" value="true" tip="DI_CHG_VAC fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Upper_Linner_Heater_Control_Limit" value="true" tip="DI_Upper_Linner_Heater_Control_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Upper_Linner_Heater_Monitor_Limit" value="true" tip="DI_Upper_Linner_Heater_Monitor_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Chamber_Wall_Heater_R_Control_Limit" value="true" tip="DI_Chamber_Wall_Heater_R_Control_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Chamber_Wall_Heater_R_Monitor_Limit" value="true" tip="DI_Chamber_Wall_Heater_R_Monitor_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_ATM_SW" value="false" tip="DI_ATM_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_ESC_Heat_En" value="true" tip="ESC Heat En open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="Chiller_Flow_ok" value="true" tip="Chiller_Flow_ok fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_ATM_SW" value="false" tip="DI_ATM_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Window_Heat_En" value="true" tip="Window Heat En open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_Window_3Zone_Heater_Current_Monitor_Limit" value="true" tip="DI_Window_3Zone_Heater_Current_Monitor_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Window_4Zone_Heater_Current_Monitor_Limit" value="true" tip="DI_Window_4Zone_Heater_Current_Monitor_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Window_Control_Limit" value="true" tip="DI_Window_Control_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Window_Monitor_1_Limit" value="true" tip="DI_Window_Monitor_1_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Window_Monitor_2_Limit" value="true" tip="DI_Window_Monitor_2_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Window_Monitor_3_Limit" value="true" tip="DI_Window_Monitor_3_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_House_Cover_SW" value="true" tip="DI_House_Cover_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Window_Heater_Rate_Alarm" value="true" tip="DI_Window_Heater_Rate_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Window_Edge_Center_Diff_Alarm" value="true" tip="DI_Window_Edge_Center_Diff_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Window_Edge_Upper_Linner_Diff__Alarm" value="true" tip="DI_Window_Edge_Upper_Linner_Diff__Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Window_1Zone_Heater_Current_Monitor_Limit" value="true" tip="DI_Window_1Zone_Heater_Current_Monitor_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Window_2Zone_Heater_Current_Monitor_Limit" value="true" tip="DI_Window_2Zone_Heater_Current_Monitor_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_ATM_SW" value="false" tip="DI_ATM_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_LDS_Heat_En" value="true" tip="LDS Heat En open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_LDS_Foreline_Heater_1（Inside)_Limit" value="true" tip="DI_LDS_Foreline_Heater_1（Inside)_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_LDS_Foreline_Heater_2（Inside)_Limit" value="true" tip="DI_LDS_Foreline_Heater_2（Inside)_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_LDS_Foreline_Heater_3（Inside)_Limit" value="true" tip="DI_LDS_Foreline_Heater_3（Inside)_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_LDS_Foreline_Heater_1（Outboard)_Limit" value="true" tip="DI_LDS_Foreline_Heater_1（Outboard)_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_LDS_Foreline_Heater_2（Outboard)_Limit" value="true" tip="DI_LDS_Foreline_Heater_2（Outboard)_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_LDS_Foreline_Heater_3（Outboard)_Limit" value="true" tip="DI_LDS_Foreline_Heater_3（Outboard)_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_LDS_MV_Vapo_Heater_Ctrl_TC_Limit" value="true" tip="DI_LDS_MV_Vapo_Heater_Ctrl_TC_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_LDS_MV_MDIn_Heater_Ctrl_TC_Limit" value="true" tip="DI_LDS_MV_MDIn_Heater_Ctrl_TC_Limit fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Hoist_En" value="true" tip="Hoist En open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_ATM_SW" value="true" tip="DI_ATM_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_EMO" value="true" tip="DI_EMO fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_LDS_Line_Heater_Enable" value="true" tip="LDS Line Heater Enable open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_EMO" value="true" tip="DI_EMO fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_LDS_Heat_En" value="true" tip="DI_LDS_Heat_En fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Window_Heater_Enable" value="true" tip="Window Heater Enable open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_EMO" value="true" tip="DI_EMO fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Window_Heat_En" value="true" tip="DI_Window_Heat_En fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Facility_Heater_Enable" value="true" tip="Facility Heater Enable open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_EMO" value="true" tip="DI_EMO fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Facility_Heater_En" value="true" tip="DI_Facility_Heater_En fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Chamber_Heater_Enable" value="true" tip="Chamber Heater Enable open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_EMO" value="true" tip="DI_EMO fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Chamber_Heat_En" value="true" tip="DI_Chamber_Heat_En fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_ESC_Heater_Enable" value="true" tip="ESC Heater Enable open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_EMO" value="true" tip="DI_EMO fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_ESC_Limit(OmronPLC)" value="true" tip="DI_ESC_Limit(OmronPLC) fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_ESC_Heat_En" value="true" tip="DI_ESC_Heat_En fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Chamber_PCW_Enable" value="true" tip="Chamber PCW Enable open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_EMO" value="true" tip="DI_EMO fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Chamber_Water_Leak" value="true" tip="DI_Chamber_Water_Leak fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_LDS_Solenoid_Enable" value="true" tip="LDS Solenoid Enable open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_EMO" value="true" tip="DI_EMO fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Scrubber_Alarm" value="true" tip="DI_Scrubber_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Facility_Flammable_Gas_Leak" value="true" tip="DI_Facility_Flammable_Gas_Leak fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_CDA" value="true" tip="DI_PM_CDA fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_GasBox_Solenoid_Enable" value="true" tip="GasBox Solenoid Enable open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_EMO" value="true" tip="DI_EMO fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Scrubber_Alarm" value="true" tip="DI_Scrubber_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Facility_Flammable_Gas_Leak" value="true" tip="DI_Facility_Flammable_Gas_Leak fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_CDA" value="true" tip="DI_PM_CDA fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Source_RF_Enable" value="true" tip="Source RF Enable open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_EMO" value="true" tip="DI_EMO fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Scrubber_Alarm" value="true" tip="DI_Scrubber_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Facility_Flammable_Gas_Leak" value="true" tip="DI_Facility_Flammable_Gas_Leak fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_SourceRF1_Water_SW" value="true" tip="DI_SourceRF1_Water_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Bias_RF_Enable" value="true" tip="Bias RF Enable open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_EMO" value="true" tip="DI_EMO fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover1" value="true" tip="DI_PM_Cover1 fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Scrubber_Alarm" value="true" tip="DI_Scrubber_Alarm fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Facility_Flammable_Gas_Leak" value="true" tip="DI_Facility_Flammable_Gas_Leak fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_BiasRF1_Water_SW" value="true" tip="DI_BiasRF1_Water_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_BiasRF2_Water_SW" value="true" tip="DI_BiasRF2_Water_SW fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_PM_Cover2" value="false" tip="DI_PM_Cover2 fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Foreline&amp;Gauge_Heater_Enable" value="true" tip="Foreline&amp;Gauge Heater Enable open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_EMO" value="true" tip="DI_EMO fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Foreline_Heater_En" value="true" tip="DI_Foreline_Heater_En fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+  <Action do="DO_Gas_BOX_Heater_Enable" value="true" tip="Gas BOX Heater Enable open failed" tip.zh-CN="" tip.en-US="">
+    <Limit di="DI_EMO" value="true" tip="DI_EMO fails condition check" tip.zh-CN="" tip.en-US=""/>
+    <Limit di="DI_Gasline_Heat_En" value="true" tip="DI_Gasline_Heat_En fails condition check" tip.zh-CN="" tip.en-US=""/>
+  </Action>
+</Interlock>

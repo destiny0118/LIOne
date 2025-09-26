@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DeviceModelDefine ModelType="Cluster">
+  <LI_IOValves Assembly="MECF.Framework.RT.EquipmentLibrary" ClassType="LIFramework.EquipmentLibrary.Unit.LI_IOValve">
+    <LI_IOValve ID="W8A_LA" Module="PM" Display="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOOpen="DO_W8A_LA" DICloseSensor="" DIOpenSensor=""/>
+    <LI_IOValve ID="W8B_LA" Module="PM" Display="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOOpen="DO_W8B_LA" DICloseSensor="" DIOpenSensor=""/>
+    <LI_IOValve ID="W8C_LA" Module="PM" Display="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOOpen="DO_W8C_LA" DICloseSensor="" DIOpenSensor=""/>
+    <LI_IOValve ID="W8D_LA" Module="PM" Display="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOOpen="DO_W8D_LA" DICloseSensor="" DIOpenSensor=""/>
+    <LI_IOValve ID="W8E_LA" Module="PM" Display="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOOpen="DO_W8E_LA" DICloseSensor="" DIOpenSensor=""/>
+    <LI_IOValve ID="W3_LA" Module="PM" Display="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOOpen="DO_W3_LA" DICloseSensor="" DIOpenSensor=""/>
+    <LI_IOValve ID="W4A_LA" Module="PM" Display="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOOpen="DO_W4A_LA" DICloseSensor="" DIOpenSensor=""/>
+    <LI_IOValve ID="W4B_LA" Module="PM" Display="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOOpen="DO_W4B_LA" DICloseSensor="" DIOpenSensor=""/>
+    <LI_IOValve ID="W9_LA" Module="PM" Display="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOOpen="DO_W9_LA" DICloseSensor="" DIOpenSensor=""/>
+    <LI_IOValve ID="W11_LA" Module="PM" Display="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOOpen="DO_W11_LA" DICloseSensor="" DIOpenSensor=""/>
+    <LI_IOValve ID="W9A_LT*" Module="PM" Display="Value=1，LT*旋转阀旋转；Value=0，LA旋转阀恢复初始" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOOpen="DO_W9A_LT*" DICloseSensor="" DIOpenSensor=""/>
+    <LI_IOValve ID="W9A_LT*" Module="PM" Display="Value=1，LT*旋转阀旋转；Value=0，LT*旋转阀恢复初始" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOOpen="DO_W9A_LT*" DICloseSensor="" DIOpenSensor=""/>
+    <LI_IOValve ID="W9B_LT*" Module="PM" Display="Value=1，LT*旋转阀旋转；Value=0，LT*旋转阀恢复初始" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOOpen="DO_W9B_LT*" DICloseSensor="" DIOpenSensor=""/>
+    <LI_IOValve ID="W7_LT*" Module="PM" Display="Value=1，LT*旋转阀旋转；Value=0，LT*旋转阀恢复初始" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOOpen="DO_W7_LT*" DICloseSensor="" DIOpenSensor=""/>
+    <LI_IOValve ID="W6_LT*" Module="PM" Display="Value=1，LT*旋转阀旋转；Value=0，LT*旋转阀恢复初始" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOOpen="DO_W6_LT*" DICloseSensor="" DIOpenSensor=""/>
+  </LI_IOValves>
+  <LI_Rotary4Valves Assembly="MECF.Framework.RT.EquipmentLibrary" ClassType="LIFramework.EquipmentLibrary.Unit.LI_Rotary4Valve">
+    <LI_Rotary4Valve ID="S4A" Module="PM" Display="SW1=F,SW2=F:1-COM;SW1=F,SW2=T:2-COM;SW1=T,SW2=F:3-COM;SW1=T,SW2=T:4-COM;" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOChannel1="DO_S4A_1_LA" DIChannel1Sensor="" DOChannel2="DO_S4A_2_LA" DIChannel2Sensor=""/>
+    <LI_Rotary4Valve ID="S4B" Module="PM" Display="SW1=F,SW2=F:1-COM;SW1=F,SW2=T:2-COM;SW1=T,SW2=F:3-COM;SW1=T,SW2=T:4-COM;" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOChannel1="DO_S4B_1_LA" DIChannel1Sensor="" DOChannel2="DO_S4B_2_LA" DIChannel2Sensor=""/>
+    <LI_Rotary4Valve ID="S4" Module="PM" Display="SW1=F,SW2=F:1-COM;SW1=F,SW2=T:2-COM;SW1=T,SW2=F:3-COM;SW1=T,SW2=T:4-COM;" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOChannel1="DO_S4_1_LT*" DIChannel1Sensor="" DOChannel2="DO_S4_2_LT*" DIChannel2Sensor=""/>
+  </LI_Rotary4Valves>
+  <LI_Rotary5Valves Assembly="MECF.Framework.RT.EquipmentLibrary" ClassType="LIFramework.EquipmentLibrary.Unit.LI_Rotary5Valve">
+    <LI_Rotary5Valve ID="S5" Module="PM" Display="SW1=F,SW2=F:1-COM;SW1=F,SW2=T:2-COM;SW1=T,SW2=F:3-COM;SW1=T,SW2=T:4-COM;(还没拿到说明书，先暂定这样)" SchematicID="" unit="" isNc="true" DefaultSts="" Timeout="2" DOChannel1="DO_S5_1_LA" DIChannel1Sensor="" DOChannel2="DO_S5_2_LA" DIChannel2Sensor=""/>
+  </LI_Rotary5Valves>
+</DeviceModelDefine>

@@ -1,0 +1,136 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.0.6 Chrome/138.0.7204.100 Electron/37.2.3 Safari/537.36" version="28.0.6">
+  <diagram name="第 1 页" id="ObUXr8CtVi9U5qZpzaiD">
+    <mxGraphModel dx="1209" dy="877" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-27" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="450" y="190" width="200" height="510" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-46" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="465" y="620" width="170" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=1" edge="1" parent="1" source="BbGbKB7Fw_b0-8hfKds0-1" target="BbGbKB7Fw_b0-8hfKds0-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-1" value="互锁文件Excel表" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="110" y="110" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="70" y="190" width="200" height="510" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-3" value="解析互锁逻辑，自动生成interlock.xml配置" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="107.5" y="200" width="125" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1" edge="1" parent="1" source="BbGbKB7Fw_b0-8hfKds0-4" target="BbGbKB7Fw_b0-8hfKds0-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-4" value="解析Excel表" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="110" y="240" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1" edge="1" parent="1" source="BbGbKB7Fw_b0-8hfKds0-5" target="BbGbKB7Fw_b0-8hfKds0-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-5" value="获取每个阀门为true时的限制阀门条件" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="110" y="320" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1" edge="1" parent="1" source="BbGbKB7Fw_b0-8hfKds0-7" target="BbGbKB7Fw_b0-8hfKds0-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-7" value="获取限制阀门应满足的logic" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="110" y="400" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1" edge="1" parent="1" source="BbGbKB7Fw_b0-8hfKds0-9" target="BbGbKB7Fw_b0-8hfKds0-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-9" value="logic变为和之积形式" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="110" y="480" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-12" value="编程实现logic转变" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="294" y="410" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-13" value="相关部门以和之积形式提交互锁文件" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="294" y="545" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1" edge="1" parent="1" source="BbGbKB7Fw_b0-8hfKds0-14" target="BbGbKB7Fw_b0-8hfKds0-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-14" value="解析logic，进行id与名称映射，划分Group" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="110" y="564.5" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=1" edge="1" parent="1" source="BbGbKB7Fw_b0-8hfKds0-16" target="BbGbKB7Fw_b0-8hfKds0-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-16" value="生成interlock.xml" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="110" y="650" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-19" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1" edge="1" parent="1" source="BbGbKB7Fw_b0-8hfKds0-12" target="BbGbKB7Fw_b0-8hfKds0-9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="370" y="510" as="sourcePoint" />
+            <mxPoint x="420" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-20" value="" style="shape=flexArrow;endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontStyle=1" edge="1" parent="1" source="BbGbKB7Fw_b0-8hfKds0-13" target="BbGbKB7Fw_b0-8hfKds0-9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="324" y="490" as="sourcePoint" />
+            <mxPoint x="260" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-23" value="软件启动解析interlock.xml获取互锁条件" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="110" y="750" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=1" edge="1" parent="1" source="BbGbKB7Fw_b0-8hfKds0-26" target="BbGbKB7Fw_b0-8hfKds0-27">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-26" value="互锁文件Excel表" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="490" y="110" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-28" value="解析互锁逻辑，自动生成interlock.xml配置" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="487.5" y="200" width="125" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-29" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1" edge="1" parent="1" source="BbGbKB7Fw_b0-8hfKds0-30" target="BbGbKB7Fw_b0-8hfKds0-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-30" value="解析Excel表" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="490" y="240" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1" edge="1" parent="1" source="BbGbKB7Fw_b0-8hfKds0-32" target="BbGbKB7Fw_b0-8hfKds0-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-32" value="获取每个阀门为true时的限制阀门条件" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="490" y="320" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-45" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1" edge="1" parent="1" source="BbGbKB7Fw_b0-8hfKds0-34" target="BbGbKB7Fw_b0-8hfKds0-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-34" value="获取限制阀门应满足的logic" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="490" y="400" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-37" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontStyle=1" edge="1" parent="1" source="BbGbKB7Fw_b0-8hfKds0-38" target="BbGbKB7Fw_b0-8hfKds0-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-38" value="解析logic，进行id与名称映射，划分Group" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="490" y="564.5" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontStyle=1" edge="1" parent="1" source="BbGbKB7Fw_b0-8hfKds0-40" target="BbGbKB7Fw_b0-8hfKds0-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-40" value="生成interlock.xml" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="490" y="650" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-43" value="软件启动解析interlock.xml获取互锁条件" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="490" y="750" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-47" value="改变interlock.xml的格式，以支持非和之积表达式&lt;div&gt;软件本身对interlock.xml的解析流程也需要进行相应修改&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="680" y="700" width="230" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-48" value="" style="shape=waypoint;sketch=0;fillStyle=solid;size=6;pointerEvents=1;points=[];fillColor=none;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="660" y="710" width="20" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="BbGbKB7Fw_b0-8hfKds0-49" value="" style="shape=waypoint;sketch=0;fillStyle=solid;size=6;pointerEvents=1;points=[];fillColor=none;resizable=0;rotatable=0;perimeter=centerPerimeter;snapToPoint=1;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="660" y="740" width="20" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
