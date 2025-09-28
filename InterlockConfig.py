@@ -24,23 +24,21 @@ def parseInterlock(excel_data_in_memory,paramMap):
         # print(" ".join(str(x) for x in row.values))
 
         for col in range(ord(paramMap[sheet]['startCol'].upper())-ord('A'),ord(paramMap[sheet]['endCol'].upper())-ord('A')+1):
-            # 获取每一列actionName名称
-            actionName= df.iloc[paramMap[sheet]['actionIndex']-2,col]
-            action=ET.SubElement(interlock, 'Action')
-            action.set('do',actionName)
-            action.set('value',"true")
-            action.set('tip',actionName[3:].replace('_',' ')+" open failed")
-            action.set("tip.zh-CN",'')
-            action.set("tip.en-US",'')
-            print("*****************",actionName,paramMap[sheet]['actionIndex']-2,col,"**************")
+            # 获取每一列actionName名称，名称可能存在多个
+            actionNames= df.iloc[paramMap[sheet]['actionIndex']-2,col]
+
             # 记录当前列的所有限制条件标志
             flag2IO={}
-            for row in range(paramMap[sheet]['startRow']-2,paramMap[sheet]['endRow']-2):
+            for row in range(paramMap[sheet]['startRow']-2,paramMap[sheet]['endRow']-2+1):
                 flag=df.iloc[row,col]
                 if str(flag) not in ('nan', 'NaN', 'N/A'):
+                    #limitName为DI_CDA_Overall_LA这样的点位对应名称
                     limitName=df.iloc[row,ord(paramMap[sheet]['limitIndex'].upper())-ord('A')]
                     limitName=limitName.strip().replace('-','_')
-                    flag2IO[flag.replace('!','')]=limitName
+                    # 表达式所需变量格式化，移除其余多余字符，只保留X6这样的变量
+                    flag=flag.replace('!','')
+                    flag=flag.replace('~','')
+                    flag2IO[flag]=limitName
             # 解析logic
             logic = df.iloc[paramMap[sheet]['logicIndex'] - 2,col]
             logic = logic.replace('！', '!')
@@ -54,26 +52,54 @@ def parseInterlock(excel_data_in_memory,paramMap):
                 # 进行flag分组
                 groups=std.parse_pos_expression(logic)
             except:
-                print(actionName+"解析失败")
-            
+                print(actionNames+"解析失败")
 
-            # 解析构建limit条件
-            id=0
-            for group in groups:
-                #同一组具有同一id
-                for flag,value in group.items():
-                    limit=ET.SubElement(action, 'Limit')
-                    limit.set('di',flag2IO[flag])
-                    limit.set('value', 'true' if value==1  else 'false')
-                    limit.set('tip',flag2IO[flag]+" fails condition check")
-                    limit.set("tip.zh-CN", '')
-                    limit.set("tip.en-US", '')
-                    if len(group) > 1:
-                        limit.set('group',str(id))
-                if len(group) > 1:
-                    id+=1
+            actionNames=actionNames.split('&')
+            #对每个名称进行构建
+            for actionName in actionNames:
+                #构建action行,
+                if "*" not in actionName:
+                    buildActionLimit(interlock,actionName,groups,flag2IO,-1)
+                else:
+                    for i in range(1,6):
+                        buildActionLimit(interlock, actionName, groups, flag2IO, i)
+
     return interlock
 
+
+def buildActionLimit(interlock,actionName,groups,flag2IO,cnt):
+    if cnt !=-1:
+        # actionName = actionName[:len(actionName) - 1]
+        # actionName = actionName + '_' + str(cnt)
+        actionName=actionName.replace('*',str(cnt))
+    action = ET.SubElement(interlock, 'Action')
+    action.set('do', actionName)
+    action.set('value', "true")
+    action.set('tip', actionName + " open failed")
+    action.set("tip.zh-CN", '')
+    action.set("tip.en-US", '')
+    # 解析构建limit条件
+    id = 0
+    for group in groups:
+        # 同一组具有同一id
+        for flag, value in group.items():
+            flag_di=flag2IO[flag]
+
+            if flag_di[-1]=='*':
+                # flag_di=flag_di[:len(flag_di)-1]
+                # flag_di=flag_di+'_' + str(cnt)
+                flag_di=flag_di.replace('*',str(cnt))
+
+            limit = ET.SubElement(action, 'Limit')
+            limit.set('di', flag_di)
+            limit.set('value', 'true' if value == 1 else 'false')
+            limit.set('tip', flag_di + " fails condition check")
+            limit.set("tip.zh-CN", '')
+            limit.set("tip.en-US", '')
+            if len(group) > 1:
+                limit.set('group', str(id))
+        if len(group) > 1:
+            id += 1
 
 def prettify_xml(element):
     """返回美化后的 XML 字符串（带缩进）"""
@@ -85,9 +111,7 @@ def prettify_xml(element):
 
 
 
-def getExcel(paramMap):
-    url = "https://pan.leuven-instruments.com:8884/v2/delivery/data/70fc67f5b1414c25bbe9748f46663915/?LBC=app1&token=&aid=1&neid=30272598&nsid=1&X-LENOVO-SESS-ID=6fc9ca0e47ad4757b8e77c7a29a74667_1_1000757_app1&rec_log=true"
-
+def getExcel(url,paramMap):
     headers = {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36'
     }
@@ -97,12 +121,6 @@ def getExcel(paramMap):
 
     # 🧠 将二进制内容加载到内存（BytesIO）
     excel_data_in_memory = BytesIO(response.content)
-
-    # paramMap = {
-    #     '普通PLC互锁':{'startCol':'D','endCol':'X','actionIndex':3,'startRow':5,'endRow':80,'logicIndex':83,'limitIndex':'B'}
-    # #     '安全PLC互锁':{'startCol':'D','endCol':'X','actionIndex':3,'startRow':5,'endRow':80,'logicIndex':83,'limitIndex':'B'},
-    # #     '普通PLC-气柜互锁':{'startCol':'D','endCol':'X','actionIndex':3,'startRow':5,'endRow':80,'logicIndex':83,'limitIndex':'B'}
-    # }
 
     interlock=parseInterlock(excel_data_in_memory, paramMap)
 
@@ -115,4 +133,18 @@ def getExcel(paramMap):
     return xml_string
 
 if __name__ == '__main__':
-    getExcel()
+    # url = "https://pan.leuven-instruments.com:8884/v2/delivery/data/70fc67f5b1414c25bbe9748f46663915/?LBC=app1&token=&aid=1&neid=30272598&nsid=1&X-LENOVO-SESS-ID=6fc9ca0e47ad4757b8e77c7a29a74667_1_1000757_app1&rec_log=true"
+
+    # url = "https://pan.leuven-instruments.com:8884/v2/files/databox/?X-LENOVO-SESS-ID=955effc27cdb454ba0f54fafa67f7043_1_1000757_app1&path_type=self&from=1000757&neid=33367651&rev&aid=1&uid=1000757&nsid=759"
+    url = "https://pan.leuven-instruments.com:8884/v2/files/databox/?X-LENOVO-SESS-ID=d38f0cd797224544bcd949a8e357fbff_1_1000757_app1&path_type=self&from=1000757&neid=33367651&rev&aid=1&uid=1000757&nsid=759"
+
+    paramMap = {
+        'Interlock': {'startCol': 'D', 'endCol': 'R', 'actionIndex': 3, 'startRow': 5, 'endRow': 34, 'logicIndex': 37,
+                        'limitIndex': 'B'},
+        '安全PLC互锁':{'startCol': 'D', 'endCol': 'H', 'actionIndex': 4, 'startRow': 6, 'endRow': 31, 'logicIndex': 36,
+                        'limitIndex': 'C'}
+        # '普通PLC互锁':{'startCol':'D','endCol':'X','actionIndex':3,'startRow':5,'endRow':80,'logicIndex':83,'limitIndex':'B'}
+    #     '安全PLC互锁':{'startCol':'D','endCol':'X','actionIndex':3,'startRow':5,'endRow':80,'logicIndex':83,'limitIndex':'B'},
+    #     '普通PLC-气柜互锁':{'startCol':'D','endCol':'X','actionIndex':3,'startRow':5,'endRow':80,'logicIndex':83,'limitIndex':'B'}
+    }
+    getExcel(url,paramMap)

@@ -4,11 +4,12 @@ from sympy.logic.boolalg import Or, And, Not
 
 # ✅ 只在这里定义：输入操作符 到 标准操作名 的映射
 INPUT_TOKENS = {
-    r'\bnot\b': 'not',  # 匹配单词边界
+    r'not': 'not',  # 匹配单词边界
+    r'NOT': 'not',  # 匹配单词边界
     r'!': 'not',
-    r'\band\b': 'and',
+    r'and': 'and',
     r'\*': 'and',
-    r'\bor\b': 'or',
+    r'or': 'or',
     r'\+': 'or'
 }
 

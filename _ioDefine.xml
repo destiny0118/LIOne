@@ -1,30 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <IO_DEFINE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
   <Dig_In>
-    <DI_ITEM Index="0" Name="" BufferOffset="0" Addr="DI1_01" Description=""/>
-    <DI_ITEM Index="1" Name="" BufferOffset="1" Addr="DI1_02" Description=""/>
-    <DI_ITEM Index="2" Name="" BufferOffset="2" Addr="DI1_03" Description=""/>
-    <DI_ITEM Index="3" Name="" BufferOffset="3" Addr="DI1_04" Description=""/>
-    <DI_ITEM Index="4" Name="" BufferOffset="4" Addr="DI1_05" Description=""/>
-    <DI_ITEM Index="5" Name="" BufferOffset="5" Addr="DI1_06" Description=""/>
-    <DI_ITEM Index="6" Name="" BufferOffset="6" Addr="DI1_07" Description=""/>
-    <DI_ITEM Index="7" Name="" BufferOffset="7" Addr="DI1_08" Description=""/>
-    <DI_ITEM Index="8" Name="" BufferOffset="8" Addr="DI1_09" Description=""/>
+    <DI_ITEM Index="0" Name="DI_W4A_LA_bit0" BufferOffset="0" Addr="DI1_01" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换后位置；"/>
+    <DI_ITEM Index="1" Name="DI_W4A_LA_bit1" BufferOffset="1" Addr="DI1_02" Description=""/>
+    <DI_ITEM Index="2" Name="DI_W11_LA_bit0" BufferOffset="2" Addr="DI1_03" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换后位置；"/>
+    <DI_ITEM Index="3" Name="DI_W11_LA_bit1" BufferOffset="3" Addr="DI1_04" Description=""/>
+    <DI_ITEM Index="4" Name="DI_S4A_LA_bit0" BufferOffset="4" Addr="DI1_05" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="5" Name="DI_S4A_LA_bit1" BufferOffset="5" Addr="DI1_06" Description=""/>
+    <DI_ITEM Index="6" Name="DI_S4A_LA_bit2" BufferOffset="6" Addr="DI1_07" Description=""/>
+    <DI_ITEM Index="7" Name="DI_W4B_LA_bit0" BufferOffset="7" Addr="DI1_08" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换后位置；"/>
+    <DI_ITEM Index="8" Name="DI_W4B_LA_bit1" BufferOffset="8" Addr="DI1_09" Description=""/>
     <DI_ITEM Index="9" Name="" BufferOffset="9" Addr="DI1_10" Description=""/>
     <DI_ITEM Index="10" Name="" BufferOffset="10" Addr="DI1_11" Description=""/>
     <DI_ITEM Index="11" Name="" BufferOffset="11" Addr="DI1_12" Description=""/>
     <DI_ITEM Index="12" Name="" BufferOffset="12" Addr="DI1_13" Description=""/>
     <DI_ITEM Index="13" Name="" BufferOffset="13" Addr="DI1_14" Description=""/>
     <DI_ITEM Index="14" Name="" BufferOffset="14" Addr="DI1_15" Description=""/>
-    <DI_ITEM Index="15" Name="" BufferOffset="15" Addr="DI1_16" Description=""/>
+    <DI_ITEM Index="15" Name="DI_CtrlBOX_Door_LA" BufferOffset="15" Addr="DI1_16" Description="Value=1，门关；Value=0，门开"/>
     <DI_ITEM Index="16" Name="DI_CDA_Overall_LA" BufferOffset="16" Addr="DI2_01" Description="Value=1，LA CDA正常；Value=0，LA CDA异常"/>
-    <DI_ITEM Index="17" Name="DI_PN2_Overall_LA" BufferOffset="17" Addr="DI2_02" Description="Value=1，LA N2正常；Value=0，LA N2异常"/>
-    <DI_ITEM Index="18" Name="DI_Chiller_Flow_SW_LA" BufferOffset="18" Addr="DI2_03" Description="Value=1，LA 冷却水正常；Value=0，LA 冷却水异常"/>
-    <DI_ITEM Index="19" Name="" BufferOffset="19" Addr="DI2_04" Description=""/>
-    <DI_ITEM Index="20" Name="" BufferOffset="20" Addr="DI2_05" Description=""/>
-    <DI_ITEM Index="21" Name="" BufferOffset="21" Addr="DI2_06" Description=""/>
-    <DI_ITEM Index="22" Name="" BufferOffset="22" Addr="DI2_07" Description=""/>
-    <DI_ITEM Index="23" Name="" BufferOffset="23" Addr="DI2_08" Description=""/>
+    <DI_ITEM Index="17" Name="DI_PN2_Overall_High_LA" BufferOffset="17" Addr="DI2_02" Description="Value=1，LA N2压力高；Value=0，LA N2正常"/>
+    <DI_ITEM Index="18" Name="DI_PN2_Overall_Low_LA" BufferOffset="18" Addr="DI2_03" Description="Value=1，LA N2压力低；Value=0，LA N2正常"/>
+    <DI_ITEM Index="19" Name="DI_PCW_Flow_SW_High_LA" BufferOffset="19" Addr="DI2_04" Description="Value=1，LA 冷却水压力高；Value=0，LA 冷却水正常"/>
+    <DI_ITEM Index="20" Name="DI_PCW_Flow_SW_Low_LA" BufferOffset="20" Addr="DI2_05" Description="Value=1，LA 冷却水压力低；Value=0，LA 冷却水正常"/>
+    <DI_ITEM Index="21" Name="DI_DP_DOOR_LA" BufferOffset="21" Addr="DI2_06" Description="Value=1，门关；Value=0，门开"/>
+    <DI_ITEM Index="22" Name="DI_FA_DOOR_B_LA" BufferOffset="22" Addr="DI2_07" Description="Value=1，门关；Value=0，门开"/>
+    <DI_ITEM Index="23" Name="DI_FA_DOOR_LA" BufferOffset="23" Addr="DI2_08" Description="Value=1，门关；Value=0，门开"/>
     <DI_ITEM Index="24" Name="DI_HNO3_2L_Bottle_LL_LA" BufferOffset="24" Addr="DI2_09" Description="Value=1，LA HNO3_2L_Bottle到达低液位；Value=0，LA HNO3_2L_Bottle未到达低液位"/>
     <DI_ITEM Index="25" Name="DI_STD_1_2L_Bottle1_LL_LA" BufferOffset="25" Addr="DI2_10" Description="Value=1，LA STD_1_2L_Bottle1到达低液位；Value=0，STD_1_2L_Bottle1未到达低液位"/>
     <DI_ITEM Index="26" Name="DI_STD_1_2L_Bottle2_LL_LA" BufferOffset="26" Addr="DI2_11" Description="Value=1，LA STD_1_2L_Bottle2到达低液位；Value=0，STD_1_2L_Bottle2未到达低液位"/>
@@ -33,97 +33,737 @@
     <DI_ITEM Index="29" Name="DI_Bubble_Exit3_LA" BufferOffset="29" Addr="DI2_14" Description="Value=1，LA 气泡传感器检测有液体；Value=0，LA 气泡传感器检测没有液体"/>
     <DI_ITEM Index="30" Name="" BufferOffset="30" Addr="DI2_15" Description=""/>
     <DI_ITEM Index="31" Name="" BufferOffset="31" Addr="DI2_16" Description=""/>
-    <DI_ITEM Index="32" Name="DI_DiffPS1_LA" BufferOffset="32" Addr="DI3_01" Description="Value=1，LA 风压1正常；Value=0，LA 风压1不正常"/>
-    <DI_ITEM Index="33" Name="DI_DiffPS2_LA" BufferOffset="33" Addr="DI3_02" Description="Value=1，LA 风压2正常；Value=0，LA 风压2不正常"/>
-    <DI_ITEM Index="34" Name="DI_DiffPS3_LA" BufferOffset="34" Addr="DI3_03" Description="Value=1，LA 风压3正常；Value=0，LA 风压3不正常"/>
-    <DI_ITEM Index="35" Name="" BufferOffset="35" Addr="DI3_04" Description=""/>
-    <DI_ITEM Index="36" Name="" BufferOffset="36" Addr="DI3_05" Description=""/>
-    <DI_ITEM Index="37" Name="" BufferOffset="37" Addr="DI3_06" Description=""/>
-    <DI_ITEM Index="38" Name="" BufferOffset="38" Addr="DI3_07" Description=""/>
-    <DI_ITEM Index="39" Name="" BufferOffset="39" Addr="DI3_08" Description=""/>
-    <DI_ITEM Index="40" Name="DI_CDA_Overall_LT*" BufferOffset="40" Addr="DI4_01" Description="Value=1，LT* CDA正常；Value=0，LT* CDA异常"/>
-    <DI_ITEM Index="41" Name="DI_LT1A1_High_LT*" BufferOffset="41" Addr="DI4_02" Description="Value=1，LT* LT1A1压力高；Value=0，LT* LT1A1压力未高"/>
-    <DI_ITEM Index="42" Name="DI_LT1A1_Low_LT*" BufferOffset="42" Addr="DI4_03" Description="Value=1，LT* LT1A1压力低；Value=0，LT* LT1A1压力未低"/>
-    <DI_ITEM Index="43" Name="DI_LT1A2_High_LT*" BufferOffset="43" Addr="DI4_04" Description="Value=1，LT* LT1A2压力高；Value=0，LT* LT1A2压力未高"/>
-    <DI_ITEM Index="44" Name="DI_LT1A2_Low_LT*" BufferOffset="44" Addr="DI4_05" Description="Value=1，LT* LT1A2压力低；Value=0，LT* LT1A2压力未低"/>
-    <DI_ITEM Index="45" Name="DI_LT1B1_High_LT*" BufferOffset="45" Addr="DI4_06" Description="Value=1，LT* LT1B1压力高；Value=0，LT* LT1B1压力未高"/>
-    <DI_ITEM Index="46" Name="DI_LT1B1_Low_LT*" BufferOffset="46" Addr="DI4_07" Description="Value=1，LT* LT1B1压力低；Value=0，LT* LT1B1压力未低"/>
-    <DI_ITEM Index="47" Name="" BufferOffset="47" Addr="DI4_08" Description=""/>
-    <DI_ITEM Index="48" Name="DI_LT1B2_High_LT*" BufferOffset="48" Addr="DI4_09" Description="Value=1，LT* LT1B2压力高；Value=0，LT* LT1B2压力未高"/>
-    <DI_ITEM Index="49" Name="DI_LT1B2_Low_LT*" BufferOffset="49" Addr="DI4_10" Description="Value=1，LT* LT1B2压力低；Value=0，LT* LT1B2压力未低"/>
-    <DI_ITEM Index="50" Name="DI_LT1C1_High_LT*" BufferOffset="50" Addr="DI4_11" Description="Value=1，LT* LT1C1压力高；Value=0，LT* LT1C1压力未高"/>
-    <DI_ITEM Index="51" Name="DI_LT1C1_Low_LT*" BufferOffset="51" Addr="DI4_12" Description="Value=1，LT* LT1C1压力低；Value=0，LT* LT1C1压力未低"/>
-    <DI_ITEM Index="52" Name="DI_LT1C2_High_LT*" BufferOffset="52" Addr="DI4_13" Description="Value=1，LT* LT1C2压力高；Value=0，LT* LT1C2压力未高"/>
-    <DI_ITEM Index="53" Name="DI_LT1C2_Low_LT*" BufferOffset="53" Addr="DI4_14" Description="Value=1，LT* LT1C2压力低；Value=0，LT* LT1C2压力未低"/>
-    <DI_ITEM Index="54" Name="DI_LT1D1_High_LT*" BufferOffset="54" Addr="DI4_15" Description="Value=1，LT* LT1D1压力高；Value=0，LT* LT1D1压力未高"/>
-    <DI_ITEM Index="55" Name="DI_LT1D1_Low_LT*" BufferOffset="55" Addr="DI4_16" Description="Value=1，LT* LT1D1压力低；Value=0，LT* LT1D1压力未低"/>
-    <DI_ITEM Index="56" Name="DI_LT1D2_High_LT*" BufferOffset="56" Addr="DI5_1" Description="Value=1，LT* LT1D2压力高；Value=0，LT* LT1D2压力未高"/>
-    <DI_ITEM Index="57" Name="DI_LT1D2_Low_LT*" BufferOffset="57" Addr="DI5_2" Description="Value=1，LT* LT1D2压力低；Value=0，LT* LT1D2压力未低"/>
-    <DI_ITEM Index="58" Name="" BufferOffset="58" Addr="DI5_3" Description=""/>
-    <DI_ITEM Index="59" Name="" BufferOffset="59" Addr="DI5_4" Description=""/>
-    <DI_ITEM Index="60" Name="" BufferOffset="60" Addr="DI5_5" Description=""/>
-    <DI_ITEM Index="61" Name="" BufferOffset="61" Addr="DI5_6" Description=""/>
-    <DI_ITEM Index="62" Name="" BufferOffset="62" Addr="DI5_7" Description=""/>
-    <DI_ITEM Index="63" Name="" BufferOffset="63" Addr="DI5_8" Description=""/>
-    <DI_ITEM Index="64" Name="SDI_EMO_ALL" BufferOffset="64" Addr="DI8_01" Description="Value=1，整机EMO正常；Value=0，整机EMO不正常"/>
-    <DI_ITEM Index="65" Name="DI_LEAK1_LA" BufferOffset="65" Addr="DI8_02" Description="Value=1，LA LEAK1正常；Value=0，LA LEAK1不正常"/>
-    <DI_ITEM Index="66" Name="DI_LEAK2_LA" BufferOffset="66" Addr="DI8_03" Description="Value=1，LA LEAK2正常；Value=0，LA LEAK2不正常"/>
-    <DI_ITEM Index="67" Name="DI_LEAK3_LA" BufferOffset="67" Addr="DI8_04" Description="Value=1，LA LEAK3正常；Value=0，LA LEAK3不正常"/>
-    <DI_ITEM Index="68" Name="DI_SafeDoor1_LA" BufferOffset="68" Addr="DI8_05" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
-    <DI_ITEM Index="69" Name="DI_SafeDoor2_LA" BufferOffset="69" Addr="DI8_06" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
-    <DI_ITEM Index="70" Name="DI_SafeDoor3_LA" BufferOffset="70" Addr="DI8_07" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
-    <DI_ITEM Index="71" Name="DI_SafeDoor4_LA" BufferOffset="71" Addr="DI8_08" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
-    <DI_ITEM Index="72" Name="DI_BOXDoor1_LA" BufferOffset="72" Addr="DI8_09" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
-    <DI_ITEM Index="73" Name="DI_BOXDoor2_LA" BufferOffset="73" Addr="DI8_10" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
-    <DI_ITEM Index="74" Name="DI_BOXDoor3_LA" BufferOffset="74" Addr="DI8_11" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
-    <DI_ITEM Index="75" Name="DI_BOXDoor4_LA" BufferOffset="75" Addr="DI8_12" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
-    <DI_ITEM Index="76" Name="" BufferOffset="76" Addr="DI8_13" Description=""/>
-    <DI_ITEM Index="77" Name="" BufferOffset="77" Addr="DI8_14" Description=""/>
-    <DI_ITEM Index="78" Name="" BufferOffset="78" Addr="DI8_15" Description=""/>
-    <DI_ITEM Index="79" Name="" BufferOffset="79" Addr="DI8_16" Description=""/>
-    <DI_ITEM Index="80" Name="DI_LEAK1_LT*" BufferOffset="80" Addr="DI9_01" Description="Value=1，LT* LEAK1正常；Value=0，LT* LEAK1不正常"/>
-    <DI_ITEM Index="81" Name="DI_LEAK2_LT*" BufferOffset="81" Addr="DI9_02" Description="Value=1，LT* LEAK2正常；Value=0，LT* LEAK2不正常"/>
-    <DI_ITEM Index="82" Name="DI_LEAK3_LT*" BufferOffset="82" Addr="DI9_03" Description="Value=1，LT* LEAK3正常；Value=0，LT* LEAK3不正常"/>
-    <DI_ITEM Index="83" Name="DI_SafeDoor1_LT*" BufferOffset="83" Addr="DI9_04" Description="Value=1，LT* DOOR关；Value=0，LT* DOOR开"/>
-    <DI_ITEM Index="84" Name="DI_SafeDoor2_LT*" BufferOffset="84" Addr="DI9_05" Description="Value=1，LT* DOOR关；Value=0，LT* DOOR开"/>
-    <DI_ITEM Index="85" Name="DI_SafeDoor3_LT*" BufferOffset="85" Addr="DI9_06" Description="Value=1，LT* DOOR关；Value=0，LT* DOOR开"/>
-    <DI_ITEM Index="86" Name="DI_SafeDoor4_LT*" BufferOffset="86" Addr="DI9_07" Description="Value=1，LT* DOOR关；Value=0，LT* DOOR开"/>
-    <DI_ITEM Index="87" Name="DI_BOXDoor1_LT*" BufferOffset="87" Addr="DI9_08" Description="Value=1，LT* DOOR关；Value=0，LT* DOOR开"/>
-    <DI_ITEM Index="88" Name="DI_BOXDoor2_LT*" BufferOffset="88" Addr="DI9_09" Description="Value=1，LT* DOOR关；Value=0，LT* DOOR开"/>
-    <DI_ITEM Index="89" Name="DI_BOXDoor3_LT*" BufferOffset="89" Addr="DI9_10" Description="Value=1，LT* DOOR关；Value=0，LT* DOOR开"/>
-    <DI_ITEM Index="90" Name="DI_BOXDoor4_LT*" BufferOffset="90" Addr="DI9_11" Description="Value=1，LT* DOOR关；Value=0，LT* DOOR开"/>
-    <DI_ITEM Index="91" Name="" BufferOffset="91" Addr="DI9_12" Description=""/>
-    <DI_ITEM Index="92" Name="" BufferOffset="92" Addr="DI9_13" Description=""/>
-    <DI_ITEM Index="93" Name="" BufferOffset="93" Addr="DI9_14" Description=""/>
-    <DI_ITEM Index="94" Name="" BufferOffset="94" Addr="DI9_15" Description=""/>
-    <DI_ITEM Index="95" Name="" BufferOffset="95" Addr="DI9_16" Description=""/>
-    <DI_ITEM Index="96" Name="DI_Autosampler_Leak" BufferOffset="96" Addr="DI17_1" Description="Value=1，自动进样器未漏液；Value=0，自动进样器漏液"/>
-    <DI_ITEM Index="97" Name="DI_Bubble_Exist1" BufferOffset="97" Addr="DI17_2" Description="Value=1，1号进样池管道空；Value=0，1号进样池管道未空"/>
-    <DI_ITEM Index="98" Name="DI_Bubble_Exist2" BufferOffset="98" Addr="DI17_3" Description="Value=1，2号进样池管道空；Value=0，2号进样池管道未空"/>
-    <DI_ITEM Index="99" Name="DI_Bubble_Exist3" BufferOffset="99" Addr="DI17_4" Description="Value=1，3号进样池管道空；Value=0，3号进样池管道未空"/>
-    <DI_ITEM Index="100" Name="DI_Bubble_Exist4" BufferOffset="100" Addr="DI17_5" Description="Value=1，4号进样池管道空；Value=0，4号进样池管道未空"/>
-    <DI_ITEM Index="101" Name="DI_Bubble_Exist5" BufferOffset="101" Addr="DI17_6" Description="Value=1，5号进样池管道空；Value=0，5号进样池管道未空"/>
-    <DI_ITEM Index="102" Name="DI_Bubble_Exist6" BufferOffset="102" Addr="DI17_7" Description="Value=1，6号进样池管道空；Value=0，6号进样池管道未空"/>
-    <DI_ITEM Index="103" Name="DI_Bubble_Exist7" BufferOffset="103" Addr="DI17_8" Description="Value=1，7号进样池管道空；Value=0，7号进样池管道未空"/>
-    <DI_ITEM Index="104" Name="DI_Bubble_Exist8_LAA" BufferOffset="104" Addr="DI17_9" Description="Value=1，8号进样池管道空；Value=0，8号进样池管道未空"/>
-    <DI_ITEM Index="105" Name="" BufferOffset="105" Addr="DI17_10" Description=""/>
-    <DI_ITEM Index="106" Name="" BufferOffset="106" Addr="DI17_11" Description=""/>
-    <DI_ITEM Index="107" Name="" BufferOffset="107" Addr="DI17_12" Description=""/>
-    <DI_ITEM Index="108" Name="" BufferOffset="108" Addr="DI17_13" Description=""/>
-    <DI_ITEM Index="109" Name="" BufferOffset="109" Addr="DI17_14" Description=""/>
-    <DI_ITEM Index="110" Name="DI_TurnMotorLimit_LAA" BufferOffset="110" Addr="DI18_1" Description="Value=1，电机未在原点位置；Value=0，电机在原点位置"/>
-    <DI_ITEM Index="111" Name="DI_UpDownMotorLimit_LAA" BufferOffset="111" Addr="DI18_2" Description="Value=1，电机未在原点位置；Value=0，电机在原点位置"/>
+    <DI_ITEM Index="32" Name="DI_W8A_LA_bit0" BufferOffset="32" Addr="DI3_01" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在原点位置；Value=010：旋转阀在切换状态1号位置；Value=011：旋转阀在切换状态2号位置；Value=100：旋转阀在切换状态3号位置；"/>
+    <DI_ITEM Index="33" Name="DI_W8A_LA_bit1" BufferOffset="33" Addr="DI3_02" Description=""/>
+    <DI_ITEM Index="34" Name="DI_W8A_LA_bit2" BufferOffset="34" Addr="DI3_03" Description=""/>
+    <DI_ITEM Index="35" Name="DI_W8B_LA_bit0" BufferOffset="35" Addr="DI3_04" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在原点位置；Value=010：旋转阀在切换状态1号位置；Value=011：旋转阀在切换状态2号位置；Value=100：旋转阀在切换状态3号位置；"/>
+    <DI_ITEM Index="36" Name="DI_W8B_LA_bit1" BufferOffset="36" Addr="DI3_05" Description=""/>
+    <DI_ITEM Index="37" Name="DI_W8B_LA_bit2" BufferOffset="37" Addr="DI3_06" Description=""/>
+    <DI_ITEM Index="38" Name="DI_W8C_LA_bit0" BufferOffset="38" Addr="DI3_07" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在原点位置；Value=010：旋转阀在切换状态1号位置；"/>
+    <DI_ITEM Index="39" Name="DI_W8C_LA_bit1" BufferOffset="39" Addr="DI3_08" Description=""/>
+    <DI_ITEM Index="40" Name="DI_W8C_LA_bit2" BufferOffset="40" Addr="DI3_09" Description="Value=011：旋转阀在切换状态2号位置；Value=100：旋转阀在切换状态3号位置；"/>
+    <DI_ITEM Index="41" Name="DI_W8D_LA_bit0" BufferOffset="41" Addr="DI3_10" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在原点位置；Value=010：旋转阀在切换状态1号位置；Value=011：旋转阀在切换状态2号位置；Value=100：旋转阀在切换状态3号位置；"/>
+    <DI_ITEM Index="42" Name="DI_W8D_LA_bit1" BufferOffset="42" Addr="DI3_11" Description=""/>
+    <DI_ITEM Index="43" Name="DI_W8D_LA_bit2" BufferOffset="43" Addr="DI3_12" Description=""/>
+    <DI_ITEM Index="44" Name="DI_W8E_LA_bit0" BufferOffset="44" Addr="DI3_13" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在原点位置；Value=010：旋转阀在切换状态1号位置；Value=011：旋转阀在切换状态2号位置；Value=100：旋转阀在切换状态3号位置；"/>
+    <DI_ITEM Index="45" Name="DI_W8E_LA_bit1" BufferOffset="45" Addr="DI3_14" Description=""/>
+    <DI_ITEM Index="46" Name="DI_W8E_LA_bit2" BufferOffset="46" Addr="DI3_15" Description=""/>
+    <DI_ITEM Index="47" Name="DI_S4B_LA_bit0" BufferOffset="47" Addr="DI3_16" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；"/>
+    <DI_ITEM Index="48" Name="DI_S4B_LA_bit1" BufferOffset="48" Addr="DI4_01" Description="Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="49" Name="DI_S4B_LA_bit2" BufferOffset="49" Addr="DI4_02" Description=""/>
+    <DI_ITEM Index="50" Name="DI_S5_LA_bit0" BufferOffset="50" Addr="DI4_03" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；Value=101：旋转阀在4号位置；"/>
+    <DI_ITEM Index="51" Name="DI_S5_LA_bit1" BufferOffset="51" Addr="DI4_04" Description=""/>
+    <DI_ITEM Index="52" Name="DI_S5_LA_bit2" BufferOffset="52" Addr="DI4_05" Description=""/>
+    <DI_ITEM Index="53" Name="DI_W3_LA_bit0" BufferOffset="53" Addr="DI4_06" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态1；Value=11：旋转阀在切换状态2；"/>
+    <DI_ITEM Index="54" Name="DI_W3_LA_bit1" BufferOffset="54" Addr="DI4_07" Description=""/>
+    <DI_ITEM Index="55" Name="" BufferOffset="55" Addr="DI4_08" Description=""/>
+    <DI_ITEM Index="56" Name="DI_W9_LA_bit0" BufferOffset="56" Addr="DI4_09" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="57" Name="DI_W9_LA_bit1" BufferOffset="57" Addr="DI4_10" Description=""/>
+    <DI_ITEM Index="58" Name="DI_DIFF1_LA" BufferOffset="58" Addr="DI4_11" Description="Value=1，风压正常；Value=0，风压正常"/>
+    <DI_ITEM Index="59" Name="DI_DIFF2_LA" BufferOffset="59" Addr="DI4_12" Description="Value=1，风压正常；Value=0，风压正常"/>
+    <DI_ITEM Index="60" Name="DI_DIFF3_LA" BufferOffset="60" Addr="DI4_13" Description="Value=1，风压正常；Value=0，风压正常"/>
+    <DI_ITEM Index="61" Name="" BufferOffset="61" Addr="DI4_14" Description=""/>
+    <DI_ITEM Index="62" Name="" BufferOffset="62" Addr="DI4_15" Description=""/>
+    <DI_ITEM Index="63" Name="" BufferOffset="63" Addr="DI4_16" Description=""/>
+    <DI_ITEM Index="64" Name="DI_Bubble_Exit1_LAA" BufferOffset="64" Addr="DI5_01" Description="Value=1，LA 气泡传感器检测有液体；Value=0，LA 气泡传感器检测没有液体"/>
+    <DI_ITEM Index="65" Name="DI_Bubble_Exit2_LAA" BufferOffset="65" Addr="DI5_02" Description="Value=1，LA 气泡传感器检测有液体；Value=0，LA 气泡传感器检测没有液体"/>
+    <DI_ITEM Index="66" Name="DI_Bubble_Exit3_LAA" BufferOffset="66" Addr="DI5_03" Description="Value=1，LA 气泡传感器检测有液体；Value=0，LA 气泡传感器检测没有液体"/>
+    <DI_ITEM Index="67" Name="DI_Bubble_Exit4_LAA" BufferOffset="67" Addr="DI5_04" Description="Value=1，LA 气泡传感器检测有液体；Value=0，LA 气泡传感器检测没有液体"/>
+    <DI_ITEM Index="68" Name="DI_Bubble_Exit5_LAA" BufferOffset="68" Addr="DI5_05" Description="Value=1，LA 气泡传感器检测有液体；Value=0，LA 气泡传感器检测没有液体"/>
+    <DI_ITEM Index="69" Name="DI_Bubble_Exit6_LAA" BufferOffset="69" Addr="DI5_06" Description="Value=1，LA 气泡传感器检测有液体；Value=0，LA 气泡传感器检测没有液体"/>
+    <DI_ITEM Index="70" Name="DI_Bubble_Exit7_LAA" BufferOffset="70" Addr="DI5_07" Description="Value=1，LA 气泡传感器检测有液体；Value=0，LA 气泡传感器检测没有液体"/>
+    <DI_ITEM Index="71" Name="DI_Bubble_Exit8_LAA" BufferOffset="71" Addr="DI5_08" Description="Value=1，LA 气泡传感器检测有液体；Value=0，LA 气泡传感器检测没有液体"/>
+    <DI_ITEM Index="72" Name="DI_Bubble_Exit9_LAA" BufferOffset="72" Addr="DI5_09" Description="Value=1，LA 气泡传感器检测有液体；Value=0，LA 气泡传感器检测没有液体"/>
+    <DI_ITEM Index="73" Name="DI_Bubble_Exit10_LAA" BufferOffset="73" Addr="DI5_10" Description="Value=1，LA 气泡传感器检测有液体；Value=0，LA 气泡传感器检测没有液体"/>
+    <DI_ITEM Index="74" Name="DI_Bubble_Exit11_LAA" BufferOffset="74" Addr="DI5_11" Description="Value=1，LA 气泡传感器检测有液体；Value=0，LA 气泡传感器检测没有液体"/>
+    <DI_ITEM Index="75" Name="" BufferOffset="75" Addr="DI5_12" Description=""/>
+    <DI_ITEM Index="76" Name="" BufferOffset="76" Addr="DI5_13" Description=""/>
+    <DI_ITEM Index="77" Name="" BufferOffset="77" Addr="DI5_14" Description=""/>
+    <DI_ITEM Index="78" Name="" BufferOffset="78" Addr="DI5_15" Description=""/>
+    <DI_ITEM Index="79" Name="" BufferOffset="79" Addr="DI5_16" Description=""/>
+    <DI_ITEM Index="80" Name="DI_Safety_Reset_LA" BufferOffset="80" Addr="DI6_01" Description="Value=1，Reset按钮按下；Value=0，Reset按钮未按下"/>
+    <DI_ITEM Index="81" Name="DI_EMO_LA" BufferOffset="81" Addr="DI6_02" Description="Value=1，LA整机EMO正常；Value=0，LA整机EMO不正常"/>
+    <DI_ITEM Index="82" Name="DI_LEAK1_LA" BufferOffset="82" Addr="DI6_03" Description="Value=1，LA LEAK1正常；Value=0，LA LEAK1不正常"/>
+    <DI_ITEM Index="83" Name="DI_LEAK2_LA" BufferOffset="83" Addr="DI6_04" Description="Value=1，LA LEAK2正常；Value=0，LA LEAK2不正常"/>
+    <DI_ITEM Index="84" Name="DI_LEAK3_LA" BufferOffset="84" Addr="DI6_05" Description="Value=1，LA LEAK3正常；Value=0，LA LEAK3不正常"/>
+    <DI_ITEM Index="85" Name="DI_ICPMS_DOOR_LB_LA" BufferOffset="85" Addr="DI6_06" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
+    <DI_ITEM Index="86" Name="DI_ICPMS_DOOR_LF_LA" BufferOffset="86" Addr="DI6_07" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
+    <DI_ITEM Index="87" Name="DI_ICPMS_DOOR_RB_LA" BufferOffset="87" Addr="DI6_08" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
+    <DI_ITEM Index="88" Name="DI_ICPMS_DOOR_RF_LA" BufferOffset="88" Addr="DI6_09" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
+    <DI_ITEM Index="89" Name="DI_Chemical_DOOR_LA" BufferOffset="89" Addr="DI6_10" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
+    <DI_ITEM Index="90" Name="DI_ICPMS_DOOR_F_LA" BufferOffset="90" Addr="DI6_11" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
+    <DI_ITEM Index="91" Name="DI_Chemical_M_DOOR_LA" BufferOffset="91" Addr="DI6_12" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
+    <DI_ITEM Index="92" Name="DI_GasBOX_DOOR_LA" BufferOffset="92" Addr="DI6_13" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
+    <DI_ITEM Index="93" Name="DI_ICPMS_DOOR_B_LA" BufferOffset="93" Addr="DI6_14" Description="Value=1，LA DOOR关；Value=0，LA DOOR开"/>
+    <DI_ITEM Index="94" Name="DI_Safety_Bypass_EN_LA" BufferOffset="94" Addr="DI6_15" Description="Value=1，DI_Safety_Bypass Enable；Value=0，DI_Safety_Bypass Unable"/>
+    <DI_ITEM Index="95" Name="DI_Scrbber_LA" BufferOffset="95" Addr="DI6_16" Description="Value=1，厂务信号 Enable；Value=0，厂务信号Unable"/>
+    <DI_ITEM Index="144" Name="UPW_Pressure_SW_LA" BufferOffset="144" Addr="DI10_01" Description="Value=1，UPW压力正常；Value=0，UPW异常"/>
+    <DI_ITEM Index="145" Name="" BufferOffset="145" Addr="DI10_02" Description=""/>
+    <DI_ITEM Index="146" Name="" BufferOffset="146" Addr="DI10_03" Description=""/>
+    <DI_ITEM Index="147" Name="" BufferOffset="147" Addr="DI10_04" Description=""/>
+    <DI_ITEM Index="148" Name="" BufferOffset="148" Addr="DI10_05" Description=""/>
+    <DI_ITEM Index="149" Name="" BufferOffset="149" Addr="DI10_06" Description=""/>
+    <DI_ITEM Index="150" Name="" BufferOffset="150" Addr="DI10_07" Description=""/>
+    <DI_ITEM Index="151" Name="" BufferOffset="151" Addr="DI10_08" Description=""/>
+    <DI_ITEM Index="152" Name="" BufferOffset="152" Addr="DI10_09" Description=""/>
+    <DI_ITEM Index="153" Name="" BufferOffset="153" Addr="DI10_10" Description=""/>
+    <DI_ITEM Index="154" Name="DI_Solenoid_EN_LT1" BufferOffset="154" Addr="DI10_11" Description="Value=1，LT1阀岛使能；Value=0，LT1阀岛未使能"/>
+    <DI_ITEM Index="155" Name="DI_Solenoid_EN_LT2" BufferOffset="155" Addr="DI10_12" Description="Value=1，LT1阀岛使能；Value=0，LT2阀岛未使能"/>
+    <DI_ITEM Index="156" Name="DI_Solenoid_EN_LT3" BufferOffset="156" Addr="DI10_13" Description="Value=1，LT1阀岛使能；Value=0，LT3阀岛未使能"/>
+    <DI_ITEM Index="157" Name="DI_Solenoid_EN_LT4" BufferOffset="157" Addr="DI10_14" Description="Value=1，LT1阀岛使能；Value=0，LT4阀岛未使能"/>
+    <DI_ITEM Index="158" Name="DI_Solenoid_EN_LT5" BufferOffset="158" Addr="DI10_15" Description="Value=1，LT1阀岛使能；Value=0，LT5阀岛未使能"/>
+    <DI_ITEM Index="159" Name="DI_Solenoid_EN_LA" BufferOffset="159" Addr="DI10_16" Description="Value=1，LA阀岛使能；Value=0，LA阀岛未使能"/>
+    <DI_ITEM Index="160" Name="" BufferOffset="160" Addr="DI11_01" Description=""/>
+    <DI_ITEM Index="161" Name="" BufferOffset="161" Addr="DI11_02" Description=""/>
+    <DI_ITEM Index="162" Name="" BufferOffset="162" Addr="DI11_03" Description=""/>
+    <DI_ITEM Index="163" Name="" BufferOffset="163" Addr="DI11_04" Description=""/>
+    <DI_ITEM Index="164" Name="" BufferOffset="164" Addr="DI11_05" Description=""/>
+    <DI_ITEM Index="165" Name="" BufferOffset="165" Addr="DI11_06" Description=""/>
+    <DI_ITEM Index="166" Name="" BufferOffset="166" Addr="DI11_07" Description=""/>
+    <DI_ITEM Index="167" Name="" BufferOffset="167" Addr="DI11_08" Description=""/>
+    <DI_ITEM Index="168" Name="" BufferOffset="168" Addr="DI11_09" Description=""/>
+    <DI_ITEM Index="169" Name="" BufferOffset="169" Addr="DI11_10" Description=""/>
+    <DI_ITEM Index="170" Name="" BufferOffset="170" Addr="DI11_11" Description=""/>
+    <DI_ITEM Index="171" Name="" BufferOffset="171" Addr="DI11_12" Description=""/>
+    <DI_ITEM Index="172" Name="" BufferOffset="172" Addr="DI11_13" Description=""/>
+    <DI_ITEM Index="173" Name="" BufferOffset="173" Addr="DI11_14" Description=""/>
+    <DI_ITEM Index="174" Name="" BufferOffset="174" Addr="DI11_15" Description=""/>
+    <DI_ITEM Index="175" Name="" BufferOffset="175" Addr="DI11_16" Description=""/>
+    <DI_ITEM Index="176" Name="DI_Safety_Reset_LT1" BufferOffset="176" Addr="DI12_01" Description="Value=1，Reset按钮按下；Value=0，Reset按钮未按下"/>
+    <DI_ITEM Index="177" Name="DI_EMO_LT1" BufferOffset="177" Addr="DI12_02" Description="Value=1，LT整机EMO正常；Value=0，LT整机EMO不正常"/>
+    <DI_ITEM Index="178" Name="DI_DM_DOOR_LT1" BufferOffset="178" Addr="DI12_03" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="179" Name="DI_Sample_DOOR_LT1" BufferOffset="179" Addr="DI12_04" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="180" Name="DI_DM_DOOR_B_LT1" BufferOffset="180" Addr="DI12_05" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="181" Name="DI_UPW_DOOR_LT1" BufferOffset="181" Addr="DI12_06" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="182" Name="DI_CtrlBOX_DOOR_LT1" BufferOffset="182" Addr="DI12_07" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="183" Name="DI_Safety_Bypass_EN_LT1" BufferOffset="183" Addr="DI12_08" Description="Value=1，DI_Safety_Bypass Enable；Value=0，DI_Safety_Bypass Unable"/>
+    <DI_ITEM Index="184" Name="DI_LEAK1_LT1" BufferOffset="184" Addr="DI12_09" Description="Value=1，LT LEAK1正常；Value=0，LT LEAK1不正常"/>
+    <DI_ITEM Index="185" Name="DI_LT_EN1" BufferOffset="185" Addr="DI12_10" Description="Value=1，LT *正常；Value=0，LT *不正常"/>
+    <DI_ITEM Index="186" Name="DI_LEAK2_LT1" BufferOffset="186" Addr="DI12_11" Description="Value=1，LT LEAK2正常；Value=0，LT LEAK2不正常"/>
+    <DI_ITEM Index="187" Name="" BufferOffset="187" Addr="DI12_12" Description=""/>
+    <DI_ITEM Index="188" Name="" BufferOffset="188" Addr="DI12_13" Description=""/>
+    <DI_ITEM Index="189" Name="" BufferOffset="189" Addr="DI12_14" Description=""/>
+    <DI_ITEM Index="190" Name="" BufferOffset="190" Addr="DI12_15" Description=""/>
+    <DI_ITEM Index="191" Name="DI_Scrbber_LT1" BufferOffset="191" Addr="DI12_16" Description="Value=1，厂务信号 Enable；Value=0，厂务信号Unable"/>
+    <DI_ITEM Index="192" Name="DI_W9A_LT1A_bit0" BufferOffset="192" Addr="DI13_1" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="193" Name="DI_W9A_LT1A_bit1" BufferOffset="193" Addr="DI13_2" Description=""/>
+    <DI_ITEM Index="194" Name="DI_W9B_LT1A_bit0" BufferOffset="194" Addr="DI13_3" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="195" Name="DI_W9B_LT1A_bit1" BufferOffset="195" Addr="DI13_4" Description=""/>
+    <DI_ITEM Index="196" Name="DI_W7_LT1A_bit0" BufferOffset="196" Addr="DI13_5" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="197" Name="DI_W7_LT1A_bit1" BufferOffset="197" Addr="DI13_6" Description=""/>
+    <DI_ITEM Index="198" Name="DI_W6_LT1A_bit0" BufferOffset="198" Addr="DI13_7" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="199" Name="DI_W6_LT1A_bit1" BufferOffset="199" Addr="DI13_8" Description=""/>
+    <DI_ITEM Index="200" Name="DI_S4A_LT1A_bit0" BufferOffset="200" Addr="DI13_9" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="201" Name="DI_S4A_LT1A_bit1" BufferOffset="201" Addr="DI13_10" Description=""/>
+    <DI_ITEM Index="202" Name="DI_S4A_LT1A_bit2" BufferOffset="202" Addr="DI13_11" Description=""/>
+    <DI_ITEM Index="203" Name="DI_W9A_LT1B_bit0" BufferOffset="203" Addr="DI13_12" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="204" Name="DI_W9A_LT1B_bit1" BufferOffset="204" Addr="DI13_13" Description=""/>
+    <DI_ITEM Index="205" Name="DI_W9B_LT1B_bit0" BufferOffset="205" Addr="DI13_14" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="206" Name="DI_W9B_LT1B_bit1" BufferOffset="206" Addr="DI13_15" Description=""/>
+    <DI_ITEM Index="207" Name="DI_W7_LT1B_bit0" BufferOffset="207" Addr="DI13_16" Description="Value=00：旋转阀在运行中；"/>
+    <DI_ITEM Index="208" Name="DI_W7_LT1B_bit1" BufferOffset="208" Addr="DI14_1" Description="Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="209" Name="DI_W6_LT1B_bit0" BufferOffset="209" Addr="DI14_2" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="210" Name="DI_W6_LT1B_bit1" BufferOffset="210" Addr="DI14_3" Description=""/>
+    <DI_ITEM Index="211" Name="DI_S4A_LT1B_bit0" BufferOffset="211" Addr="DI14_4" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="212" Name="DI_S4A_LT1B_bit1" BufferOffset="212" Addr="DI14_5" Description=""/>
+    <DI_ITEM Index="213" Name="DI_S4A_LT1B_bit2" BufferOffset="213" Addr="DI14_6" Description=""/>
+    <DI_ITEM Index="214" Name="DI_W9A_LT1C_bit0" BufferOffset="214" Addr="DI14_7" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="215" Name="DI_W9A_LT1C_bit1" BufferOffset="215" Addr="DI14_8" Description=""/>
+    <DI_ITEM Index="216" Name="DI_W9B_LT1C_bit0" BufferOffset="216" Addr="DI14_9" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="217" Name="DI_W9B_LT1C_bit1" BufferOffset="217" Addr="DI14_10" Description=""/>
+    <DI_ITEM Index="218" Name="DI_W7_LT1C_bit0" BufferOffset="218" Addr="DI14_11" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="219" Name="DI_W7_LT1C_bit1" BufferOffset="219" Addr="DI14_12" Description=""/>
+    <DI_ITEM Index="220" Name="DI_W6_LT1C_bit0" BufferOffset="220" Addr="DI14_13" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="221" Name="DI_W6_LT1C_bit1" BufferOffset="221" Addr="DI14_14" Description=""/>
+    <DI_ITEM Index="222" Name="DI_S4A_LT1C_bit0" BufferOffset="222" Addr="DI14_15" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；"/>
+    <DI_ITEM Index="223" Name="DI_S4A_LT1C_bit1" BufferOffset="223" Addr="DI14_16" Description=""/>
+    <DI_ITEM Index="224" Name="DI_S4A_LT1C_bit2" BufferOffset="224" Addr="DI15_1" Description="Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="225" Name="DI_W9A_LT1D_bit0" BufferOffset="225" Addr="DI15_2" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="226" Name="DI_W9A_LT1D_bit1" BufferOffset="226" Addr="DI15_3" Description=""/>
+    <DI_ITEM Index="227" Name="DI_W9B_LT1D_bit0" BufferOffset="227" Addr="DI15_4" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="228" Name="DI_W9B_LT1D_bit1" BufferOffset="228" Addr="DI15_5" Description=""/>
+    <DI_ITEM Index="229" Name="DI_W7_LT1D_bit0" BufferOffset="229" Addr="DI15_6" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="230" Name="DI_W7_LT1D_bit1" BufferOffset="230" Addr="DI15_7" Description=""/>
+    <DI_ITEM Index="231" Name="DI_W6_LT1D_bit0" BufferOffset="231" Addr="DI15_8" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="232" Name="DI_W6_LT1D_bit1" BufferOffset="232" Addr="DI15_9" Description=""/>
+    <DI_ITEM Index="233" Name="DI_S4A_LT1D_bit0" BufferOffset="233" Addr="DI15_10" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="234" Name="DI_S4A_LT1D_bit1" BufferOffset="234" Addr="DI15_11" Description=""/>
+    <DI_ITEM Index="235" Name="DI_S4A_LT1D_bit2" BufferOffset="235" Addr="DI15_12" Description=""/>
+    <DI_ITEM Index="236" Name="" BufferOffset="236" Addr="DI15_13" Description=""/>
+    <DI_ITEM Index="237" Name="" BufferOffset="237" Addr="DI15_14" Description=""/>
+    <DI_ITEM Index="238" Name="" BufferOffset="238" Addr="DI15_15" Description=""/>
+    <DI_ITEM Index="239" Name="" BufferOffset="239" Addr="DI15_16" Description=""/>
+    <DI_ITEM Index="240" Name="DI_CDA_Overall_LT1" BufferOffset="240" Addr="DI16_01" Description="Value=1，LT* CDA正常；Value=0，LT* CDA异常"/>
+    <DI_ITEM Index="241" Name="DI_LT1A1_High_LT1" BufferOffset="241" Addr="DI16_02" Description="Value=1，LT* LT1A1压力高；Value=0，LT* LT1A1压力未高"/>
+    <DI_ITEM Index="242" Name="DI_LT1A1_Low_LT1" BufferOffset="242" Addr="DI16_03" Description="Value=1，LT* LT1A1压力低；Value=0，LT* LT1A1压力未低"/>
+    <DI_ITEM Index="243" Name="DI_LT1A2_High_LT1" BufferOffset="243" Addr="DI16_04" Description="Value=1，LT* LT1A2压力高；Value=0，LT* LT1A2压力未高"/>
+    <DI_ITEM Index="244" Name="DI_LT1A2_Low_LT1" BufferOffset="244" Addr="DI16_05" Description="Value=1，LT* LT1A2压力低；Value=0，LT* LT1A2压力未低"/>
+    <DI_ITEM Index="245" Name="DI_LT1B1_High_LT1" BufferOffset="245" Addr="DI16_06" Description="Value=1，LT* LT1B1压力高；Value=0，LT* LT1B1压力未高"/>
+    <DI_ITEM Index="246" Name="DI_LT1B1_Low_LT1" BufferOffset="246" Addr="DI16_07" Description="Value=1，LT* LT1B1压力低；Value=0，LT* LT1B1压力未低"/>
+    <DI_ITEM Index="247" Name="" BufferOffset="247" Addr="DI16_08" Description=""/>
+    <DI_ITEM Index="248" Name="" BufferOffset="248" Addr="DI16_9" Description=""/>
+    <DI_ITEM Index="249" Name="" BufferOffset="249" Addr="DI16_10" Description=""/>
+    <DI_ITEM Index="250" Name="" BufferOffset="250" Addr="DI16_11" Description=""/>
+    <DI_ITEM Index="251" Name="" BufferOffset="251" Addr="DI16_12" Description=""/>
+    <DI_ITEM Index="252" Name="" BufferOffset="252" Addr="DI16_13" Description=""/>
+    <DI_ITEM Index="253" Name="" BufferOffset="253" Addr="DI16_14" Description=""/>
+    <DI_ITEM Index="254" Name="" BufferOffset="254" Addr="DI16_15" Description=""/>
+    <DI_ITEM Index="255" Name="" BufferOffset="255" Addr="DI16_16" Description=""/>
+    <DI_ITEM Index="256" Name="DI_LT1B2_High_LT1" BufferOffset="256" Addr="DI17_01" Description="Value=1，LT* LT1B2压力高；Value=0，LT* LT1B2压力未高"/>
+    <DI_ITEM Index="257" Name="DI_LT1B2_Low_LT1" BufferOffset="257" Addr="DI17_02" Description="Value=1，LT* LT1B2压力低；Value=0，LT* LT1B2压力未低"/>
+    <DI_ITEM Index="258" Name="DI_LT1C1_High_LT1" BufferOffset="258" Addr="DI17_03" Description="Value=1，LT* LT1C1压力高；Value=0，LT* LT1C1压力未高"/>
+    <DI_ITEM Index="259" Name="DI_LT1C1_Low_LT1" BufferOffset="259" Addr="DI17_04" Description="Value=1，LT* LT1C1压力低；Value=0，LT* LT1C1压力未低"/>
+    <DI_ITEM Index="260" Name="DI_LT1C2_High_LT1" BufferOffset="260" Addr="DI17_05" Description="Value=1，LT* LT1C2压力高；Value=0，LT* LT1C2压力未高"/>
+    <DI_ITEM Index="261" Name="DI_LT1C2_Low_LT1" BufferOffset="261" Addr="DI17_06" Description="Value=1，LT* LT1C2压力低；Value=0，LT* LT1C2压力未低"/>
+    <DI_ITEM Index="262" Name="DI_LT1D1_High_LT1" BufferOffset="262" Addr="DI17_07" Description="Value=1，LT* LT1D1压力高；Value=0，LT* LT1D1压力未高"/>
+    <DI_ITEM Index="263" Name="DI_LT1D1_Low_LT1" BufferOffset="263" Addr="DI17_08" Description="Value=1，LT* LT1D1压力低；Value=0，LT* LT1D1压力未低"/>
+    <DI_ITEM Index="264" Name="" BufferOffset="264" Addr="DI17_9" Description=""/>
+    <DI_ITEM Index="265" Name="" BufferOffset="265" Addr="DI17_10" Description=""/>
+    <DI_ITEM Index="266" Name="" BufferOffset="266" Addr="DI17_11" Description=""/>
+    <DI_ITEM Index="267" Name="" BufferOffset="267" Addr="DI17_12" Description=""/>
+    <DI_ITEM Index="268" Name="" BufferOffset="268" Addr="DI17_13" Description=""/>
+    <DI_ITEM Index="269" Name="" BufferOffset="269" Addr="DI17_14" Description=""/>
+    <DI_ITEM Index="270" Name="" BufferOffset="270" Addr="DI17_15" Description=""/>
+    <DI_ITEM Index="271" Name="" BufferOffset="271" Addr="DI17_16" Description=""/>
+    <DI_ITEM Index="272" Name="DI_LT1D2_High_LT1" BufferOffset="272" Addr="DI18_01" Description="Value=1，LT* LT1D2压力高；Value=0，LT* LT1D2压力未高"/>
+    <DI_ITEM Index="273" Name="DI_LT1D2_Low_LT1" BufferOffset="273" Addr="DI18_02" Description="Value=1，LT* LT1D2压力低；Value=0，LT* LT1D2压力未低"/>
+    <DI_ITEM Index="274" Name="DI_UPW_Flow_High_LT1" BufferOffset="274" Addr="DI18_03" Description="Value=1，LT*UPW流量高；Value=0，LT* UPW流量未高"/>
+    <DI_ITEM Index="275" Name="DI_UPW_Flow_Low_LT1" BufferOffset="275" Addr="DI18_04" Description="Value=1，LT* UPW流量低；Value=0，LT* UPW流量未低"/>
+    <DI_ITEM Index="276" Name="DI_DIFF1_LT1" BufferOffset="276" Addr="DI18_05" Description="Value=1，风压正常；Value=0，风压正常"/>
+    <DI_ITEM Index="277" Name="" BufferOffset="277" Addr="DI18_06" Description=""/>
+    <DI_ITEM Index="278" Name="" BufferOffset="278" Addr="DI18_07" Description=""/>
+    <DI_ITEM Index="279" Name="" BufferOffset="279" Addr="DI18_08" Description=""/>
+    <DI_ITEM Index="280" Name="" BufferOffset="280" Addr="DI18_9" Description=""/>
+    <DI_ITEM Index="281" Name="" BufferOffset="281" Addr="DI18_10" Description=""/>
+    <DI_ITEM Index="282" Name="" BufferOffset="282" Addr="DI18_11" Description=""/>
+    <DI_ITEM Index="283" Name="" BufferOffset="283" Addr="DI18_12" Description=""/>
+    <DI_ITEM Index="284" Name="" BufferOffset="284" Addr="DI18_13" Description=""/>
+    <DI_ITEM Index="285" Name="" BufferOffset="285" Addr="DI18_14" Description=""/>
+    <DI_ITEM Index="286" Name="" BufferOffset="286" Addr="DI18_15" Description=""/>
+    <DI_ITEM Index="287" Name="" BufferOffset="287" Addr="DI18_16" Description=""/>
+    <DI_ITEM Index="320" Name="" BufferOffset="320" Addr="DI21_01" Description=""/>
+    <DI_ITEM Index="321" Name="" BufferOffset="321" Addr="DI21_02" Description=""/>
+    <DI_ITEM Index="322" Name="" BufferOffset="322" Addr="DI21_03" Description=""/>
+    <DI_ITEM Index="323" Name="" BufferOffset="323" Addr="DI21_04" Description=""/>
+    <DI_ITEM Index="324" Name="" BufferOffset="324" Addr="DI21_05" Description=""/>
+    <DI_ITEM Index="325" Name="" BufferOffset="325" Addr="DI21_06" Description=""/>
+    <DI_ITEM Index="326" Name="" BufferOffset="326" Addr="DI21_07" Description=""/>
+    <DI_ITEM Index="327" Name="" BufferOffset="327" Addr="DI21_08" Description=""/>
+    <DI_ITEM Index="328" Name="" BufferOffset="328" Addr="DI21_09" Description=""/>
+    <DI_ITEM Index="329" Name="" BufferOffset="329" Addr="DI21_10" Description=""/>
+    <DI_ITEM Index="330" Name="" BufferOffset="330" Addr="DI21_11" Description=""/>
+    <DI_ITEM Index="331" Name="" BufferOffset="331" Addr="DI21_12" Description=""/>
+    <DI_ITEM Index="332" Name="" BufferOffset="332" Addr="DI21_13" Description=""/>
+    <DI_ITEM Index="333" Name="" BufferOffset="333" Addr="DI21_14" Description=""/>
+    <DI_ITEM Index="334" Name="" BufferOffset="334" Addr="DI21_15" Description=""/>
+    <DI_ITEM Index="335" Name="" BufferOffset="335" Addr="DI21_16" Description=""/>
+    <DI_ITEM Index="336" Name="DI_Safety_Reset_LT2" BufferOffset="336" Addr="DI22_01" Description="Value=1，Reset按钮按下；Value=0，Reset按钮未按下"/>
+    <DI_ITEM Index="337" Name="DI_EMO_LT2" BufferOffset="337" Addr="DI22_02" Description="Value=1，LT整机EMO正常；Value=0，LT整机EMO不正常"/>
+    <DI_ITEM Index="338" Name="DI_DM_DOOR_LT2" BufferOffset="338" Addr="DI22_03" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="339" Name="DI_Sample_DOOR_LT2" BufferOffset="339" Addr="DI22_04" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="340" Name="DI_DM_DOOR_B_LT2" BufferOffset="340" Addr="DI22_05" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="341" Name="DI_UPW_DOOR_LT2" BufferOffset="341" Addr="DI22_06" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="342" Name="DI_CtrlBOX_DOOR_LT2" BufferOffset="342" Addr="DI22_07" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="343" Name="DI_Safety_Bypass_EN_LT2" BufferOffset="343" Addr="DI22_08" Description="Value=1，DI_Safety_Bypass Enable；Value=0，DI_Safety_Bypass Unable"/>
+    <DI_ITEM Index="344" Name="DI_LEAK1_LT2" BufferOffset="344" Addr="DI22_09" Description="Value=1，LT LEAK1正常；Value=0，LT LEAK1不正常"/>
+    <DI_ITEM Index="345" Name="DI_LT_EN2" BufferOffset="345" Addr="DI22_10" Description="Value=1，LT *正常；Value=0，LT *不正常"/>
+    <DI_ITEM Index="346" Name="DI_LEAK2_LT2" BufferOffset="346" Addr="DI22_11" Description="Value=1，LT LEAK2正常；Value=0，LT LEAK2不正常"/>
+    <DI_ITEM Index="347" Name="" BufferOffset="347" Addr="DI22_12" Description=""/>
+    <DI_ITEM Index="348" Name="" BufferOffset="348" Addr="DI22_13" Description=""/>
+    <DI_ITEM Index="349" Name="" BufferOffset="349" Addr="DI22_14" Description=""/>
+    <DI_ITEM Index="350" Name="" BufferOffset="350" Addr="DI22_15" Description=""/>
+    <DI_ITEM Index="351" Name="DI_Scrbber_LT2" BufferOffset="351" Addr="DI22_16" Description="Value=1，厂务信号 Enable；Value=0，厂务信号Unable"/>
+    <DI_ITEM Index="352" Name="DI_W9A_LT2A_bit0" BufferOffset="352" Addr="DI23_1" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="353" Name="DI_W9A_LT2A_bit1" BufferOffset="353" Addr="DI23_2" Description=""/>
+    <DI_ITEM Index="354" Name="DI_W9B_LT2A_bit0" BufferOffset="354" Addr="DI23_3" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="355" Name="DI_W9B_LT2A_bit1" BufferOffset="355" Addr="DI23_4" Description=""/>
+    <DI_ITEM Index="356" Name="DI_W7_LT2A_bit0" BufferOffset="356" Addr="DI23_5" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="357" Name="DI_W7_LT2A_bit1" BufferOffset="357" Addr="DI23_6" Description=""/>
+    <DI_ITEM Index="358" Name="DI_W6_LT2A_bit0" BufferOffset="358" Addr="DI23_7" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="359" Name="DI_W6_LT2A_bit1" BufferOffset="359" Addr="DI23_8" Description=""/>
+    <DI_ITEM Index="360" Name="DI_S4A_LT2A_bit0" BufferOffset="360" Addr="DI23_9" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="361" Name="DI_S4A_LT2A_bit1" BufferOffset="361" Addr="DI23_10" Description=""/>
+    <DI_ITEM Index="362" Name="DI_S4A_LT2A_bit2" BufferOffset="362" Addr="DI23_11" Description=""/>
+    <DI_ITEM Index="363" Name="DI_W9A_LT2B_bit0" BufferOffset="363" Addr="DI23_12" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="364" Name="DI_W9A_LT2B_bit1" BufferOffset="364" Addr="DI23_13" Description=""/>
+    <DI_ITEM Index="365" Name="DI_W9B_LT2B_bit0" BufferOffset="365" Addr="DI23_14" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="366" Name="DI_W9B_LT2B_bit1" BufferOffset="366" Addr="DI23_15" Description=""/>
+    <DI_ITEM Index="367" Name="DI_W7_LT2B_bit0" BufferOffset="367" Addr="DI23_16" Description="Value=00：旋转阀在运行中；"/>
+    <DI_ITEM Index="368" Name="DI_W7_LT2B_bit1" BufferOffset="368" Addr="DI24_1" Description="Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="369" Name="DI_W6_LT2B_bit0" BufferOffset="369" Addr="DI24_2" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="370" Name="DI_W6_LT2B_bit1" BufferOffset="370" Addr="DI24_3" Description=""/>
+    <DI_ITEM Index="371" Name="DI_S4A_LT2B_bit0" BufferOffset="371" Addr="DI24_4" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="372" Name="DI_S4A_LT2B_bit1" BufferOffset="372" Addr="DI24_5" Description=""/>
+    <DI_ITEM Index="373" Name="DI_S4A_LT2B_bit2" BufferOffset="373" Addr="DI24_6" Description=""/>
+    <DI_ITEM Index="374" Name="DI_W9A_LT2C_bit0" BufferOffset="374" Addr="DI24_7" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="375" Name="DI_W9A_LT2C_bit1" BufferOffset="375" Addr="DI24_8" Description=""/>
+    <DI_ITEM Index="376" Name="DI_W9B_LT2C_bit0" BufferOffset="376" Addr="DI24_9" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="377" Name="DI_W9B_LT2C_bit1" BufferOffset="377" Addr="DI24_10" Description=""/>
+    <DI_ITEM Index="378" Name="DI_W7_LT2C_bit0" BufferOffset="378" Addr="DI24_11" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="379" Name="DI_W7_LT2C_bit1" BufferOffset="379" Addr="DI24_12" Description=""/>
+    <DI_ITEM Index="380" Name="DI_W6_LT2C_bit0" BufferOffset="380" Addr="DI24_13" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="381" Name="DI_W6_LT2C_bit1" BufferOffset="381" Addr="DI24_14" Description=""/>
+    <DI_ITEM Index="382" Name="DI_S4A_LT2C_bit0" BufferOffset="382" Addr="DI24_15" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；"/>
+    <DI_ITEM Index="383" Name="DI_S4A_LT2C_bit1" BufferOffset="383" Addr="DI24_16" Description=""/>
+    <DI_ITEM Index="384" Name="DI_S4A_LT2C_bit2" BufferOffset="384" Addr="DI25_1" Description="Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="385" Name="DI_W9A_LT2D_bit0" BufferOffset="385" Addr="DI25_2" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="386" Name="DI_W9A_LT2D_bit1" BufferOffset="386" Addr="DI25_3" Description=""/>
+    <DI_ITEM Index="387" Name="DI_W9B_LT2D_bit0" BufferOffset="387" Addr="DI25_4" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="388" Name="DI_W9B_LT2D_bit1" BufferOffset="388" Addr="DI25_5" Description=""/>
+    <DI_ITEM Index="389" Name="DI_W7_LT2D_bit0" BufferOffset="389" Addr="DI25_6" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="390" Name="DI_W7_LT2D_bit1" BufferOffset="390" Addr="DI25_7" Description=""/>
+    <DI_ITEM Index="391" Name="DI_W6_LT2D_bit0" BufferOffset="391" Addr="DI25_8" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="392" Name="DI_W6_LT2D_bit1" BufferOffset="392" Addr="DI25_9" Description=""/>
+    <DI_ITEM Index="393" Name="DI_S4A_LT2D_bit0" BufferOffset="393" Addr="DI25_10" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="394" Name="DI_S4A_LT2D_bit1" BufferOffset="394" Addr="DI25_11" Description=""/>
+    <DI_ITEM Index="395" Name="DI_S4A_LT2D_bit2" BufferOffset="395" Addr="DI25_12" Description=""/>
+    <DI_ITEM Index="396" Name="" BufferOffset="396" Addr="DI25_13" Description=""/>
+    <DI_ITEM Index="397" Name="" BufferOffset="397" Addr="DI25_14" Description=""/>
+    <DI_ITEM Index="398" Name="" BufferOffset="398" Addr="DI25_15" Description=""/>
+    <DI_ITEM Index="399" Name="" BufferOffset="399" Addr="DI25_16" Description=""/>
+    <DI_ITEM Index="400" Name="DI_CDA_Overall_LT2" BufferOffset="400" Addr="DI26_01" Description="Value=1，LT* CDA正常；Value=0，LT* CDA异常"/>
+    <DI_ITEM Index="401" Name="DI_LT1A1_High_LT2" BufferOffset="401" Addr="DI26_02" Description="Value=1，LT* LT1A1压力高；Value=0，LT* LT1A1压力未高"/>
+    <DI_ITEM Index="402" Name="DI_LT1A1_Low_LT2" BufferOffset="402" Addr="DI26_03" Description="Value=1，LT* LT1A1压力低；Value=0，LT* LT1A1压力未低"/>
+    <DI_ITEM Index="403" Name="DI_LT1A2_High_LT2" BufferOffset="403" Addr="DI26_04" Description="Value=1，LT* LT1A2压力高；Value=0，LT* LT1A2压力未高"/>
+    <DI_ITEM Index="404" Name="DI_LT1A2_Low_LT2" BufferOffset="404" Addr="DI26_05" Description="Value=1，LT* LT1A2压力低；Value=0，LT* LT1A2压力未低"/>
+    <DI_ITEM Index="405" Name="DI_LT1B1_High_LT2" BufferOffset="405" Addr="DI26_06" Description="Value=1，LT* LT1B1压力高；Value=0，LT* LT1B1压力未高"/>
+    <DI_ITEM Index="406" Name="DI_LT1B1_Low_LT2" BufferOffset="406" Addr="DI26_07" Description="Value=1，LT* LT1B1压力低；Value=0，LT* LT1B1压力未低"/>
+    <DI_ITEM Index="407" Name="" BufferOffset="407" Addr="DI26_08" Description=""/>
+    <DI_ITEM Index="408" Name="" BufferOffset="408" Addr="DI26_9" Description=""/>
+    <DI_ITEM Index="409" Name="" BufferOffset="409" Addr="DI26_10" Description=""/>
+    <DI_ITEM Index="410" Name="" BufferOffset="410" Addr="DI26_11" Description=""/>
+    <DI_ITEM Index="411" Name="" BufferOffset="411" Addr="DI26_12" Description=""/>
+    <DI_ITEM Index="412" Name="" BufferOffset="412" Addr="DI26_13" Description=""/>
+    <DI_ITEM Index="413" Name="" BufferOffset="413" Addr="DI26_14" Description=""/>
+    <DI_ITEM Index="414" Name="" BufferOffset="414" Addr="DI26_15" Description=""/>
+    <DI_ITEM Index="415" Name="" BufferOffset="415" Addr="DI26_16" Description=""/>
+    <DI_ITEM Index="416" Name="DI_LT1B2_High_LT2" BufferOffset="416" Addr="DI27_01" Description="Value=1，LT* LT1B2压力高；Value=0，LT* LT1B2压力未高"/>
+    <DI_ITEM Index="417" Name="DI_LT1B2_Low_LT2" BufferOffset="417" Addr="DI27_02" Description="Value=1，LT* LT1B2压力低；Value=0，LT* LT1B2压力未低"/>
+    <DI_ITEM Index="418" Name="DI_LT1C1_High_LT2" BufferOffset="418" Addr="DI27_03" Description="Value=1，LT* LT1C1压力高；Value=0，LT* LT1C1压力未高"/>
+    <DI_ITEM Index="419" Name="DI_LT1C1_Low_LT2" BufferOffset="419" Addr="DI27_04" Description="Value=1，LT* LT1C1压力低；Value=0，LT* LT1C1压力未低"/>
+    <DI_ITEM Index="420" Name="DI_LT1C2_High_LT2" BufferOffset="420" Addr="DI27_05" Description="Value=1，LT* LT1C2压力高；Value=0，LT* LT1C2压力未高"/>
+    <DI_ITEM Index="421" Name="DI_LT1C2_Low_LT2" BufferOffset="421" Addr="DI27_06" Description="Value=1，LT* LT1C2压力低；Value=0，LT* LT1C2压力未低"/>
+    <DI_ITEM Index="422" Name="DI_LT1D1_High_LT2" BufferOffset="422" Addr="DI27_07" Description="Value=1，LT* LT1D1压力高；Value=0，LT* LT1D1压力未高"/>
+    <DI_ITEM Index="423" Name="DI_LT1D1_Low_LT2" BufferOffset="423" Addr="DI27_08" Description="Value=1，LT* LT1D1压力低；Value=0，LT* LT1D1压力未低"/>
+    <DI_ITEM Index="424" Name="" BufferOffset="424" Addr="DI27_9" Description=""/>
+    <DI_ITEM Index="425" Name="" BufferOffset="425" Addr="DI27_10" Description=""/>
+    <DI_ITEM Index="426" Name="" BufferOffset="426" Addr="DI27_11" Description=""/>
+    <DI_ITEM Index="427" Name="" BufferOffset="427" Addr="DI27_12" Description=""/>
+    <DI_ITEM Index="428" Name="" BufferOffset="428" Addr="DI27_13" Description=""/>
+    <DI_ITEM Index="429" Name="" BufferOffset="429" Addr="DI27_14" Description=""/>
+    <DI_ITEM Index="430" Name="" BufferOffset="430" Addr="DI27_15" Description=""/>
+    <DI_ITEM Index="431" Name="" BufferOffset="431" Addr="DI27_16" Description=""/>
+    <DI_ITEM Index="432" Name="DI_LT1D2_High_LT2" BufferOffset="432" Addr="DI28_01" Description="Value=1，LT* LT1D2压力高；Value=0，LT* LT1D2压力未高"/>
+    <DI_ITEM Index="433" Name="DI_LT1D2_Low_LT2" BufferOffset="433" Addr="DI28_02" Description="Value=1，LT* LT1D2压力低；Value=0，LT* LT1D2压力未低"/>
+    <DI_ITEM Index="434" Name="DI_UPW_Flow_High_LT2" BufferOffset="434" Addr="DI28_03" Description="Value=1，LT*UPW流量高；Value=0，LT* UPW流量未高"/>
+    <DI_ITEM Index="435" Name="DI_UPW_Flow_Low_LT2" BufferOffset="435" Addr="DI28_04" Description="Value=1，LT* UPW流量低；Value=0，LT* UPW流量未低"/>
+    <DI_ITEM Index="436" Name="DI_DIFF1_LT2" BufferOffset="436" Addr="DI28_05" Description="Value=1，风压正常；Value=0，风压正常"/>
+    <DI_ITEM Index="437" Name="" BufferOffset="437" Addr="DI28_06" Description=""/>
+    <DI_ITEM Index="438" Name="" BufferOffset="438" Addr="DI28_07" Description=""/>
+    <DI_ITEM Index="439" Name="" BufferOffset="439" Addr="DI28_08" Description=""/>
+    <DI_ITEM Index="440" Name="" BufferOffset="440" Addr="DI28_9" Description=""/>
+    <DI_ITEM Index="441" Name="" BufferOffset="441" Addr="DI28_10" Description=""/>
+    <DI_ITEM Index="442" Name="" BufferOffset="442" Addr="DI28_11" Description=""/>
+    <DI_ITEM Index="443" Name="" BufferOffset="443" Addr="DI28_12" Description=""/>
+    <DI_ITEM Index="444" Name="" BufferOffset="444" Addr="DI28_13" Description=""/>
+    <DI_ITEM Index="445" Name="" BufferOffset="445" Addr="DI28_14" Description=""/>
+    <DI_ITEM Index="446" Name="" BufferOffset="446" Addr="DI28_15" Description=""/>
+    <DI_ITEM Index="447" Name="" BufferOffset="447" Addr="DI28_16" Description=""/>
+    <DI_ITEM Index="480" Name="" BufferOffset="480" Addr="DI31_01" Description=""/>
+    <DI_ITEM Index="481" Name="" BufferOffset="481" Addr="DI31_02" Description=""/>
+    <DI_ITEM Index="482" Name="" BufferOffset="482" Addr="DI31_03" Description=""/>
+    <DI_ITEM Index="483" Name="" BufferOffset="483" Addr="DI31_04" Description=""/>
+    <DI_ITEM Index="484" Name="" BufferOffset="484" Addr="DI31_05" Description=""/>
+    <DI_ITEM Index="485" Name="" BufferOffset="485" Addr="DI31_06" Description=""/>
+    <DI_ITEM Index="486" Name="" BufferOffset="486" Addr="DI31_07" Description=""/>
+    <DI_ITEM Index="487" Name="" BufferOffset="487" Addr="DI31_08" Description=""/>
+    <DI_ITEM Index="488" Name="" BufferOffset="488" Addr="DI31_09" Description=""/>
+    <DI_ITEM Index="489" Name="" BufferOffset="489" Addr="DI31_10" Description=""/>
+    <DI_ITEM Index="490" Name="" BufferOffset="490" Addr="DI31_11" Description=""/>
+    <DI_ITEM Index="491" Name="" BufferOffset="491" Addr="DI31_12" Description=""/>
+    <DI_ITEM Index="492" Name="" BufferOffset="492" Addr="DI31_13" Description=""/>
+    <DI_ITEM Index="493" Name="" BufferOffset="493" Addr="DI31_14" Description=""/>
+    <DI_ITEM Index="494" Name="" BufferOffset="494" Addr="DI31_15" Description=""/>
+    <DI_ITEM Index="495" Name="" BufferOffset="495" Addr="DI31_16" Description=""/>
+    <DI_ITEM Index="496" Name="DI_Safety_Reset_LT3" BufferOffset="496" Addr="DI32_01" Description="Value=1，Reset按钮按下；Value=0，Reset按钮未按下"/>
+    <DI_ITEM Index="497" Name="DI_EMO_LT3" BufferOffset="497" Addr="DI32_02" Description="Value=1，LT整机EMO正常；Value=0，LT整机EMO不正常"/>
+    <DI_ITEM Index="498" Name="DI_DM_DOOR_LT3" BufferOffset="498" Addr="DI32_03" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="499" Name="DI_Sample_DOOR_LT3" BufferOffset="499" Addr="DI32_04" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="500" Name="DI_DM_DOOR_B_LT3" BufferOffset="500" Addr="DI32_05" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="501" Name="DI_UPW_DOOR_LT3" BufferOffset="501" Addr="DI32_06" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="502" Name="DI_CtrlBOX_DOOR_LT3" BufferOffset="502" Addr="DI32_07" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="503" Name="DI_Safety_Bypass_EN_LT3" BufferOffset="503" Addr="DI32_08" Description="Value=1，DI_Safety_Bypass Enable；Value=0，DI_Safety_Bypass Unable"/>
+    <DI_ITEM Index="504" Name="DI_LEAK1_LT3" BufferOffset="504" Addr="DI32_09" Description="Value=1，LT LEAK1正常；Value=0，LT LEAK1不正常"/>
+    <DI_ITEM Index="505" Name="DI_LT_EN3" BufferOffset="505" Addr="DI32_10" Description="Value=1，LT *正常；Value=0，LT *不正常"/>
+    <DI_ITEM Index="506" Name="DI_LEAK2_LT3" BufferOffset="506" Addr="DI32_11" Description="Value=1，LT LEAK2正常；Value=0，LT LEAK2不正常"/>
+    <DI_ITEM Index="507" Name="" BufferOffset="507" Addr="DI32_12" Description=""/>
+    <DI_ITEM Index="508" Name="" BufferOffset="508" Addr="DI32_13" Description=""/>
+    <DI_ITEM Index="509" Name="" BufferOffset="509" Addr="DI32_14" Description=""/>
+    <DI_ITEM Index="510" Name="" BufferOffset="510" Addr="DI32_15" Description=""/>
+    <DI_ITEM Index="511" Name="DI_Scrbber_LT3" BufferOffset="511" Addr="DI32_16" Description="Value=1，厂务信号 Enable；Value=0，厂务信号Unable"/>
+    <DI_ITEM Index="512" Name="DI_W9A_LT3A_bit0" BufferOffset="512" Addr="DI33_1" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="513" Name="DI_W9A_LT3A_bit1" BufferOffset="513" Addr="DI33_2" Description=""/>
+    <DI_ITEM Index="514" Name="DI_W9B_LT3A_bit0" BufferOffset="514" Addr="DI33_3" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="515" Name="DI_W9B_LT3A_bit1" BufferOffset="515" Addr="DI33_4" Description=""/>
+    <DI_ITEM Index="516" Name="DI_W7_LT3A_bit0" BufferOffset="516" Addr="DI33_5" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="517" Name="DI_W7_LT3A_bit1" BufferOffset="517" Addr="DI33_6" Description=""/>
+    <DI_ITEM Index="518" Name="DI_W6_LT3A_bit0" BufferOffset="518" Addr="DI33_7" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="519" Name="DI_W6_LT3A_bit1" BufferOffset="519" Addr="DI33_8" Description=""/>
+    <DI_ITEM Index="520" Name="DI_S4A_LT3A_bit0" BufferOffset="520" Addr="DI33_9" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="521" Name="DI_S4A_LT3A_bit1" BufferOffset="521" Addr="DI33_10" Description=""/>
+    <DI_ITEM Index="522" Name="DI_S4A_LT3A_bit2" BufferOffset="522" Addr="DI33_11" Description=""/>
+    <DI_ITEM Index="523" Name="DI_W9A_LT3B_bit0" BufferOffset="523" Addr="DI33_12" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="524" Name="DI_W9A_LT3B_bit1" BufferOffset="524" Addr="DI33_13" Description=""/>
+    <DI_ITEM Index="525" Name="DI_W9B_LT3B_bit0" BufferOffset="525" Addr="DI33_14" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="526" Name="DI_W9B_LT3B_bit1" BufferOffset="526" Addr="DI33_15" Description=""/>
+    <DI_ITEM Index="527" Name="DI_W7_LT3B_bit0" BufferOffset="527" Addr="DI33_16" Description="Value=00：旋转阀在运行中；"/>
+    <DI_ITEM Index="528" Name="DI_W7_LT3B_bit1" BufferOffset="528" Addr="DI34_1" Description="Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="529" Name="DI_W6_LT3B_bit0" BufferOffset="529" Addr="DI34_2" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="530" Name="DI_W6_LT3B_bit1" BufferOffset="530" Addr="DI34_3" Description=""/>
+    <DI_ITEM Index="531" Name="DI_S4A_LT3B_bit0" BufferOffset="531" Addr="DI34_4" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="532" Name="DI_S4A_LT3B_bit1" BufferOffset="532" Addr="DI34_5" Description=""/>
+    <DI_ITEM Index="533" Name="DI_S4A_LT3B_bit2" BufferOffset="533" Addr="DI34_6" Description=""/>
+    <DI_ITEM Index="534" Name="DI_W9A_LT3C_bit0" BufferOffset="534" Addr="DI34_7" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="535" Name="DI_W9A_LT3C_bit1" BufferOffset="535" Addr="DI34_8" Description=""/>
+    <DI_ITEM Index="536" Name="DI_W9B_LT3C_bit0" BufferOffset="536" Addr="DI34_9" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="537" Name="DI_W9B_LT3C_bit1" BufferOffset="537" Addr="DI34_10" Description=""/>
+    <DI_ITEM Index="538" Name="DI_W7_LT3C_bit0" BufferOffset="538" Addr="DI34_11" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="539" Name="DI_W7_LT3C_bit1" BufferOffset="539" Addr="DI34_12" Description=""/>
+    <DI_ITEM Index="540" Name="DI_W6_LT3C_bit0" BufferOffset="540" Addr="DI34_13" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="541" Name="DI_W6_LT3C_bit1" BufferOffset="541" Addr="DI34_14" Description=""/>
+    <DI_ITEM Index="542" Name="DI_S4A_LT3C_bit0" BufferOffset="542" Addr="DI34_15" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；"/>
+    <DI_ITEM Index="543" Name="DI_S4A_LT3C_bit1" BufferOffset="543" Addr="DI34_16" Description=""/>
+    <DI_ITEM Index="544" Name="DI_S4A_LT3C_bit2" BufferOffset="544" Addr="DI35_1" Description="Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="545" Name="DI_W9A_LT3D_bit0" BufferOffset="545" Addr="DI35_2" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="546" Name="DI_W9A_LT3D_bit1" BufferOffset="546" Addr="DI35_3" Description=""/>
+    <DI_ITEM Index="547" Name="DI_W9B_LT3D_bit0" BufferOffset="547" Addr="DI35_4" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="548" Name="DI_W9B_LT3D_bit1" BufferOffset="548" Addr="DI35_5" Description=""/>
+    <DI_ITEM Index="549" Name="DI_W7_LT3D_bit0" BufferOffset="549" Addr="DI35_6" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="550" Name="DI_W7_LT3D_bit1" BufferOffset="550" Addr="DI35_7" Description=""/>
+    <DI_ITEM Index="551" Name="DI_W6_LT3D_bit0" BufferOffset="551" Addr="DI35_8" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="552" Name="DI_W6_LT3D_bit1" BufferOffset="552" Addr="DI35_9" Description=""/>
+    <DI_ITEM Index="553" Name="DI_S4A_LT3D_bit0" BufferOffset="553" Addr="DI35_10" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="554" Name="DI_S4A_LT3D_bit1" BufferOffset="554" Addr="DI35_11" Description=""/>
+    <DI_ITEM Index="555" Name="DI_S4A_LT3D_bit2" BufferOffset="555" Addr="DI35_12" Description=""/>
+    <DI_ITEM Index="556" Name="" BufferOffset="556" Addr="DI35_13" Description=""/>
+    <DI_ITEM Index="557" Name="" BufferOffset="557" Addr="DI35_14" Description=""/>
+    <DI_ITEM Index="558" Name="" BufferOffset="558" Addr="DI35_15" Description=""/>
+    <DI_ITEM Index="559" Name="" BufferOffset="559" Addr="DI35_16" Description=""/>
+    <DI_ITEM Index="560" Name="DI_CDA_Overall_LT3" BufferOffset="560" Addr="DI36_01" Description="Value=1，LT* CDA正常；Value=0，LT* CDA异常"/>
+    <DI_ITEM Index="561" Name="DI_LT1A1_High_LT3" BufferOffset="561" Addr="DI36_02" Description="Value=1，LT* LT1A1压力高；Value=0，LT* LT1A1压力未高"/>
+    <DI_ITEM Index="562" Name="DI_LT1A1_Low_LT3" BufferOffset="562" Addr="DI36_03" Description="Value=1，LT* LT1A1压力低；Value=0，LT* LT1A1压力未低"/>
+    <DI_ITEM Index="563" Name="DI_LT1A2_High_LT3" BufferOffset="563" Addr="DI36_04" Description="Value=1，LT* LT1A2压力高；Value=0，LT* LT1A2压力未高"/>
+    <DI_ITEM Index="564" Name="DI_LT1A2_Low_LT3" BufferOffset="564" Addr="DI36_05" Description="Value=1，LT* LT1A2压力低；Value=0，LT* LT1A2压力未低"/>
+    <DI_ITEM Index="565" Name="DI_LT1B1_High_LT3" BufferOffset="565" Addr="DI36_06" Description="Value=1，LT* LT1B1压力高；Value=0，LT* LT1B1压力未高"/>
+    <DI_ITEM Index="566" Name="DI_LT1B1_Low_LT3" BufferOffset="566" Addr="DI36_07" Description="Value=1，LT* LT1B1压力低；Value=0，LT* LT1B1压力未低"/>
+    <DI_ITEM Index="567" Name="" BufferOffset="567" Addr="DI36_08" Description=""/>
+    <DI_ITEM Index="568" Name="" BufferOffset="568" Addr="DI36_9" Description=""/>
+    <DI_ITEM Index="569" Name="" BufferOffset="569" Addr="DI36_10" Description=""/>
+    <DI_ITEM Index="570" Name="" BufferOffset="570" Addr="DI36_11" Description=""/>
+    <DI_ITEM Index="571" Name="" BufferOffset="571" Addr="DI36_12" Description=""/>
+    <DI_ITEM Index="572" Name="" BufferOffset="572" Addr="DI36_13" Description=""/>
+    <DI_ITEM Index="573" Name="" BufferOffset="573" Addr="DI36_14" Description=""/>
+    <DI_ITEM Index="574" Name="" BufferOffset="574" Addr="DI36_15" Description=""/>
+    <DI_ITEM Index="575" Name="" BufferOffset="575" Addr="DI36_16" Description=""/>
+    <DI_ITEM Index="576" Name="DI_LT1B2_High_LT3" BufferOffset="576" Addr="DI37_01" Description="Value=1，LT* LT1B2压力高；Value=0，LT* LT1B2压力未高"/>
+    <DI_ITEM Index="577" Name="DI_LT1B2_Low_LT3" BufferOffset="577" Addr="DI37_02" Description="Value=1，LT* LT1B2压力低；Value=0，LT* LT1B2压力未低"/>
+    <DI_ITEM Index="578" Name="DI_LT1C1_High_LT3" BufferOffset="578" Addr="DI37_03" Description="Value=1，LT* LT1C1压力高；Value=0，LT* LT1C1压力未高"/>
+    <DI_ITEM Index="579" Name="DI_LT1C1_Low_LT3" BufferOffset="579" Addr="DI37_04" Description="Value=1，LT* LT1C1压力低；Value=0，LT* LT1C1压力未低"/>
+    <DI_ITEM Index="580" Name="DI_LT1C2_High_LT3" BufferOffset="580" Addr="DI37_05" Description="Value=1，LT* LT1C2压力高；Value=0，LT* LT1C2压力未高"/>
+    <DI_ITEM Index="581" Name="DI_LT1C2_Low_LT3" BufferOffset="581" Addr="DI37_06" Description="Value=1，LT* LT1C2压力低；Value=0，LT* LT1C2压力未低"/>
+    <DI_ITEM Index="582" Name="DI_LT1D1_High_LT3" BufferOffset="582" Addr="DI37_07" Description="Value=1，LT* LT1D1压力高；Value=0，LT* LT1D1压力未高"/>
+    <DI_ITEM Index="583" Name="DI_LT1D1_Low_LT3" BufferOffset="583" Addr="DI37_08" Description="Value=1，LT* LT1D1压力低；Value=0，LT* LT1D1压力未低"/>
+    <DI_ITEM Index="584" Name="" BufferOffset="584" Addr="DI37_9" Description=""/>
+    <DI_ITEM Index="585" Name="" BufferOffset="585" Addr="DI37_10" Description=""/>
+    <DI_ITEM Index="586" Name="" BufferOffset="586" Addr="DI37_11" Description=""/>
+    <DI_ITEM Index="587" Name="" BufferOffset="587" Addr="DI37_12" Description=""/>
+    <DI_ITEM Index="588" Name="" BufferOffset="588" Addr="DI37_13" Description=""/>
+    <DI_ITEM Index="589" Name="" BufferOffset="589" Addr="DI37_14" Description=""/>
+    <DI_ITEM Index="590" Name="" BufferOffset="590" Addr="DI37_15" Description=""/>
+    <DI_ITEM Index="591" Name="" BufferOffset="591" Addr="DI37_16" Description=""/>
+    <DI_ITEM Index="592" Name="DI_LT1D2_High_LT3" BufferOffset="592" Addr="DI38_01" Description="Value=1，LT* LT1D2压力高；Value=0，LT* LT1D2压力未高"/>
+    <DI_ITEM Index="593" Name="DI_LT1D2_Low_LT3" BufferOffset="593" Addr="DI38_02" Description="Value=1，LT* LT1D2压力低；Value=0，LT* LT1D2压力未低"/>
+    <DI_ITEM Index="594" Name="DI_UPW_Flow_High_LT3" BufferOffset="594" Addr="DI38_03" Description="Value=1，LT*UPW流量高；Value=0，LT* UPW流量未高"/>
+    <DI_ITEM Index="595" Name="DI_UPW_Flow_Low_LT3" BufferOffset="595" Addr="DI38_04" Description="Value=1，LT* UPW流量低；Value=0，LT* UPW流量未低"/>
+    <DI_ITEM Index="596" Name="DI_DIFF1_LT3" BufferOffset="596" Addr="DI38_05" Description="Value=1，风压正常；Value=0，风压正常"/>
+    <DI_ITEM Index="597" Name="" BufferOffset="597" Addr="DI38_06" Description=""/>
+    <DI_ITEM Index="598" Name="" BufferOffset="598" Addr="DI38_07" Description=""/>
+    <DI_ITEM Index="599" Name="" BufferOffset="599" Addr="DI38_08" Description=""/>
+    <DI_ITEM Index="600" Name="" BufferOffset="600" Addr="DI38_9" Description=""/>
+    <DI_ITEM Index="601" Name="" BufferOffset="601" Addr="DI38_10" Description=""/>
+    <DI_ITEM Index="602" Name="" BufferOffset="602" Addr="DI38_11" Description=""/>
+    <DI_ITEM Index="603" Name="" BufferOffset="603" Addr="DI38_12" Description=""/>
+    <DI_ITEM Index="604" Name="" BufferOffset="604" Addr="DI38_13" Description=""/>
+    <DI_ITEM Index="605" Name="" BufferOffset="605" Addr="DI38_14" Description=""/>
+    <DI_ITEM Index="606" Name="" BufferOffset="606" Addr="DI38_15" Description=""/>
+    <DI_ITEM Index="607" Name="" BufferOffset="607" Addr="DI38_16" Description=""/>
+    <DI_ITEM Index="640" Name="" BufferOffset="640" Addr="DI41_01" Description=""/>
+    <DI_ITEM Index="641" Name="" BufferOffset="641" Addr="DI41_02" Description=""/>
+    <DI_ITEM Index="642" Name="" BufferOffset="642" Addr="DI41_03" Description=""/>
+    <DI_ITEM Index="643" Name="" BufferOffset="643" Addr="DI41_04" Description=""/>
+    <DI_ITEM Index="644" Name="" BufferOffset="644" Addr="DI41_05" Description=""/>
+    <DI_ITEM Index="645" Name="" BufferOffset="645" Addr="DI41_06" Description=""/>
+    <DI_ITEM Index="646" Name="" BufferOffset="646" Addr="DI41_07" Description=""/>
+    <DI_ITEM Index="647" Name="" BufferOffset="647" Addr="DI41_08" Description=""/>
+    <DI_ITEM Index="648" Name="" BufferOffset="648" Addr="DI41_09" Description=""/>
+    <DI_ITEM Index="649" Name="" BufferOffset="649" Addr="DI41_10" Description=""/>
+    <DI_ITEM Index="650" Name="" BufferOffset="650" Addr="DI41_11" Description=""/>
+    <DI_ITEM Index="651" Name="" BufferOffset="651" Addr="DI41_12" Description=""/>
+    <DI_ITEM Index="652" Name="" BufferOffset="652" Addr="DI41_13" Description=""/>
+    <DI_ITEM Index="653" Name="" BufferOffset="653" Addr="DI41_14" Description=""/>
+    <DI_ITEM Index="654" Name="" BufferOffset="654" Addr="DI41_15" Description=""/>
+    <DI_ITEM Index="655" Name="" BufferOffset="655" Addr="DI41_16" Description=""/>
+    <DI_ITEM Index="656" Name="DI_Safety_Reset_LT4" BufferOffset="656" Addr="DI42_01" Description="Value=1，Reset按钮按下；Value=0，Reset按钮未按下"/>
+    <DI_ITEM Index="657" Name="DI_EMO_LT4" BufferOffset="657" Addr="DI42_02" Description="Value=1，LT整机EMO正常；Value=0，LT整机EMO不正常"/>
+    <DI_ITEM Index="658" Name="DI_DM_DOOR_LT4" BufferOffset="658" Addr="DI42_03" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="659" Name="DI_Sample_DOOR_LT4" BufferOffset="659" Addr="DI42_04" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="660" Name="DI_DM_DOOR_B_LT4" BufferOffset="660" Addr="DI42_05" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="661" Name="DI_UPW_DOOR_LT4" BufferOffset="661" Addr="DI42_06" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="662" Name="DI_CtrlBOX_DOOR_LT4" BufferOffset="662" Addr="DI42_07" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="663" Name="DI_Safety_Bypass_EN_LT4" BufferOffset="663" Addr="DI42_08" Description="Value=1，DI_Safety_Bypass Enable；Value=0，DI_Safety_Bypass Unable"/>
+    <DI_ITEM Index="664" Name="DI_LEAK1_LT4" BufferOffset="664" Addr="DI42_09" Description="Value=1，LT LEAK1正常；Value=0，LT LEAK1不正常"/>
+    <DI_ITEM Index="665" Name="DI_LT_EN4" BufferOffset="665" Addr="DI42_10" Description="Value=1，LT *正常；Value=0，LT *不正常"/>
+    <DI_ITEM Index="666" Name="DI_LEAK2_LT4" BufferOffset="666" Addr="DI42_11" Description="Value=1，LT LEAK2正常；Value=0，LT LEAK2不正常"/>
+    <DI_ITEM Index="667" Name="" BufferOffset="667" Addr="DI42_12" Description=""/>
+    <DI_ITEM Index="668" Name="" BufferOffset="668" Addr="DI42_13" Description=""/>
+    <DI_ITEM Index="669" Name="" BufferOffset="669" Addr="DI42_14" Description=""/>
+    <DI_ITEM Index="670" Name="" BufferOffset="670" Addr="DI42_15" Description=""/>
+    <DI_ITEM Index="671" Name="DI_Scrbber_LT4" BufferOffset="671" Addr="DI42_16" Description="Value=1，厂务信号 Enable；Value=0，厂务信号Unable"/>
+    <DI_ITEM Index="672" Name="DI_W9A_LT4A_bit0" BufferOffset="672" Addr="DI43_1" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="673" Name="DI_W9A_LT4A_bit1" BufferOffset="673" Addr="DI43_2" Description=""/>
+    <DI_ITEM Index="674" Name="DI_W9B_LT4A_bit0" BufferOffset="674" Addr="DI43_3" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="675" Name="DI_W9B_LT4A_bit1" BufferOffset="675" Addr="DI43_4" Description=""/>
+    <DI_ITEM Index="676" Name="DI_W7_LT4A_bit0" BufferOffset="676" Addr="DI43_5" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="677" Name="DI_W7_LT4A_bit1" BufferOffset="677" Addr="DI43_6" Description=""/>
+    <DI_ITEM Index="678" Name="DI_W6_LT4A_bit0" BufferOffset="678" Addr="DI43_7" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="679" Name="DI_W6_LT4A_bit1" BufferOffset="679" Addr="DI43_8" Description=""/>
+    <DI_ITEM Index="680" Name="DI_S4A_LT4A_bit0" BufferOffset="680" Addr="DI43_9" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="681" Name="DI_S4A_LT4A_bit1" BufferOffset="681" Addr="DI43_10" Description=""/>
+    <DI_ITEM Index="682" Name="DI_S4A_LT4A_bit2" BufferOffset="682" Addr="DI43_11" Description=""/>
+    <DI_ITEM Index="683" Name="DI_W9A_LT4B_bit0" BufferOffset="683" Addr="DI43_12" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="684" Name="DI_W9A_LT4B_bit1" BufferOffset="684" Addr="DI43_13" Description=""/>
+    <DI_ITEM Index="685" Name="DI_W9B_LT4B_bit0" BufferOffset="685" Addr="DI43_14" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="686" Name="DI_W9B_LT4B_bit1" BufferOffset="686" Addr="DI43_15" Description=""/>
+    <DI_ITEM Index="687" Name="DI_W7_LT4B_bit0" BufferOffset="687" Addr="DI43_16" Description="Value=00：旋转阀在运行中；"/>
+    <DI_ITEM Index="688" Name="DI_W7_LT4B_bit1" BufferOffset="688" Addr="DI44_1" Description="Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="689" Name="DI_W6_LT4B_bit0" BufferOffset="689" Addr="DI44_2" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="690" Name="DI_W6_LT4B_bit1" BufferOffset="690" Addr="DI44_3" Description=""/>
+    <DI_ITEM Index="691" Name="DI_S4A_LT4B_bit0" BufferOffset="691" Addr="DI44_4" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="692" Name="DI_S4A_LT4B_bit1" BufferOffset="692" Addr="DI44_5" Description=""/>
+    <DI_ITEM Index="693" Name="DI_S4A_LT4B_bit2" BufferOffset="693" Addr="DI44_6" Description=""/>
+    <DI_ITEM Index="694" Name="DI_W9A_LT4C_bit0" BufferOffset="694" Addr="DI44_7" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="695" Name="DI_W9A_LT4C_bit1" BufferOffset="695" Addr="DI44_8" Description=""/>
+    <DI_ITEM Index="696" Name="DI_W9B_LT4C_bit0" BufferOffset="696" Addr="DI44_9" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="697" Name="DI_W9B_LT4C_bit1" BufferOffset="697" Addr="DI44_10" Description=""/>
+    <DI_ITEM Index="698" Name="DI_W7_LT4C_bit0" BufferOffset="698" Addr="DI44_11" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="699" Name="DI_W7_LT4C_bit1" BufferOffset="699" Addr="DI44_12" Description=""/>
+    <DI_ITEM Index="700" Name="DI_W6_LT4C_bit0" BufferOffset="700" Addr="DI44_13" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="701" Name="DI_W6_LT4C_bit1" BufferOffset="701" Addr="DI44_14" Description=""/>
+    <DI_ITEM Index="702" Name="DI_S4A_LT4C_bit0" BufferOffset="702" Addr="DI44_15" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；"/>
+    <DI_ITEM Index="703" Name="DI_S4A_LT4C_bit1" BufferOffset="703" Addr="DI44_16" Description=""/>
+    <DI_ITEM Index="704" Name="DI_S4A_LT4C_bit2" BufferOffset="704" Addr="DI45_1" Description="Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="705" Name="DI_W9A_LT4D_bit0" BufferOffset="705" Addr="DI45_2" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="706" Name="DI_W9A_LT4D_bit1" BufferOffset="706" Addr="DI45_3" Description=""/>
+    <DI_ITEM Index="707" Name="DI_W9B_LT4D_bit0" BufferOffset="707" Addr="DI45_4" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="708" Name="DI_W9B_LT4D_bit1" BufferOffset="708" Addr="DI45_5" Description=""/>
+    <DI_ITEM Index="709" Name="DI_W7_LT4D_bit0" BufferOffset="709" Addr="DI45_6" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="710" Name="DI_W7_LT4D_bit1" BufferOffset="710" Addr="DI45_7" Description=""/>
+    <DI_ITEM Index="711" Name="DI_W6_LT4D_bit0" BufferOffset="711" Addr="DI45_8" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="712" Name="DI_W6_LT4D_bit1" BufferOffset="712" Addr="DI45_9" Description=""/>
+    <DI_ITEM Index="713" Name="DI_S4A_LT4D_bit0" BufferOffset="713" Addr="DI45_10" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="714" Name="DI_S4A_LT4D_bit1" BufferOffset="714" Addr="DI45_11" Description=""/>
+    <DI_ITEM Index="715" Name="DI_S4A_LT4D_bit2" BufferOffset="715" Addr="DI45_12" Description=""/>
+    <DI_ITEM Index="716" Name="" BufferOffset="716" Addr="DI45_13" Description=""/>
+    <DI_ITEM Index="717" Name="" BufferOffset="717" Addr="DI45_14" Description=""/>
+    <DI_ITEM Index="718" Name="" BufferOffset="718" Addr="DI45_15" Description=""/>
+    <DI_ITEM Index="719" Name="" BufferOffset="719" Addr="DI45_16" Description=""/>
+    <DI_ITEM Index="720" Name="DI_CDA_Overall_LT4" BufferOffset="720" Addr="DI46_01" Description="Value=1，LT* CDA正常；Value=0，LT* CDA异常"/>
+    <DI_ITEM Index="721" Name="DI_LT1A1_High_LT4" BufferOffset="721" Addr="DI46_02" Description="Value=1，LT* LT1A1压力高；Value=0，LT* LT1A1压力未高"/>
+    <DI_ITEM Index="722" Name="DI_LT1A1_Low_LT4" BufferOffset="722" Addr="DI46_03" Description="Value=1，LT* LT1A1压力低；Value=0，LT* LT1A1压力未低"/>
+    <DI_ITEM Index="723" Name="DI_LT1A2_High_LT4" BufferOffset="723" Addr="DI46_04" Description="Value=1，LT* LT1A2压力高；Value=0，LT* LT1A2压力未高"/>
+    <DI_ITEM Index="724" Name="DI_LT1A2_Low_LT4" BufferOffset="724" Addr="DI46_05" Description="Value=1，LT* LT1A2压力低；Value=0，LT* LT1A2压力未低"/>
+    <DI_ITEM Index="725" Name="DI_LT1B1_High_LT4" BufferOffset="725" Addr="DI46_06" Description="Value=1，LT* LT1B1压力高；Value=0，LT* LT1B1压力未高"/>
+    <DI_ITEM Index="726" Name="DI_LT1B1_Low_LT4" BufferOffset="726" Addr="DI46_07" Description="Value=1，LT* LT1B1压力低；Value=0，LT* LT1B1压力未低"/>
+    <DI_ITEM Index="727" Name="" BufferOffset="727" Addr="DI46_08" Description=""/>
+    <DI_ITEM Index="728" Name="" BufferOffset="728" Addr="DI46_9" Description=""/>
+    <DI_ITEM Index="729" Name="" BufferOffset="729" Addr="DI46_10" Description=""/>
+    <DI_ITEM Index="730" Name="" BufferOffset="730" Addr="DI46_11" Description=""/>
+    <DI_ITEM Index="731" Name="" BufferOffset="731" Addr="DI46_12" Description=""/>
+    <DI_ITEM Index="732" Name="" BufferOffset="732" Addr="DI46_13" Description=""/>
+    <DI_ITEM Index="733" Name="" BufferOffset="733" Addr="DI46_14" Description=""/>
+    <DI_ITEM Index="734" Name="" BufferOffset="734" Addr="DI46_15" Description=""/>
+    <DI_ITEM Index="735" Name="" BufferOffset="735" Addr="DI46_16" Description=""/>
+    <DI_ITEM Index="736" Name="DI_LT1B2_High_LT4" BufferOffset="736" Addr="DI47_01" Description="Value=1，LT* LT1B2压力高；Value=0，LT* LT1B2压力未高"/>
+    <DI_ITEM Index="737" Name="DI_LT1B2_Low_LT4" BufferOffset="737" Addr="DI47_02" Description="Value=1，LT* LT1B2压力低；Value=0，LT* LT1B2压力未低"/>
+    <DI_ITEM Index="738" Name="DI_LT1C1_High_LT4" BufferOffset="738" Addr="DI47_03" Description="Value=1，LT* LT1C1压力高；Value=0，LT* LT1C1压力未高"/>
+    <DI_ITEM Index="739" Name="DI_LT1C1_Low_LT4" BufferOffset="739" Addr="DI47_04" Description="Value=1，LT* LT1C1压力低；Value=0，LT* LT1C1压力未低"/>
+    <DI_ITEM Index="740" Name="DI_LT1C2_High_LT4" BufferOffset="740" Addr="DI47_05" Description="Value=1，LT* LT1C2压力高；Value=0，LT* LT1C2压力未高"/>
+    <DI_ITEM Index="741" Name="DI_LT1C2_Low_LT4" BufferOffset="741" Addr="DI47_06" Description="Value=1，LT* LT1C2压力低；Value=0，LT* LT1C2压力未低"/>
+    <DI_ITEM Index="742" Name="DI_LT1D1_High_LT4" BufferOffset="742" Addr="DI47_07" Description="Value=1，LT* LT1D1压力高；Value=0，LT* LT1D1压力未高"/>
+    <DI_ITEM Index="743" Name="DI_LT1D1_Low_LT4" BufferOffset="743" Addr="DI47_08" Description="Value=1，LT* LT1D1压力低；Value=0，LT* LT1D1压力未低"/>
+    <DI_ITEM Index="744" Name="" BufferOffset="744" Addr="DI47_9" Description=""/>
+    <DI_ITEM Index="745" Name="" BufferOffset="745" Addr="DI47_10" Description=""/>
+    <DI_ITEM Index="746" Name="" BufferOffset="746" Addr="DI47_11" Description=""/>
+    <DI_ITEM Index="747" Name="" BufferOffset="747" Addr="DI47_12" Description=""/>
+    <DI_ITEM Index="748" Name="" BufferOffset="748" Addr="DI47_13" Description=""/>
+    <DI_ITEM Index="749" Name="" BufferOffset="749" Addr="DI47_14" Description=""/>
+    <DI_ITEM Index="750" Name="" BufferOffset="750" Addr="DI47_15" Description=""/>
+    <DI_ITEM Index="751" Name="" BufferOffset="751" Addr="DI47_16" Description=""/>
+    <DI_ITEM Index="752" Name="DI_LT1D2_High_LT4" BufferOffset="752" Addr="DI48_01" Description="Value=1，LT* LT1D2压力高；Value=0，LT* LT1D2压力未高"/>
+    <DI_ITEM Index="753" Name="DI_LT1D2_Low_LT4" BufferOffset="753" Addr="DI48_02" Description="Value=1，LT* LT1D2压力低；Value=0，LT* LT1D2压力未低"/>
+    <DI_ITEM Index="754" Name="DI_UPW_Flow_High_LT4" BufferOffset="754" Addr="DI48_03" Description="Value=1，LT*UPW流量高；Value=0，LT* UPW流量未高"/>
+    <DI_ITEM Index="755" Name="DI_UPW_Flow_Low_LT4" BufferOffset="755" Addr="DI48_04" Description="Value=1，LT* UPW流量低；Value=0，LT* UPW流量未低"/>
+    <DI_ITEM Index="756" Name="DI_DIFF1_LT4" BufferOffset="756" Addr="DI48_05" Description="Value=1，风压正常；Value=0，风压正常"/>
+    <DI_ITEM Index="757" Name="" BufferOffset="757" Addr="DI48_06" Description=""/>
+    <DI_ITEM Index="758" Name="" BufferOffset="758" Addr="DI48_07" Description=""/>
+    <DI_ITEM Index="759" Name="" BufferOffset="759" Addr="DI48_08" Description=""/>
+    <DI_ITEM Index="760" Name="" BufferOffset="760" Addr="DI48_9" Description=""/>
+    <DI_ITEM Index="761" Name="" BufferOffset="761" Addr="DI48_10" Description=""/>
+    <DI_ITEM Index="762" Name="" BufferOffset="762" Addr="DI48_11" Description=""/>
+    <DI_ITEM Index="763" Name="" BufferOffset="763" Addr="DI48_12" Description=""/>
+    <DI_ITEM Index="764" Name="" BufferOffset="764" Addr="DI48_13" Description=""/>
+    <DI_ITEM Index="765" Name="" BufferOffset="765" Addr="DI48_14" Description=""/>
+    <DI_ITEM Index="766" Name="" BufferOffset="766" Addr="DI48_15" Description=""/>
+    <DI_ITEM Index="767" Name="" BufferOffset="767" Addr="DI48_16" Description=""/>
+    <DI_ITEM Index="800" Name="" BufferOffset="800" Addr="DI51_01" Description=""/>
+    <DI_ITEM Index="801" Name="" BufferOffset="801" Addr="DI51_02" Description=""/>
+    <DI_ITEM Index="802" Name="" BufferOffset="802" Addr="DI51_03" Description=""/>
+    <DI_ITEM Index="803" Name="" BufferOffset="803" Addr="DI51_04" Description=""/>
+    <DI_ITEM Index="804" Name="" BufferOffset="804" Addr="DI51_05" Description=""/>
+    <DI_ITEM Index="805" Name="" BufferOffset="805" Addr="DI51_06" Description=""/>
+    <DI_ITEM Index="806" Name="" BufferOffset="806" Addr="DI51_07" Description=""/>
+    <DI_ITEM Index="807" Name="" BufferOffset="807" Addr="DI51_08" Description=""/>
+    <DI_ITEM Index="808" Name="" BufferOffset="808" Addr="DI51_09" Description=""/>
+    <DI_ITEM Index="809" Name="" BufferOffset="809" Addr="DI51_10" Description=""/>
+    <DI_ITEM Index="810" Name="" BufferOffset="810" Addr="DI51_11" Description=""/>
+    <DI_ITEM Index="811" Name="" BufferOffset="811" Addr="DI51_12" Description=""/>
+    <DI_ITEM Index="812" Name="" BufferOffset="812" Addr="DI51_13" Description=""/>
+    <DI_ITEM Index="813" Name="" BufferOffset="813" Addr="DI51_14" Description=""/>
+    <DI_ITEM Index="814" Name="" BufferOffset="814" Addr="DI51_15" Description=""/>
+    <DI_ITEM Index="815" Name="" BufferOffset="815" Addr="DI51_16" Description=""/>
+    <DI_ITEM Index="816" Name="DI_Safety_Reset_LT5" BufferOffset="816" Addr="DI52_01" Description="Value=1，Reset按钮按下；Value=0，Reset按钮未按下"/>
+    <DI_ITEM Index="817" Name="DI_EMO_LT5" BufferOffset="817" Addr="DI52_02" Description="Value=1，LT整机EMO正常；Value=0，LT整机EMO不正常"/>
+    <DI_ITEM Index="818" Name="DI_DM_DOOR_LT5" BufferOffset="818" Addr="DI52_03" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="819" Name="DI_Sample_DOOR_LT5" BufferOffset="819" Addr="DI52_04" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="820" Name="DI_DM_DOOR_B_LT5" BufferOffset="820" Addr="DI52_05" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="821" Name="DI_UPW_DOOR_LT5" BufferOffset="821" Addr="DI52_06" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="822" Name="DI_CtrlBOX_DOOR_LT5" BufferOffset="822" Addr="DI52_07" Description="Value=1，LT DOOR关；Value=0，LT DOOR开"/>
+    <DI_ITEM Index="823" Name="DI_Safety_Bypass_EN_LT5" BufferOffset="823" Addr="DI52_08" Description="Value=1，DI_Safety_Bypass Enable；Value=0，DI_Safety_Bypass Unable"/>
+    <DI_ITEM Index="824" Name="DI_LEAK1_LT5" BufferOffset="824" Addr="DI52_09" Description="Value=1，LT LEAK1正常；Value=0，LT LEAK1不正常"/>
+    <DI_ITEM Index="825" Name="DI_LT_EN5" BufferOffset="825" Addr="DI52_10" Description="Value=1，LT *正常；Value=0，LT *不正常"/>
+    <DI_ITEM Index="826" Name="DI_LEAK2_LT5" BufferOffset="826" Addr="DI52_11" Description="Value=1，LT LEAK2正常；Value=0，LT LEAK2不正常"/>
+    <DI_ITEM Index="827" Name="" BufferOffset="827" Addr="DI52_12" Description=""/>
+    <DI_ITEM Index="828" Name="" BufferOffset="828" Addr="DI52_13" Description=""/>
+    <DI_ITEM Index="829" Name="" BufferOffset="829" Addr="DI52_14" Description=""/>
+    <DI_ITEM Index="830" Name="" BufferOffset="830" Addr="DI52_15" Description=""/>
+    <DI_ITEM Index="831" Name="DI_Scrbber_LT5" BufferOffset="831" Addr="DI52_16" Description="Value=1，厂务信号 Enable；Value=0，厂务信号Unable"/>
+    <DI_ITEM Index="832" Name="DI_W9A_LT5A_bit0" BufferOffset="832" Addr="DI53_1" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="833" Name="DI_W9A_LT5A_bit1" BufferOffset="833" Addr="DI53_2" Description=""/>
+    <DI_ITEM Index="834" Name="DI_W9B_LT5A_bit0" BufferOffset="834" Addr="DI53_3" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="835" Name="DI_W9B_LT5A_bit1" BufferOffset="835" Addr="DI53_4" Description=""/>
+    <DI_ITEM Index="836" Name="DI_W7_LT5A_bit0" BufferOffset="836" Addr="DI53_5" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="837" Name="DI_W7_LT5A_bit1" BufferOffset="837" Addr="DI53_6" Description=""/>
+    <DI_ITEM Index="838" Name="DI_W6_LT5A_bit0" BufferOffset="838" Addr="DI53_7" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="839" Name="DI_W6_LT5A_bit1" BufferOffset="839" Addr="DI53_8" Description=""/>
+    <DI_ITEM Index="840" Name="DI_S4A_LT5A_bit0" BufferOffset="840" Addr="DI53_9" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="841" Name="DI_S4A_LT5A_bit1" BufferOffset="841" Addr="DI53_10" Description=""/>
+    <DI_ITEM Index="842" Name="DI_S4A_LT5A_bit2" BufferOffset="842" Addr="DI53_11" Description=""/>
+    <DI_ITEM Index="843" Name="DI_W9A_LT5B_bit0" BufferOffset="843" Addr="DI53_12" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="844" Name="DI_W9A_LT5B_bit1" BufferOffset="844" Addr="DI53_13" Description=""/>
+    <DI_ITEM Index="845" Name="DI_W9B_LT5B_bit0" BufferOffset="845" Addr="DI53_14" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="846" Name="DI_W9B_LT5B_bit1" BufferOffset="846" Addr="DI53_15" Description=""/>
+    <DI_ITEM Index="847" Name="DI_W7_LT5B_bit0" BufferOffset="847" Addr="DI53_16" Description="Value=00：旋转阀在运行中；"/>
+    <DI_ITEM Index="848" Name="DI_W7_LT5B_bit1" BufferOffset="848" Addr="DI54_1" Description="Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="849" Name="DI_W6_LT5B_bit0" BufferOffset="849" Addr="DI54_2" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="850" Name="DI_W6_LT5B_bit1" BufferOffset="850" Addr="DI54_3" Description=""/>
+    <DI_ITEM Index="851" Name="DI_S4A_LT5B_bit0" BufferOffset="851" Addr="DI54_4" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="852" Name="DI_S4A_LT5B_bit1" BufferOffset="852" Addr="DI54_5" Description=""/>
+    <DI_ITEM Index="853" Name="DI_S4A_LT5B_bit2" BufferOffset="853" Addr="DI54_6" Description=""/>
+    <DI_ITEM Index="854" Name="DI_W9A_LT5C_bit0" BufferOffset="854" Addr="DI54_7" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="855" Name="DI_W9A_LT5C_bit1" BufferOffset="855" Addr="DI54_8" Description=""/>
+    <DI_ITEM Index="856" Name="DI_W9B_LT5C_bit0" BufferOffset="856" Addr="DI54_9" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="857" Name="DI_W9B_LT5C_bit1" BufferOffset="857" Addr="DI54_10" Description=""/>
+    <DI_ITEM Index="858" Name="DI_W7_LT5C_bit0" BufferOffset="858" Addr="DI54_11" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="859" Name="DI_W7_LT5C_bit1" BufferOffset="859" Addr="DI54_12" Description=""/>
+    <DI_ITEM Index="860" Name="DI_W6_LT5C_bit0" BufferOffset="860" Addr="DI54_13" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="861" Name="DI_W6_LT5C_bit1" BufferOffset="861" Addr="DI54_14" Description=""/>
+    <DI_ITEM Index="862" Name="DI_S4A_LT5C_bit0" BufferOffset="862" Addr="DI54_15" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；"/>
+    <DI_ITEM Index="863" Name="DI_S4A_LT5C_bit1" BufferOffset="863" Addr="DI54_16" Description=""/>
+    <DI_ITEM Index="864" Name="DI_S4A_LT5C_bit2" BufferOffset="864" Addr="DI55_1" Description="Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="865" Name="DI_W9A_LT5D_bit0" BufferOffset="865" Addr="DI55_2" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="866" Name="DI_W9A_LT5D_bit1" BufferOffset="866" Addr="DI55_3" Description=""/>
+    <DI_ITEM Index="867" Name="DI_W9B_LT5D_bit0" BufferOffset="867" Addr="DI55_4" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="868" Name="DI_W9B_LT5D_bit1" BufferOffset="868" Addr="DI55_5" Description=""/>
+    <DI_ITEM Index="869" Name="DI_W7_LT5D_bit0" BufferOffset="869" Addr="DI55_6" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="870" Name="DI_W7_LT5D_bit1" BufferOffset="870" Addr="DI55_7" Description=""/>
+    <DI_ITEM Index="871" Name="DI_W6_LT5D_bit0" BufferOffset="871" Addr="DI55_8" Description="Value=00：旋转阀在运行中；Value=01：旋转阀在原点位置；Value=10：旋转阀在切换状态；"/>
+    <DI_ITEM Index="872" Name="DI_W6_LT5D_bit1" BufferOffset="872" Addr="DI55_9" Description=""/>
+    <DI_ITEM Index="873" Name="DI_S4A_LT5D_bit0" BufferOffset="873" Addr="DI55_10" Description="Value=000：旋转阀在运行中；Value=001：旋转阀在1号位置；Value=010：旋转阀在2号位置；Value=011：旋转阀在3号位置；Value=100：旋转阀在4号位置；"/>
+    <DI_ITEM Index="874" Name="DI_S4A_LT5D_bit1" BufferOffset="874" Addr="DI55_11" Description=""/>
+    <DI_ITEM Index="875" Name="DI_S4A_LT5D_bit2" BufferOffset="875" Addr="DI55_12" Description=""/>
+    <DI_ITEM Index="876" Name="" BufferOffset="876" Addr="DI55_13" Description=""/>
+    <DI_ITEM Index="877" Name="" BufferOffset="877" Addr="DI55_14" Description=""/>
+    <DI_ITEM Index="878" Name="" BufferOffset="878" Addr="DI55_15" Description=""/>
+    <DI_ITEM Index="879" Name="" BufferOffset="879" Addr="DI55_16" Description=""/>
+    <DI_ITEM Index="880" Name="DI_CDA_Overall_LT5" BufferOffset="880" Addr="DI56_01" Description="Value=1，LT* CDA正常；Value=0，LT* CDA异常"/>
+    <DI_ITEM Index="881" Name="DI_LT1A1_High_LT5" BufferOffset="881" Addr="DI56_02" Description="Value=1，LT* LT1A1压力高；Value=0，LT* LT1A1压力未高"/>
+    <DI_ITEM Index="882" Name="DI_LT1A1_Low_LT5" BufferOffset="882" Addr="DI56_03" Description="Value=1，LT* LT1A1压力低；Value=0，LT* LT1A1压力未低"/>
+    <DI_ITEM Index="883" Name="DI_LT1A2_High_LT5" BufferOffset="883" Addr="DI56_04" Description="Value=1，LT* LT1A2压力高；Value=0，LT* LT1A2压力未高"/>
+    <DI_ITEM Index="884" Name="DI_LT1A2_Low_LT5" BufferOffset="884" Addr="DI56_05" Description="Value=1，LT* LT1A2压力低；Value=0，LT* LT1A2压力未低"/>
+    <DI_ITEM Index="885" Name="DI_LT1B1_High_LT5" BufferOffset="885" Addr="DI56_06" Description="Value=1，LT* LT1B1压力高；Value=0，LT* LT1B1压力未高"/>
+    <DI_ITEM Index="886" Name="DI_LT1B1_Low_LT5" BufferOffset="886" Addr="DI56_07" Description="Value=1，LT* LT1B1压力低；Value=0，LT* LT1B1压力未低"/>
+    <DI_ITEM Index="887" Name="" BufferOffset="887" Addr="DI56_08" Description=""/>
+    <DI_ITEM Index="888" Name="" BufferOffset="888" Addr="DI56_9" Description=""/>
+    <DI_ITEM Index="889" Name="" BufferOffset="889" Addr="DI56_10" Description=""/>
+    <DI_ITEM Index="890" Name="" BufferOffset="890" Addr="DI56_11" Description=""/>
+    <DI_ITEM Index="891" Name="" BufferOffset="891" Addr="DI56_12" Description=""/>
+    <DI_ITEM Index="892" Name="" BufferOffset="892" Addr="DI56_13" Description=""/>
+    <DI_ITEM Index="893" Name="" BufferOffset="893" Addr="DI56_14" Description=""/>
+    <DI_ITEM Index="894" Name="" BufferOffset="894" Addr="DI56_15" Description=""/>
+    <DI_ITEM Index="895" Name="" BufferOffset="895" Addr="DI56_16" Description=""/>
+    <DI_ITEM Index="896" Name="DI_LT1B2_High_LT5" BufferOffset="896" Addr="DI57_01" Description="Value=1，LT* LT1B2压力高；Value=0，LT* LT1B2压力未高"/>
+    <DI_ITEM Index="897" Name="DI_LT1B2_Low_LT5" BufferOffset="897" Addr="DI57_02" Description="Value=1，LT* LT1B2压力低；Value=0，LT* LT1B2压力未低"/>
+    <DI_ITEM Index="898" Name="DI_LT1C1_High_LT5" BufferOffset="898" Addr="DI57_03" Description="Value=1，LT* LT1C1压力高；Value=0，LT* LT1C1压力未高"/>
+    <DI_ITEM Index="899" Name="DI_LT1C1_Low_LT5" BufferOffset="899" Addr="DI57_04" Description="Value=1，LT* LT1C1压力低；Value=0，LT* LT1C1压力未低"/>
+    <DI_ITEM Index="900" Name="DI_LT1C2_High_LT5" BufferOffset="900" Addr="DI57_05" Description="Value=1，LT* LT1C2压力高；Value=0，LT* LT1C2压力未高"/>
+    <DI_ITEM Index="901" Name="DI_LT1C2_Low_LT5" BufferOffset="901" Addr="DI57_06" Description="Value=1，LT* LT1C2压力低；Value=0，LT* LT1C2压力未低"/>
+    <DI_ITEM Index="902" Name="DI_LT1D1_High_LT5" BufferOffset="902" Addr="DI57_07" Description="Value=1，LT* LT1D1压力高；Value=0，LT* LT1D1压力未高"/>
+    <DI_ITEM Index="903" Name="DI_LT1D1_Low_LT5" BufferOffset="903" Addr="DI57_08" Description="Value=1，LT* LT1D1压力低；Value=0，LT* LT1D1压力未低"/>
+    <DI_ITEM Index="904" Name="" BufferOffset="904" Addr="DI57_9" Description=""/>
+    <DI_ITEM Index="905" Name="" BufferOffset="905" Addr="DI57_10" Description=""/>
+    <DI_ITEM Index="906" Name="" BufferOffset="906" Addr="DI57_11" Description=""/>
+    <DI_ITEM Index="907" Name="" BufferOffset="907" Addr="DI57_12" Description=""/>
+    <DI_ITEM Index="908" Name="" BufferOffset="908" Addr="DI57_13" Description=""/>
+    <DI_ITEM Index="909" Name="" BufferOffset="909" Addr="DI57_14" Description=""/>
+    <DI_ITEM Index="910" Name="" BufferOffset="910" Addr="DI57_15" Description=""/>
+    <DI_ITEM Index="911" Name="" BufferOffset="911" Addr="DI57_16" Description=""/>
+    <DI_ITEM Index="912" Name="DI_LT1D2_High_LT5" BufferOffset="912" Addr="DI58_01" Description="Value=1，LT* LT1D2压力高；Value=0，LT* LT1D2压力未高"/>
+    <DI_ITEM Index="913" Name="DI_LT1D2_Low_LT5" BufferOffset="913" Addr="DI58_02" Description="Value=1，LT* LT1D2压力低；Value=0，LT* LT1D2压力未低"/>
+    <DI_ITEM Index="914" Name="DI_UPW_Flow_High_LT5" BufferOffset="914" Addr="DI58_03" Description="Value=1，LT*UPW流量高；Value=0，LT* UPW流量未高"/>
+    <DI_ITEM Index="915" Name="DI_UPW_Flow_Low_LT5" BufferOffset="915" Addr="DI58_04" Description="Value=1，LT* UPW流量低；Value=0，LT* UPW流量未低"/>
+    <DI_ITEM Index="916" Name="DI_DIFF1_LT5" BufferOffset="916" Addr="DI58_05" Description="Value=1，风压正常；Value=0，风压正常"/>
+    <DI_ITEM Index="917" Name="" BufferOffset="917" Addr="DI58_06" Description=""/>
+    <DI_ITEM Index="918" Name="" BufferOffset="918" Addr="DI58_07" Description=""/>
+    <DI_ITEM Index="919" Name="" BufferOffset="919" Addr="DI58_08" Description=""/>
+    <DI_ITEM Index="920" Name="" BufferOffset="920" Addr="DI58_9" Description=""/>
+    <DI_ITEM Index="921" Name="" BufferOffset="921" Addr="DI58_10" Description=""/>
+    <DI_ITEM Index="922" Name="" BufferOffset="922" Addr="DI58_11" Description=""/>
+    <DI_ITEM Index="923" Name="" BufferOffset="923" Addr="DI58_12" Description=""/>
+    <DI_ITEM Index="924" Name="" BufferOffset="924" Addr="DI58_13" Description=""/>
+    <DI_ITEM Index="925" Name="" BufferOffset="925" Addr="DI58_14" Description=""/>
+    <DI_ITEM Index="926" Name="" BufferOffset="926" Addr="DI58_15" Description=""/>
+    <DI_ITEM Index="927" Name="" BufferOffset="927" Addr="DI58_16" Description=""/>
   </Dig_In>
   <Dig_Out>
-    <DO_ITEM Index="0" Name="" BufferOffset="0" Addr="DO1_01" Description=""/>
-    <DO_ITEM Index="1" Name="" BufferOffset="1" Addr="DO1_02" Description=""/>
-    <DO_ITEM Index="2" Name="" BufferOffset="2" Addr="DO1_03" Description=""/>
-    <DO_ITEM Index="3" Name="" BufferOffset="3" Addr="DO1_04" Description=""/>
-    <DO_ITEM Index="4" Name="" BufferOffset="4" Addr="DO1_05" Description=""/>
-    <DO_ITEM Index="5" Name="" BufferOffset="5" Addr="DO1_06" Description=""/>
-    <DO_ITEM Index="6" Name="" BufferOffset="6" Addr="DO1_07" Description=""/>
-    <DO_ITEM Index="7" Name="" BufferOffset="7" Addr="DO1_08" Description=""/>
-    <DO_ITEM Index="8" Name="" BufferOffset="8" Addr="DO1_09" Description=""/>
+    <DO_ITEM Index="0" Name="DO_W4A_LA" BufferOffset="0" Addr="DO1_01" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="1" Name="DO_W11_LA" BufferOffset="1" Addr="DO1_02" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="2" Name="DO_S4A_SW1_LA" BufferOffset="2" Addr="DO1_03" Description="SW1=F,SW2=F:1-COM; SW1=T,SW2=F:3-COM;SW1=T,SW2=T:4-COM; SW1=F,SW2=T:2-COM;"/>
+    <DO_ITEM Index="3" Name="DO_S4A_SW2_LA" BufferOffset="3" Addr="DO1_04" Description=""/>
+    <DO_ITEM Index="4" Name="DO_W4B_LA" BufferOffset="4" Addr="DO1_05" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="5" Name="DO_ICP_MS_LED_SW" BufferOffset="5" Addr="DO1_06" Description="Value=1，照明灯关灯；Value=0，照明灯开灯"/>
+    <DO_ITEM Index="6" Name="DO_DP_LED_SW" BufferOffset="6" Addr="DO1_07" Description="Value=1，照明灯关灯；Value=0，照明灯开灯"/>
+    <DO_ITEM Index="7" Name="DO_Liquid_BOX_LED_SW" BufferOffset="7" Addr="DO1_08" Description="Value=1，照明灯关灯；Value=0，照明灯开灯"/>
+    <DO_ITEM Index="8" Name="DO_CtrlBox_LED_SW" BufferOffset="8" Addr="DO1_09" Description="Value=1，照明灯关灯；Value=0，照明灯开灯"/>
     <DO_ITEM Index="9" Name="" BufferOffset="9" Addr="DO1_10" Description=""/>
     <DO_ITEM Index="10" Name="" BufferOffset="10" Addr="DO1_11" Description=""/>
     <DO_ITEM Index="11" Name="" BufferOffset="11" Addr="DO1_12" Description=""/>
@@ -131,87 +771,649 @@
     <DO_ITEM Index="13" Name="" BufferOffset="13" Addr="DO1_14" Description=""/>
     <DO_ITEM Index="14" Name="" BufferOffset="14" Addr="DO1_15" Description=""/>
     <DO_ITEM Index="15" Name="" BufferOffset="15" Addr="DO1_16" Description=""/>
-    <DO_ITEM Index="16" Name="DO_W8A_LA" BufferOffset="16" Addr="DO2_01" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
-    <DO_ITEM Index="17" Name="DO_W8B_LA" BufferOffset="17" Addr="DO2_02" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
-    <DO_ITEM Index="18" Name="DO_W8C_LA" BufferOffset="18" Addr="DO2_03" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
-    <DO_ITEM Index="19" Name="DO_W8D_LA" BufferOffset="19" Addr="DO2_04" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
-    <DO_ITEM Index="20" Name="DO_W8E_LA" BufferOffset="20" Addr="DO2_05" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
-    <DO_ITEM Index="21" Name="DO_W3_LA" BufferOffset="21" Addr="DO2_06" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
-    <DO_ITEM Index="22" Name="DO_W4A_LA" BufferOffset="22" Addr="DO2_07" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
-    <DO_ITEM Index="23" Name="DO_W4B_LA" BufferOffset="23" Addr="DO2_08" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
-    <DO_ITEM Index="24" Name="DO_W9_LA" BufferOffset="24" Addr="DO2_09" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
-    <DO_ITEM Index="25" Name="DO_W11_LA" BufferOffset="25" Addr="DO2_10" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
-    <DO_ITEM Index="26" Name="DO_S4A_1_LA" BufferOffset="26" Addr="DO2_11" Description="SW1=F,SW2=F:1-COM;SW1=F,SW2=T:2-COM;SW1=T,SW2=F:3-COM;SW1=T,SW2=T:4-COM;"/>
-    <DO_ITEM Index="27" Name="DO_S4A_2_LA" BufferOffset="27" Addr="DO2_12" Description=""/>
-    <DO_ITEM Index="28" Name="DO_S4B_1_LA" BufferOffset="28" Addr="DO2_13" Description="SW1=F,SW2=F:1-COM;SW1=F,SW2=T:2-COM;SW1=T,SW2=F:3-COM;SW1=T,SW2=T:4-COM;"/>
-    <DO_ITEM Index="29" Name="DO_S4B_2_LA" BufferOffset="29" Addr="DO2_14" Description=""/>
-    <DO_ITEM Index="30" Name="DO_S5_1_LA" BufferOffset="30" Addr="DO2_15" Description="SW1=F,SW2=F:1-COM;SW1=F,SW2=T:2-COM;SW1=T,SW2=F:3-COM;SW1=T,SW2=T:4-COM;(还没拿到说明书，先暂定这样)"/>
-    <DO_ITEM Index="31" Name="DO_S5_2_LA" BufferOffset="31" Addr="DO2_16" Description=""/>
-    <DO_ITEM Index="32" Name="DO_YE_LA" BufferOffset="32" Addr="DO3_01" Description="Value=1，LA 报警灯黄灯亮；Value=0，LA 报警灯黄灯灭"/>
-    <DO_ITEM Index="33" Name="DO_Buzzer_LA" BufferOffset="33" Addr="DO3_02" Description="Value=1，LA 报警灯蜂鸣；Value=0，LA 报警灯黄灯不蜂鸣"/>
-    <DO_ITEM Index="34" Name="DO_BL_LA" BufferOffset="34" Addr="DO3_03" Description="Value=1，LA 报警灯蓝灯亮；Value=0，LA 报警灯蓝灯灭"/>
-    <DO_ITEM Index="35" Name="DO_GR_LA" BufferOffset="35" Addr="DO3_04" Description="Value=1，LA 报警灯绿灯亮；Value=0，LA 报警灯绿灯灭"/>
-    <DO_ITEM Index="36" Name="" BufferOffset="36" Addr="DO3_05" Description=""/>
-    <DO_ITEM Index="37" Name="DO_RE_LA" BufferOffset="37" Addr="DO3_06" Description="Value=1，LA 报警灯红灯亮；Value=0，LA 报警灯红灯灭"/>
-    <DO_ITEM Index="38" Name="" BufferOffset="38" Addr="DO3_07" Description=""/>
-    <DO_ITEM Index="39" Name="" BufferOffset="39" Addr="DO3_08" Description=""/>
-    <DO_ITEM Index="40" Name="DO_W9A_LT*" BufferOffset="40" Addr="DO4_01" Description="Value=1，LT*旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
-    <DO_ITEM Index="41" Name="DO_W9A_LT*" BufferOffset="41" Addr="DO4_02" Description="Value=1，LT*旋转阀旋转；Value=0，LT*旋转阀恢复初始"/>
-    <DO_ITEM Index="42" Name="DO_W9B_LT*" BufferOffset="42" Addr="DO4_03" Description="Value=1，LT*旋转阀旋转；Value=0，LT*旋转阀恢复初始"/>
-    <DO_ITEM Index="43" Name="DO_W7_LT*" BufferOffset="43" Addr="DO4_04" Description="Value=1，LT*旋转阀旋转；Value=0，LT*旋转阀恢复初始"/>
-    <DO_ITEM Index="44" Name="DO_W6_LT*" BufferOffset="44" Addr="DO4_05" Description="Value=1，LT*旋转阀旋转；Value=0，LT*旋转阀恢复初始"/>
-    <DO_ITEM Index="45" Name="DO_S4_1_LT*" BufferOffset="45" Addr="DO4_06" Description="SW1=F,SW2=F:1-COM;SW1=F,SW2=T:2-COM;SW1=T,SW2=F:3-COM;SW1=T,SW2=T:4-COM;"/>
-    <DO_ITEM Index="46" Name="DO_S4_2_LT*" BufferOffset="46" Addr="DO4_07" Description=""/>
-    <DO_ITEM Index="47" Name="" BufferOffset="47" Addr="DO4_08" Description=""/>
-    <DO_ITEM Index="48" Name="DO_YE_LT*" BufferOffset="48" Addr="DO5_09" Description="Value=1，LT* 报警灯黄灯亮；Value=0，LT* 报警灯黄灯灭"/>
-    <DO_ITEM Index="49" Name="DO_Buzzer_LT*" BufferOffset="49" Addr="DO5_10" Description="Value=1，LT* 报警灯蜂鸣；Value=0，LT* 报警灯黄灯不蜂鸣"/>
-    <DO_ITEM Index="50" Name="DO_BL_LT*" BufferOffset="50" Addr="DO5_11" Description="Value=1，LT* 报警灯蓝灯亮；Value=0，LT* 报警灯蓝灯灭"/>
-    <DO_ITEM Index="51" Name="DO_GR_LT*" BufferOffset="51" Addr="DO5_12" Description="Value=1，LT* 报警灯绿灯亮；Value=0，LT* 报警灯绿灯灭"/>
-    <DO_ITEM Index="52" Name="" BufferOffset="52" Addr="DO5_13" Description=""/>
-    <DO_ITEM Index="53" Name="DO_RE_LT*" BufferOffset="53" Addr="DO5_14" Description="Value=1，LT* 报警灯红灯亮；Value=0，LT* 报警灯红灯灭"/>
-    <DO_ITEM Index="54" Name="" BufferOffset="54" Addr="DO5_15" Description=""/>
-    <DO_ITEM Index="55" Name="" BufferOffset="55" Addr="DO5_16" Description=""/>
-    <DO_ITEM Index="56" Name="DO_Vlv1_LAA" BufferOffset="56" Addr="DO16_01" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="57" Name="DO_Vlv2_LAA" BufferOffset="57" Addr="DO16_02" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="58" Name="DO_Vlv3_LAA" BufferOffset="58" Addr="DO16_03" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="59" Name="DO_Vlv4_LAA" BufferOffset="59" Addr="DO16_04" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="60" Name="DO_Vlv5_LAA" BufferOffset="60" Addr="DO16_05" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="61" Name="DO_Vlv6_LAA" BufferOffset="61" Addr="DO16_06" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="62" Name="DO_Vlv7_LAA" BufferOffset="62" Addr="DO16_07" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="63" Name="DO_Vlv8_LAA" BufferOffset="63" Addr="DO16_08" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="64" Name="DO_Vlv9_LAA" BufferOffset="64" Addr="DO16_09" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="65" Name="DO_Vlv10_LAA" BufferOffset="65" Addr="DO16_10" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="66" Name="DO_Vlv11_LAA" BufferOffset="66" Addr="DO16_11" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="67" Name="DO_Vlv12_LAA" BufferOffset="67" Addr="DO16_12" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="68" Name="DO_Vlv13_LAA" BufferOffset="68" Addr="DO16_13" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="69" Name="DO_Vlv14_LAA" BufferOffset="69" Addr="DO16_14" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="70" Name="DO_Vlv15_LAA" BufferOffset="70" Addr="DO16_15" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="71" Name="DO_Vlv16_LAA" BufferOffset="71" Addr="DO16_16" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="72" Name="DO_Vlv17_LAA" BufferOffset="72" Addr="DO17_01" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="73" Name="DO_Vlv18_LAA" BufferOffset="73" Addr="DO17_02" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="74" Name="DO_Vlv19_LAA" BufferOffset="74" Addr="DO17_03" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="75" Name="DO_Vlv20_LAA" BufferOffset="75" Addr="DO17_04" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="76" Name="DO_Vlv21_LAA" BufferOffset="76" Addr="DO17_05" Description="Value=1，阀开；Value=0，阀关"/>
-    <DO_ITEM Index="77" Name="" BufferOffset="77" Addr="DO17_06" Description=""/>
-    <DO_ITEM Index="78" Name="" BufferOffset="78" Addr="DO17_07" Description=""/>
-    <DO_ITEM Index="79" Name="" BufferOffset="79" Addr="DO17_08" Description=""/>
-    <DO_ITEM Index="80" Name="" BufferOffset="80" Addr="DO17_09" Description=""/>
-    <DO_ITEM Index="81" Name="" BufferOffset="81" Addr="DO17_10" Description=""/>
-    <DO_ITEM Index="82" Name="" BufferOffset="82" Addr="DO17_11" Description=""/>
-    <DO_ITEM Index="83" Name="" BufferOffset="83" Addr="DO17_12" Description=""/>
-    <DO_ITEM Index="84" Name="" BufferOffset="84" Addr="DO17_13" Description=""/>
-    <DO_ITEM Index="85" Name="" BufferOffset="85" Addr="DO17_14" Description=""/>
-    <DO_ITEM Index="86" Name="" BufferOffset="86" Addr="DO17_15" Description=""/>
-    <DO_ITEM Index="87" Name="" BufferOffset="87" Addr="DO17_16" Description=""/>
+    <DO_ITEM Index="16" Name="DO_0PV01_LA" BufferOffset="16" Addr="DO2_01" Description="Value=1，LAPN2Valve打开；Value=0，阀关"/>
+    <DO_ITEM Index="17" Name="DO_0PV02_LA" BufferOffset="17" Addr="DO2_02" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="18" Name="DO_0PV03_LA" BufferOffset="18" Addr="DO2_03" Description="Value=1，LAUPWValve打开；Value=0，阀关"/>
+    <DO_ITEM Index="19" Name="DO_0PV04_LA" BufferOffset="19" Addr="DO2_04" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="20" Name="DO_0PV05_LA" BufferOffset="20" Addr="DO2_05" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="21" Name="DO_0PV06_LA" BufferOffset="21" Addr="DO2_06" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="22" Name="DO_0PV07_LA" BufferOffset="22" Addr="DO2_07" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="23" Name="DO_0PV08_LA" BufferOffset="23" Addr="DO2_08" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="24" Name="DO_0PV09_LA" BufferOffset="24" Addr="DO2_09" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="25" Name="DO_0PV10_LA" BufferOffset="25" Addr="DO2_10" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="26" Name="" BufferOffset="26" Addr="DO2_11" Description=""/>
+    <DO_ITEM Index="27" Name="" BufferOffset="27" Addr="DO2_12" Description=""/>
+    <DO_ITEM Index="28" Name="" BufferOffset="28" Addr="DO2_13" Description=""/>
+    <DO_ITEM Index="29" Name="" BufferOffset="29" Addr="DO2_14" Description=""/>
+    <DO_ITEM Index="30" Name="" BufferOffset="30" Addr="DO2_15" Description=""/>
+    <DO_ITEM Index="31" Name="" BufferOffset="31" Addr="DO2_16" Description=""/>
+    <DO_ITEM Index="32" Name="" BufferOffset="32" Addr="DO2_17" Description=""/>
+    <DO_ITEM Index="33" Name="" BufferOffset="33" Addr="DO2_18" Description=""/>
+    <DO_ITEM Index="34" Name="" BufferOffset="34" Addr="DO2_19" Description=""/>
+    <DO_ITEM Index="35" Name="" BufferOffset="35" Addr="DO2_20" Description=""/>
+    <DO_ITEM Index="36" Name="" BufferOffset="36" Addr="DO2_21" Description=""/>
+    <DO_ITEM Index="37" Name="" BufferOffset="37" Addr="DO2_22" Description=""/>
+    <DO_ITEM Index="38" Name="" BufferOffset="38" Addr="DO2_23" Description=""/>
+    <DO_ITEM Index="39" Name="" BufferOffset="39" Addr="DO2_24" Description=""/>
+    <DO_ITEM Index="40" Name="DO_W8A_LA_bit0" BufferOffset="40" Addr="DO3_01" Description="Value=00:旋转阀转到原点位置；Value=01:旋转阀转到1号位置；Value=10:旋转阀转到2号位置；Value=11:旋转阀转到3号位置；"/>
+    <DO_ITEM Index="41" Name="DO_W8A_LA_bit1" BufferOffset="41" Addr="DO3_02" Description=""/>
+    <DO_ITEM Index="42" Name="DO_W8B_LA_bit0" BufferOffset="42" Addr="DO3_03" Description="Value=00:旋转阀转到原点位置；Value=01:旋转阀转到1号位置；Value=10:旋转阀转到2号位置；Value=11:旋转阀转到3号位置；"/>
+    <DO_ITEM Index="43" Name="DO_W8B_LA_bit1" BufferOffset="43" Addr="DO3_04" Description=""/>
+    <DO_ITEM Index="44" Name="DO_W8C_LA_bit0" BufferOffset="44" Addr="DO3_05" Description="Value=00:旋转阀转到原点位置；Value=01:旋转阀转到1号位置；Value=10:旋转阀转到2号位置；Value=11:旋转阀转到3号位置；"/>
+    <DO_ITEM Index="45" Name="DO_W8C_LA_bit1" BufferOffset="45" Addr="DO3_06" Description=""/>
+    <DO_ITEM Index="46" Name="DO_W8D_LA_bit0" BufferOffset="46" Addr="DO3_07" Description="Value=00:旋转阀转到原点位置；Value=01:旋转阀转到1号位置；Value=10:旋转阀转到2号位置；Value=11:旋转阀转到3号位置；"/>
+    <DO_ITEM Index="47" Name="DO_W8D_LA_bit1" BufferOffset="47" Addr="DO3_08" Description=""/>
+    <DO_ITEM Index="48" Name="DO_W8E_LA_bit0" BufferOffset="48" Addr="DO3_09" Description="Value=00:旋转阀转到原点位置；Value=01:旋转阀转到1号位置；Value=10:旋转阀转到2号位置；Value=11:旋转阀转到3号位置；"/>
+    <DO_ITEM Index="49" Name="DO_W8E_LA_bit1" BufferOffset="49" Addr="DO3_10" Description=""/>
+    <DO_ITEM Index="50" Name="DO_S4B_LA_bit0" BufferOffset="50" Addr="DO3_11" Description="Value=00:旋转阀转到1号位置；Value=01:旋转阀转到2号位置；Value=10:旋转阀转到3号位置；Value=11:旋转阀转到4号位置；"/>
+    <DO_ITEM Index="51" Name="DO_S4B_LA_bit1" BufferOffset="51" Addr="DO3_12" Description=""/>
+    <DO_ITEM Index="52" Name="DO_S5_LA_bit0" BufferOffset="52" Addr="DO3_13" Description="Value=000:旋转阀转到1号位置；Value=001:旋转阀转到2号位置；Value=010:旋转阀转到3号位置；Value=011:旋转阀转到4号位置；Value=100:旋转阀转到5号位置；"/>
+    <DO_ITEM Index="53" Name="DO_S5_LA_bit1" BufferOffset="53" Addr="DO3_14" Description=""/>
+    <DO_ITEM Index="54" Name="DO_S5_LA_bit2" BufferOffset="54" Addr="DO3_15" Description=""/>
+    <DO_ITEM Index="55" Name="" BufferOffset="55" Addr="DO3_16" Description=""/>
+    <DO_ITEM Index="56" Name="DO_W3_LA_bit0" BufferOffset="56" Addr="DO4_01" Description="Value=00:旋转阀转到原点位置；Value=01:旋转阀转到1号位置；Value=10:旋转阀转到2号位置；"/>
+    <DO_ITEM Index="57" Name="DO_W3_LA_bit1" BufferOffset="57" Addr="DO4_02" Description=""/>
+    <DO_ITEM Index="58" Name="DO_W9_LA" BufferOffset="58" Addr="DO4_03" Description="Value=0，原点状态，Value=1，切换状态，"/>
+    <DO_ITEM Index="59" Name="" BufferOffset="59" Addr="DO4_04" Description=""/>
+    <DO_ITEM Index="60" Name="" BufferOffset="60" Addr="DO4_05" Description=""/>
+    <DO_ITEM Index="61" Name="" BufferOffset="61" Addr="DO4_06" Description=""/>
+    <DO_ITEM Index="62" Name="" BufferOffset="62" Addr="DO4_07" Description=""/>
+    <DO_ITEM Index="63" Name="" BufferOffset="63" Addr="DO4_08" Description=""/>
+    <DO_ITEM Index="64" Name="DO_Buzzer_LA" BufferOffset="64" Addr="DO4_09" Description="Value=1，蜂鸣；Value=0，停止蜂鸣"/>
+    <DO_ITEM Index="65" Name="DO_BL_LA" BufferOffset="65" Addr="DO4_10" Description="Value=1，蓝灯亮；Value=0，蓝灯灭"/>
+    <DO_ITEM Index="66" Name="DO_GR_LA" BufferOffset="66" Addr="DO4_11" Description="Value=1，绿灯亮；Value=0，绿灯灭"/>
+    <DO_ITEM Index="67" Name="DO_YE_LA" BufferOffset="67" Addr="DO4_12" Description="Value=1，黄灯亮；Value=0，黄灯灭"/>
+    <DO_ITEM Index="68" Name="DO_RD_LA" BufferOffset="68" Addr="DO4_13" Description="Value=1，红灯亮；Value=0，红灯灭"/>
+    <DO_ITEM Index="69" Name="" BufferOffset="69" Addr="DO4_14" Description=""/>
+    <DO_ITEM Index="70" Name="" BufferOffset="70" Addr="DO4_15" Description=""/>
+    <DO_ITEM Index="71" Name="" BufferOffset="71" Addr="DO4_16" Description=""/>
+    <DO_ITEM Index="72" Name="DO_Vlv1_LAA" BufferOffset="72" Addr="DO5_01" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="73" Name="DO_Vlv2_LAA" BufferOffset="73" Addr="DO5_02" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="74" Name="DO_Vlv3_LAA" BufferOffset="74" Addr="DO5_03" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="75" Name="DO_Vlv4_LAA" BufferOffset="75" Addr="DO5_04" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="76" Name="DO_Vlv5_LAA" BufferOffset="76" Addr="DO5_05" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="77" Name="DO_Vlv6_LAA" BufferOffset="77" Addr="DO5_06" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="78" Name="DO_Vlv7_LAA" BufferOffset="78" Addr="DO5_07" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="79" Name="DO_Vlv8_LAA" BufferOffset="79" Addr="DO5_08" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="80" Name="DO_Vlv9_LAA" BufferOffset="80" Addr="DO5_09" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="81" Name="DO_Vlv10_LAA" BufferOffset="81" Addr="DO5_10" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="82" Name="DO_Vlv11_LAA" BufferOffset="82" Addr="DO5_11" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="83" Name="DO_Vlv12_LAA" BufferOffset="83" Addr="DO5_12" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="84" Name="DO_Vlv13_LAA" BufferOffset="84" Addr="DO5_13" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="85" Name="DO_Vlv14_LAA" BufferOffset="85" Addr="DO5_14" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="86" Name="DO_Vlv15_LAA" BufferOffset="86" Addr="DO5_15" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="87" Name="DO_Vlv16_LAA" BufferOffset="87" Addr="DO5_16" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="88" Name="DO_Vlv17_LAA" BufferOffset="88" Addr="DO6_01" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="89" Name="DO_Vlv18_LAA" BufferOffset="89" Addr="DO6_02" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="90" Name="DO_Vlv19_LAA" BufferOffset="90" Addr="DO6_03" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="91" Name="DO_Vlv20_LAA" BufferOffset="91" Addr="DO6_04" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="92" Name="DO_Vlv21_LAA" BufferOffset="92" Addr="DO6_05" Description="Value=1，阀开；Value=0，阀关"/>
+    <DO_ITEM Index="93" Name="" BufferOffset="93" Addr="DO6_06" Description=""/>
+    <DO_ITEM Index="94" Name="" BufferOffset="94" Addr="DO6_07" Description=""/>
+    <DO_ITEM Index="95" Name="" BufferOffset="95" Addr="DO6_08" Description=""/>
+    <DO_ITEM Index="96" Name="" BufferOffset="96" Addr="DO6_09" Description=""/>
+    <DO_ITEM Index="97" Name="" BufferOffset="97" Addr="DO6_10" Description=""/>
+    <DO_ITEM Index="98" Name="" BufferOffset="98" Addr="DO6_11" Description=""/>
+    <DO_ITEM Index="99" Name="" BufferOffset="99" Addr="DO6_12" Description=""/>
+    <DO_ITEM Index="100" Name="" BufferOffset="100" Addr="DO6_13" Description=""/>
+    <DO_ITEM Index="101" Name="" BufferOffset="101" Addr="DO6_14" Description=""/>
+    <DO_ITEM Index="102" Name="" BufferOffset="102" Addr="DO6_15" Description=""/>
+    <DO_ITEM Index="103" Name="" BufferOffset="103" Addr="DO6_16" Description=""/>
+    <DO_ITEM Index="104" Name="SolenoidEnable" BufferOffset="104" Addr="DO7_1" Description="Value=1，阀岛使能；Value=0，阀岛动力电切断"/>
+    <DO_ITEM Index="105" Name="PCWEnable" BufferOffset="105" Addr="DO7_2" Description="Value=1，PCW电磁阀打开；Value=0，PCW电磁阀切断"/>
+    <DO_ITEM Index="106" Name="CDAEnable" BufferOffset="106" Addr="DO7_3" Description="Value=1，CDA电磁阀打开；Value=0，CDA电磁阀切断"/>
+    <DO_ITEM Index="107" Name="" BufferOffset="107" Addr="DO7_4" Description=""/>
+    <DO_ITEM Index="108" Name="" BufferOffset="108" Addr="DO7_5" Description=""/>
+    <DO_ITEM Index="109" Name="" BufferOffset="109" Addr="DO7_6" Description=""/>
+    <DO_ITEM Index="110" Name="" BufferOffset="110" Addr="DO7_7" Description=""/>
+    <DO_ITEM Index="111" Name="" BufferOffset="111" Addr="DO7_8" Description=""/>
+    <DO_ITEM Index="112" Name="" BufferOffset="112" Addr="DO7_9" Description=""/>
+    <DO_ITEM Index="113" Name="" BufferOffset="113" Addr="DO7_10" Description=""/>
+    <DO_ITEM Index="114" Name="" BufferOffset="114" Addr="DO7_11" Description=""/>
+    <DO_ITEM Index="115" Name="" BufferOffset="115" Addr="DO7_12" Description=""/>
+    <DO_ITEM Index="116" Name="" BufferOffset="116" Addr="DO7_13" Description=""/>
+    <DO_ITEM Index="117" Name="" BufferOffset="117" Addr="DO7_14" Description=""/>
+    <DO_ITEM Index="118" Name="" BufferOffset="118" Addr="DO7_15" Description=""/>
+    <DO_ITEM Index="119" Name="" BufferOffset="119" Addr="DO7_16" Description=""/>
+    <DO_ITEM Index="168" Name="" BufferOffset="168" Addr="DO11_01" Description=""/>
+    <DO_ITEM Index="169" Name="" BufferOffset="169" Addr="DO11_02" Description=""/>
+    <DO_ITEM Index="170" Name="" BufferOffset="170" Addr="DO11_03" Description=""/>
+    <DO_ITEM Index="171" Name="" BufferOffset="171" Addr="DO11_04" Description=""/>
+    <DO_ITEM Index="172" Name="" BufferOffset="172" Addr="DO11_05" Description=""/>
+    <DO_ITEM Index="173" Name="" BufferOffset="173" Addr="DO11_06" Description=""/>
+    <DO_ITEM Index="174" Name="" BufferOffset="174" Addr="DO11_07" Description=""/>
+    <DO_ITEM Index="175" Name="" BufferOffset="175" Addr="DO11_08" Description=""/>
+    <DO_ITEM Index="176" Name="" BufferOffset="176" Addr="DO11_09" Description=""/>
+    <DO_ITEM Index="177" Name="" BufferOffset="177" Addr="DO11_10" Description=""/>
+    <DO_ITEM Index="178" Name="" BufferOffset="178" Addr="DO11_11" Description=""/>
+    <DO_ITEM Index="179" Name="" BufferOffset="179" Addr="DO11_12" Description=""/>
+    <DO_ITEM Index="180" Name="" BufferOffset="180" Addr="DO11_13" Description=""/>
+    <DO_ITEM Index="181" Name="" BufferOffset="181" Addr="DO11_14" Description=""/>
+    <DO_ITEM Index="182" Name="" BufferOffset="182" Addr="DO11_15" Description=""/>
+    <DO_ITEM Index="183" Name="" BufferOffset="183" Addr="DO11_16" Description=""/>
+    <DO_ITEM Index="184" Name="DO_0PV01_LT1" BufferOffset="184" Addr="DO12_01" Description="Value=1，PN2 to LT1A阀开；Value=0，阀关"/>
+    <DO_ITEM Index="185" Name="DO_0PV02_LT1" BufferOffset="185" Addr="DO12_02" Description="Value=1，PN2 to LT1A阀开；Value=0，阀关"/>
+    <DO_ITEM Index="186" Name="DO_0PV03_LT1" BufferOffset="186" Addr="DO12_03" Description="Value=1，PN2 to LT1B阀开；Value=0，阀关"/>
+    <DO_ITEM Index="187" Name="DO_0PV04_LT1" BufferOffset="187" Addr="DO12_04" Description="Value=1，PN2 to LT1B阀开；Value=0，阀关"/>
+    <DO_ITEM Index="188" Name="DO_0PV05_LT1" BufferOffset="188" Addr="DO12_05" Description="Value=1，PN2 to LT1C阀开；Value=0，阀关"/>
+    <DO_ITEM Index="189" Name="DO_0PV06_LT1" BufferOffset="189" Addr="DO12_06" Description="Value=1，PN2 to LT1C阀开；Value=0，阀关"/>
+    <DO_ITEM Index="190" Name="DO_0PV07_LT1" BufferOffset="190" Addr="DO12_07" Description="Value=1，PN2 to LT1D阀开；Value=0，阀关"/>
+    <DO_ITEM Index="191" Name="DO_0PV08_LT1" BufferOffset="191" Addr="DO12_08" Description="Value=1，PN2 to LT1D阀开；Value=0，阀关"/>
+    <DO_ITEM Index="192" Name="DO_0PV09_LT1" BufferOffset="192" Addr="DO12_09" Description="Value=1，UPW阀开；Value=0，阀关"/>
+    <DO_ITEM Index="193" Name="DO_0PV10_LT1" BufferOffset="193" Addr="DO12_10" Description="Value=1，Sample 1 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="194" Name="DO_0PV11_LT1" BufferOffset="194" Addr="DO12_11" Description="Value=1，Sample 1 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="195" Name="DO_0PV12_LT1" BufferOffset="195" Addr="DO12_12" Description="Value=1，Sample 2 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="196" Name="DO_0PV13_LT1" BufferOffset="196" Addr="DO12_13" Description="Value=1，Sample 2 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="197" Name="DO_0PV14_LT1" BufferOffset="197" Addr="DO12_14" Description="Value=1，Sample 3 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="198" Name="DO_0PV15_LT1" BufferOffset="198" Addr="DO12_15" Description="Value=1，Sample 3 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="199" Name="DO_0PV16_LT1" BufferOffset="199" Addr="DO12_16" Description="Value=1，Sample 4 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="200" Name="DO_0PV17_LT1" BufferOffset="200" Addr="DO12_17" Description="Value=1，Sample 4 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="201" Name="" BufferOffset="201" Addr="DO12_18" Description=""/>
+    <DO_ITEM Index="202" Name="" BufferOffset="202" Addr="DO12_19" Description=""/>
+    <DO_ITEM Index="203" Name="" BufferOffset="203" Addr="DO12_20" Description=""/>
+    <DO_ITEM Index="204" Name="" BufferOffset="204" Addr="DO12_21" Description=""/>
+    <DO_ITEM Index="205" Name="" BufferOffset="205" Addr="DO12_22" Description=""/>
+    <DO_ITEM Index="206" Name="" BufferOffset="206" Addr="DO12_23" Description=""/>
+    <DO_ITEM Index="207" Name="" BufferOffset="207" Addr="DO12_24" Description=""/>
+    <DO_ITEM Index="208" Name="DO_W9A_LT1A" BufferOffset="208" Addr="DO13_01" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="209" Name="DO_W9B_LT1A" BufferOffset="209" Addr="DO13_02" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="210" Name="DO_W7_LT1A" BufferOffset="210" Addr="DO13_03" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="211" Name="DO_W6_LT1A" BufferOffset="211" Addr="DO13_04" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="212" Name="DO_S4_SW1_LT1A" BufferOffset="212" Addr="DO13_05" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="213" Name="DO_S4_SW2_LT1A" BufferOffset="213" Addr="DO13_06" Description=""/>
+    <DO_ITEM Index="214" Name="DO_W9A_LT1B" BufferOffset="214" Addr="DO13_07" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="215" Name="DO_W9B_LT1B" BufferOffset="215" Addr="DO13_08" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="216" Name="DO_W7_LT1B" BufferOffset="216" Addr="DO13_09" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="217" Name="DO_W6_LT1B" BufferOffset="217" Addr="DO13_10" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="218" Name="DO_S4_SW1_LT1B" BufferOffset="218" Addr="DO13_11" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="219" Name="DO_S4_SW2_LT1B" BufferOffset="219" Addr="DO13_12" Description=""/>
+    <DO_ITEM Index="220" Name="DO_W9A_LT1C" BufferOffset="220" Addr="DO13_13" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="221" Name="DO_W9B_LT1C" BufferOffset="221" Addr="DO13_14" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="222" Name="DO_W7_LT1C" BufferOffset="222" Addr="DO13_15" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="223" Name="DO_W6_LT1C" BufferOffset="223" Addr="DO13_16" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="224" Name="DO_S4_SW1_LT1C" BufferOffset="224" Addr="DO14_01" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="225" Name="DO_S4_SW2_LT1C" BufferOffset="225" Addr="DO14_02" Description=""/>
+    <DO_ITEM Index="226" Name="DO_W9A_LT1D" BufferOffset="226" Addr="DO14_03" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="227" Name="DO_W9B_LT1D" BufferOffset="227" Addr="DO14_04" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="228" Name="DO_W7_LT1D" BufferOffset="228" Addr="DO14_05" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="229" Name="DO_W6_LT1D" BufferOffset="229" Addr="DO14_06" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="230" Name="DO_S4_SW1_LT1D" BufferOffset="230" Addr="DO14_07" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="231" Name="DO_S4_SW2_LT1D" BufferOffset="231" Addr="DO14_08" Description=""/>
+    <DO_ITEM Index="232" Name="" BufferOffset="232" Addr="DO14_09" Description=""/>
+    <DO_ITEM Index="233" Name="" BufferOffset="233" Addr="DO14_10" Description=""/>
+    <DO_ITEM Index="234" Name="" BufferOffset="234" Addr="DO14_11" Description=""/>
+    <DO_ITEM Index="235" Name="" BufferOffset="235" Addr="DO14_12" Description=""/>
+    <DO_ITEM Index="236" Name="" BufferOffset="236" Addr="DO14_13" Description=""/>
+    <DO_ITEM Index="237" Name="" BufferOffset="237" Addr="DO14_14" Description=""/>
+    <DO_ITEM Index="238" Name="" BufferOffset="238" Addr="DO14_15" Description=""/>
+    <DO_ITEM Index="239" Name="" BufferOffset="239" Addr="DO14_16" Description=""/>
+    <DO_ITEM Index="240" Name="DO_Buzzer_LT1" BufferOffset="240" Addr="DO15_01" Description="Value=1，蜂鸣；Value=0，停止蜂鸣"/>
+    <DO_ITEM Index="241" Name="DO_BL_LT1" BufferOffset="241" Addr="DO15_02" Description="Value=1，蓝灯亮；Value=0，蓝灯灭"/>
+    <DO_ITEM Index="242" Name="DO_GR_LT1" BufferOffset="242" Addr="DO15_03" Description="Value=1，绿灯亮；Value=0，绿灯灭"/>
+    <DO_ITEM Index="243" Name="DO_YE_LT1" BufferOffset="243" Addr="DO15_04" Description="Value=1，黄灯亮；Value=0，黄灯灭"/>
+    <DO_ITEM Index="244" Name="DO_RD_LT1" BufferOffset="244" Addr="DO15_05" Description="Value=1，红灯亮；Value=0，红灯灭"/>
+    <DO_ITEM Index="245" Name="" BufferOffset="245" Addr="DO15_06" Description=""/>
+    <DO_ITEM Index="246" Name="" BufferOffset="246" Addr="DO15_07" Description=""/>
+    <DO_ITEM Index="247" Name="" BufferOffset="247" Addr="DO15_08" Description=""/>
+    <DO_ITEM Index="248" Name="" BufferOffset="248" Addr="DO15_9" Description=""/>
+    <DO_ITEM Index="249" Name="" BufferOffset="249" Addr="DO15_10" Description=""/>
+    <DO_ITEM Index="250" Name="" BufferOffset="250" Addr="DO15_11" Description=""/>
+    <DO_ITEM Index="251" Name="" BufferOffset="251" Addr="DO15_12" Description=""/>
+    <DO_ITEM Index="252" Name="" BufferOffset="252" Addr="DO15_13" Description=""/>
+    <DO_ITEM Index="253" Name="" BufferOffset="253" Addr="DO15_14" Description=""/>
+    <DO_ITEM Index="254" Name="" BufferOffset="254" Addr="DO15_15" Description=""/>
+    <DO_ITEM Index="255" Name="" BufferOffset="255" Addr="DO15_16" Description=""/>
+    <DO_ITEM Index="256" Name="SolenoidEnable1" BufferOffset="256" Addr="DO16_1" Description="Value=1，阀岛使能；Value=0，阀岛动力电切断"/>
+    <DO_ITEM Index="257" Name="CDAEnable1" BufferOffset="257" Addr="DO16_2" Description="Value=1，CDA电磁阀打开；Value=0，CDA电磁阀切断"/>
+    <DO_ITEM Index="258" Name="" BufferOffset="258" Addr="DO16_3" Description=""/>
+    <DO_ITEM Index="259" Name="" BufferOffset="259" Addr="DO16_4" Description=""/>
+    <DO_ITEM Index="260" Name="" BufferOffset="260" Addr="DO16_5" Description=""/>
+    <DO_ITEM Index="261" Name="" BufferOffset="261" Addr="DO16_6" Description=""/>
+    <DO_ITEM Index="262" Name="" BufferOffset="262" Addr="DO16_7" Description=""/>
+    <DO_ITEM Index="263" Name="" BufferOffset="263" Addr="DO16_8" Description=""/>
+    <DO_ITEM Index="264" Name="" BufferOffset="264" Addr="DO16_9" Description=""/>
+    <DO_ITEM Index="265" Name="" BufferOffset="265" Addr="DO16_10" Description=""/>
+    <DO_ITEM Index="266" Name="" BufferOffset="266" Addr="DO16_11" Description=""/>
+    <DO_ITEM Index="267" Name="" BufferOffset="267" Addr="DO16_12" Description=""/>
+    <DO_ITEM Index="268" Name="" BufferOffset="268" Addr="DO16_13" Description=""/>
+    <DO_ITEM Index="269" Name="" BufferOffset="269" Addr="DO16_14" Description=""/>
+    <DO_ITEM Index="270" Name="" BufferOffset="270" Addr="DO16_15" Description=""/>
+    <DO_ITEM Index="271" Name="" BufferOffset="271" Addr="DO16_16" Description=""/>
+    <DO_ITEM Index="336" Name="" BufferOffset="336" Addr="DO21_01" Description=""/>
+    <DO_ITEM Index="337" Name="" BufferOffset="337" Addr="DO21_02" Description=""/>
+    <DO_ITEM Index="338" Name="" BufferOffset="338" Addr="DO21_03" Description=""/>
+    <DO_ITEM Index="339" Name="" BufferOffset="339" Addr="DO21_04" Description=""/>
+    <DO_ITEM Index="340" Name="" BufferOffset="340" Addr="DO21_05" Description=""/>
+    <DO_ITEM Index="341" Name="" BufferOffset="341" Addr="DO21_06" Description=""/>
+    <DO_ITEM Index="342" Name="" BufferOffset="342" Addr="DO21_07" Description=""/>
+    <DO_ITEM Index="343" Name="" BufferOffset="343" Addr="DO21_08" Description=""/>
+    <DO_ITEM Index="344" Name="" BufferOffset="344" Addr="DO21_09" Description=""/>
+    <DO_ITEM Index="345" Name="" BufferOffset="345" Addr="DO21_10" Description=""/>
+    <DO_ITEM Index="346" Name="" BufferOffset="346" Addr="DO21_11" Description=""/>
+    <DO_ITEM Index="347" Name="" BufferOffset="347" Addr="DO21_12" Description=""/>
+    <DO_ITEM Index="348" Name="" BufferOffset="348" Addr="DO21_13" Description=""/>
+    <DO_ITEM Index="349" Name="" BufferOffset="349" Addr="DO21_14" Description=""/>
+    <DO_ITEM Index="350" Name="" BufferOffset="350" Addr="DO21_15" Description=""/>
+    <DO_ITEM Index="351" Name="" BufferOffset="351" Addr="DO21_16" Description=""/>
+    <DO_ITEM Index="352" Name="DO_0PV01_LT2" BufferOffset="352" Addr="DO22_01" Description="Value=1，PN2 to LT1A阀开；Value=0，阀关"/>
+    <DO_ITEM Index="353" Name="DO_0PV02_LT2" BufferOffset="353" Addr="DO22_02" Description="Value=1，PN2 to LT1A阀开；Value=0，阀关"/>
+    <DO_ITEM Index="354" Name="DO_0PV03_LT2" BufferOffset="354" Addr="DO22_03" Description="Value=1，PN2 to LT1B阀开；Value=0，阀关"/>
+    <DO_ITEM Index="355" Name="DO_0PV04_LT2" BufferOffset="355" Addr="DO22_04" Description="Value=1，PN2 to LT1B阀开；Value=0，阀关"/>
+    <DO_ITEM Index="356" Name="DO_0PV05_LT2" BufferOffset="356" Addr="DO22_05" Description="Value=1，PN2 to LT1C阀开；Value=0，阀关"/>
+    <DO_ITEM Index="357" Name="DO_0PV06_LT2" BufferOffset="357" Addr="DO22_06" Description="Value=1，PN2 to LT1C阀开；Value=0，阀关"/>
+    <DO_ITEM Index="358" Name="DO_0PV07_LT2" BufferOffset="358" Addr="DO22_07" Description="Value=1，PN2 to LT1D阀开；Value=0，阀关"/>
+    <DO_ITEM Index="359" Name="DO_0PV08_LT2" BufferOffset="359" Addr="DO22_08" Description="Value=1，PN2 to LT1D阀开；Value=0，阀关"/>
+    <DO_ITEM Index="360" Name="DO_0PV09_LT2" BufferOffset="360" Addr="DO22_09" Description="Value=1，UPW阀开；Value=0，阀关"/>
+    <DO_ITEM Index="361" Name="DO_0PV10_LT2" BufferOffset="361" Addr="DO22_10" Description="Value=1，Sample 1 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="362" Name="DO_0PV11_LT2" BufferOffset="362" Addr="DO22_11" Description="Value=1，Sample 1 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="363" Name="DO_0PV12_LT2" BufferOffset="363" Addr="DO22_12" Description="Value=1，Sample 2 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="364" Name="DO_0PV13_LT2" BufferOffset="364" Addr="DO22_13" Description="Value=1，Sample 2 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="365" Name="DO_0PV14_LT2" BufferOffset="365" Addr="DO22_14" Description="Value=1，Sample 3 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="366" Name="DO_0PV15_LT2" BufferOffset="366" Addr="DO22_15" Description="Value=1，Sample 3 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="367" Name="DO_0PV16_LT2" BufferOffset="367" Addr="DO22_16" Description="Value=1，Sample 4 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="368" Name="DO_0PV17_LT2" BufferOffset="368" Addr="DO22_17" Description="Value=1，Sample 4 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="369" Name="" BufferOffset="369" Addr="DO22_18" Description=""/>
+    <DO_ITEM Index="370" Name="" BufferOffset="370" Addr="DO22_19" Description=""/>
+    <DO_ITEM Index="371" Name="" BufferOffset="371" Addr="DO22_20" Description=""/>
+    <DO_ITEM Index="372" Name="" BufferOffset="372" Addr="DO22_21" Description=""/>
+    <DO_ITEM Index="373" Name="" BufferOffset="373" Addr="DO22_22" Description=""/>
+    <DO_ITEM Index="374" Name="" BufferOffset="374" Addr="DO22_23" Description=""/>
+    <DO_ITEM Index="375" Name="" BufferOffset="375" Addr="DO22_24" Description=""/>
+    <DO_ITEM Index="376" Name="DO_W9A_LT2A" BufferOffset="376" Addr="DO23_01" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="377" Name="DO_W9B_LT2A" BufferOffset="377" Addr="DO23_02" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="378" Name="DO_W7_LT2A" BufferOffset="378" Addr="DO23_03" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="379" Name="DO_W6_LT2A" BufferOffset="379" Addr="DO23_04" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="380" Name="DO_S4_SW1_LT2A" BufferOffset="380" Addr="DO23_05" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="381" Name="DO_S4_SW2_LT2A" BufferOffset="381" Addr="DO23_06" Description=""/>
+    <DO_ITEM Index="382" Name="DO_W9A_LT2B" BufferOffset="382" Addr="DO23_07" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="383" Name="DO_W9B_LT2B" BufferOffset="383" Addr="DO23_08" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="384" Name="DO_W7_LT2B" BufferOffset="384" Addr="DO23_09" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="385" Name="DO_W6_LT2B" BufferOffset="385" Addr="DO23_10" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="386" Name="DO_S4_SW1_LT2B" BufferOffset="386" Addr="DO23_11" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="387" Name="DO_S4_SW2_LT2B" BufferOffset="387" Addr="DO23_12" Description=""/>
+    <DO_ITEM Index="388" Name="DO_W9A_LT2C" BufferOffset="388" Addr="DO23_13" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="389" Name="DO_W9B_LT2C" BufferOffset="389" Addr="DO23_14" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="390" Name="DO_W7_LT2C" BufferOffset="390" Addr="DO23_15" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="391" Name="DO_W6_LT2C" BufferOffset="391" Addr="DO23_16" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="392" Name="DO_S4_SW1_LT2C" BufferOffset="392" Addr="DO24_01" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="393" Name="DO_S4_SW2_LT2C" BufferOffset="393" Addr="DO24_02" Description=""/>
+    <DO_ITEM Index="394" Name="DO_W9A_LT2D" BufferOffset="394" Addr="DO24_03" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="395" Name="DO_W9B_LT2D" BufferOffset="395" Addr="DO24_04" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="396" Name="DO_W7_LT2D" BufferOffset="396" Addr="DO24_05" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="397" Name="DO_W6_LT2D" BufferOffset="397" Addr="DO24_06" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="398" Name="DO_S4_SW1_LT2D" BufferOffset="398" Addr="DO24_07" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="399" Name="DO_S4_SW2_LT2D" BufferOffset="399" Addr="DO24_08" Description=""/>
+    <DO_ITEM Index="400" Name="" BufferOffset="400" Addr="DO24_09" Description=""/>
+    <DO_ITEM Index="401" Name="" BufferOffset="401" Addr="DO24_10" Description=""/>
+    <DO_ITEM Index="402" Name="" BufferOffset="402" Addr="DO24_11" Description=""/>
+    <DO_ITEM Index="403" Name="" BufferOffset="403" Addr="DO24_12" Description=""/>
+    <DO_ITEM Index="404" Name="" BufferOffset="404" Addr="DO24_13" Description=""/>
+    <DO_ITEM Index="405" Name="" BufferOffset="405" Addr="DO24_14" Description=""/>
+    <DO_ITEM Index="406" Name="" BufferOffset="406" Addr="DO24_15" Description=""/>
+    <DO_ITEM Index="407" Name="" BufferOffset="407" Addr="DO24_16" Description=""/>
+    <DO_ITEM Index="408" Name="DO_Buzzer_LT2" BufferOffset="408" Addr="DO25_01" Description="Value=1，蜂鸣；Value=0，停止蜂鸣"/>
+    <DO_ITEM Index="409" Name="DO_BL_LT2" BufferOffset="409" Addr="DO25_02" Description="Value=1，蓝灯亮；Value=0，蓝灯灭"/>
+    <DO_ITEM Index="410" Name="DO_GR_LT2" BufferOffset="410" Addr="DO25_03" Description="Value=1，绿灯亮；Value=0，绿灯灭"/>
+    <DO_ITEM Index="411" Name="DO_YE_LT2" BufferOffset="411" Addr="DO25_04" Description="Value=1，黄灯亮；Value=0，黄灯灭"/>
+    <DO_ITEM Index="412" Name="DO_RD_LT2" BufferOffset="412" Addr="DO25_05" Description="Value=1，红灯亮；Value=0，红灯灭"/>
+    <DO_ITEM Index="413" Name="" BufferOffset="413" Addr="DO25_06" Description=""/>
+    <DO_ITEM Index="414" Name="" BufferOffset="414" Addr="DO25_07" Description=""/>
+    <DO_ITEM Index="415" Name="" BufferOffset="415" Addr="DO25_08" Description=""/>
+    <DO_ITEM Index="416" Name="" BufferOffset="416" Addr="DO25_9" Description=""/>
+    <DO_ITEM Index="417" Name="" BufferOffset="417" Addr="DO25_10" Description=""/>
+    <DO_ITEM Index="418" Name="" BufferOffset="418" Addr="DO25_11" Description=""/>
+    <DO_ITEM Index="419" Name="" BufferOffset="419" Addr="DO25_12" Description=""/>
+    <DO_ITEM Index="420" Name="" BufferOffset="420" Addr="DO25_13" Description=""/>
+    <DO_ITEM Index="421" Name="" BufferOffset="421" Addr="DO25_14" Description=""/>
+    <DO_ITEM Index="422" Name="" BufferOffset="422" Addr="DO25_15" Description=""/>
+    <DO_ITEM Index="423" Name="" BufferOffset="423" Addr="DO25_16" Description=""/>
+    <DO_ITEM Index="424" Name="SolenoidEnable2" BufferOffset="424" Addr="DO26_1" Description="Value=1，阀岛使能；Value=0，阀岛动力电切断"/>
+    <DO_ITEM Index="425" Name="CDAEnable2" BufferOffset="425" Addr="DO26_2" Description="Value=1，CDA电磁阀打开；Value=0，CDA电磁阀切断"/>
+    <DO_ITEM Index="426" Name="" BufferOffset="426" Addr="DO26_3" Description=""/>
+    <DO_ITEM Index="427" Name="" BufferOffset="427" Addr="DO26_4" Description=""/>
+    <DO_ITEM Index="428" Name="" BufferOffset="428" Addr="DO26_5" Description=""/>
+    <DO_ITEM Index="429" Name="" BufferOffset="429" Addr="DO26_6" Description=""/>
+    <DO_ITEM Index="430" Name="" BufferOffset="430" Addr="DO26_7" Description=""/>
+    <DO_ITEM Index="431" Name="" BufferOffset="431" Addr="DO26_8" Description=""/>
+    <DO_ITEM Index="432" Name="" BufferOffset="432" Addr="DO26_9" Description=""/>
+    <DO_ITEM Index="433" Name="" BufferOffset="433" Addr="DO26_10" Description=""/>
+    <DO_ITEM Index="434" Name="" BufferOffset="434" Addr="DO26_11" Description=""/>
+    <DO_ITEM Index="435" Name="" BufferOffset="435" Addr="DO26_12" Description=""/>
+    <DO_ITEM Index="436" Name="" BufferOffset="436" Addr="DO26_13" Description=""/>
+    <DO_ITEM Index="437" Name="" BufferOffset="437" Addr="DO26_14" Description=""/>
+    <DO_ITEM Index="438" Name="" BufferOffset="438" Addr="DO26_15" Description=""/>
+    <DO_ITEM Index="439" Name="" BufferOffset="439" Addr="DO26_16" Description=""/>
+    <DO_ITEM Index="504" Name="" BufferOffset="504" Addr="DO31_01" Description=""/>
+    <DO_ITEM Index="505" Name="" BufferOffset="505" Addr="DO31_02" Description=""/>
+    <DO_ITEM Index="506" Name="" BufferOffset="506" Addr="DO31_03" Description=""/>
+    <DO_ITEM Index="507" Name="" BufferOffset="507" Addr="DO31_04" Description=""/>
+    <DO_ITEM Index="508" Name="" BufferOffset="508" Addr="DO31_05" Description=""/>
+    <DO_ITEM Index="509" Name="" BufferOffset="509" Addr="DO31_06" Description=""/>
+    <DO_ITEM Index="510" Name="" BufferOffset="510" Addr="DO31_07" Description=""/>
+    <DO_ITEM Index="511" Name="" BufferOffset="511" Addr="DO31_08" Description=""/>
+    <DO_ITEM Index="512" Name="" BufferOffset="512" Addr="DO31_09" Description=""/>
+    <DO_ITEM Index="513" Name="" BufferOffset="513" Addr="DO31_10" Description=""/>
+    <DO_ITEM Index="514" Name="" BufferOffset="514" Addr="DO31_11" Description=""/>
+    <DO_ITEM Index="515" Name="" BufferOffset="515" Addr="DO31_12" Description=""/>
+    <DO_ITEM Index="516" Name="" BufferOffset="516" Addr="DO31_13" Description=""/>
+    <DO_ITEM Index="517" Name="" BufferOffset="517" Addr="DO31_14" Description=""/>
+    <DO_ITEM Index="518" Name="" BufferOffset="518" Addr="DO31_15" Description=""/>
+    <DO_ITEM Index="519" Name="" BufferOffset="519" Addr="DO31_16" Description=""/>
+    <DO_ITEM Index="520" Name="DO_0PV01_LT3" BufferOffset="520" Addr="DO32_01" Description="Value=1，PN2 to LT1A阀开；Value=0，阀关"/>
+    <DO_ITEM Index="521" Name="DO_0PV02_LT3" BufferOffset="521" Addr="DO32_02" Description="Value=1，PN2 to LT1A阀开；Value=0，阀关"/>
+    <DO_ITEM Index="522" Name="DO_0PV03_LT3" BufferOffset="522" Addr="DO32_03" Description="Value=1，PN2 to LT1B阀开；Value=0，阀关"/>
+    <DO_ITEM Index="523" Name="DO_0PV04_LT3" BufferOffset="523" Addr="DO32_04" Description="Value=1，PN2 to LT1B阀开；Value=0，阀关"/>
+    <DO_ITEM Index="524" Name="DO_0PV05_LT3" BufferOffset="524" Addr="DO32_05" Description="Value=1，PN2 to LT1C阀开；Value=0，阀关"/>
+    <DO_ITEM Index="525" Name="DO_0PV06_LT3" BufferOffset="525" Addr="DO32_06" Description="Value=1，PN2 to LT1C阀开；Value=0，阀关"/>
+    <DO_ITEM Index="526" Name="DO_0PV07_LT3" BufferOffset="526" Addr="DO32_07" Description="Value=1，PN2 to LT1D阀开；Value=0，阀关"/>
+    <DO_ITEM Index="527" Name="DO_0PV08_LT3" BufferOffset="527" Addr="DO32_08" Description="Value=1，PN2 to LT1D阀开；Value=0，阀关"/>
+    <DO_ITEM Index="528" Name="DO_0PV09_LT3" BufferOffset="528" Addr="DO32_09" Description="Value=1，UPW阀开；Value=0，阀关"/>
+    <DO_ITEM Index="529" Name="DO_0PV10_LT3" BufferOffset="529" Addr="DO32_10" Description="Value=1，Sample 1 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="530" Name="DO_0PV11_LT3" BufferOffset="530" Addr="DO32_11" Description="Value=1，Sample 1 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="531" Name="DO_0PV12_LT3" BufferOffset="531" Addr="DO32_12" Description="Value=1，Sample 2 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="532" Name="DO_0PV13_LT3" BufferOffset="532" Addr="DO32_13" Description="Value=1，Sample 2 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="533" Name="DO_0PV14_LT3" BufferOffset="533" Addr="DO32_14" Description="Value=1，Sample 3 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="534" Name="DO_0PV15_LT3" BufferOffset="534" Addr="DO32_15" Description="Value=1，Sample 3 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="535" Name="DO_0PV16_LT3" BufferOffset="535" Addr="DO32_16" Description="Value=1，Sample 4 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="536" Name="DO_0PV17_LT3" BufferOffset="536" Addr="DO32_17" Description="Value=1，Sample 4 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="537" Name="" BufferOffset="537" Addr="DO32_18" Description=""/>
+    <DO_ITEM Index="538" Name="" BufferOffset="538" Addr="DO32_19" Description=""/>
+    <DO_ITEM Index="539" Name="" BufferOffset="539" Addr="DO32_20" Description=""/>
+    <DO_ITEM Index="540" Name="" BufferOffset="540" Addr="DO32_21" Description=""/>
+    <DO_ITEM Index="541" Name="" BufferOffset="541" Addr="DO32_22" Description=""/>
+    <DO_ITEM Index="542" Name="" BufferOffset="542" Addr="DO32_23" Description=""/>
+    <DO_ITEM Index="543" Name="" BufferOffset="543" Addr="DO32_24" Description=""/>
+    <DO_ITEM Index="544" Name="DO_W9A_LT3A" BufferOffset="544" Addr="DO33_01" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="545" Name="DO_W9B_LT3A" BufferOffset="545" Addr="DO33_02" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="546" Name="DO_W7_LT3A" BufferOffset="546" Addr="DO33_03" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="547" Name="DO_W6_LT3A" BufferOffset="547" Addr="DO33_04" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="548" Name="DO_S4_SW1_LT3A" BufferOffset="548" Addr="DO33_05" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="549" Name="DO_S4_SW2_LT3A" BufferOffset="549" Addr="DO33_06" Description=""/>
+    <DO_ITEM Index="550" Name="DO_W9A_LT3B" BufferOffset="550" Addr="DO33_07" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="551" Name="DO_W9B_LT3B" BufferOffset="551" Addr="DO33_08" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="552" Name="DO_W7_LT3B" BufferOffset="552" Addr="DO33_09" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="553" Name="DO_W6_LT3B" BufferOffset="553" Addr="DO33_10" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="554" Name="DO_S4_SW1_LT3B" BufferOffset="554" Addr="DO33_11" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="555" Name="DO_S4_SW2_LT3B" BufferOffset="555" Addr="DO33_12" Description=""/>
+    <DO_ITEM Index="556" Name="DO_W9A_LT3C" BufferOffset="556" Addr="DO33_13" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="557" Name="DO_W9B_LT3C" BufferOffset="557" Addr="DO33_14" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="558" Name="DO_W7_LT3C" BufferOffset="558" Addr="DO33_15" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="559" Name="DO_W6_LT3C" BufferOffset="559" Addr="DO33_16" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="560" Name="DO_S4_SW1_LT3C" BufferOffset="560" Addr="DO34_01" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="561" Name="DO_S4_SW2_LT3C" BufferOffset="561" Addr="DO34_02" Description=""/>
+    <DO_ITEM Index="562" Name="DO_W9A_LT3D" BufferOffset="562" Addr="DO34_03" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="563" Name="DO_W9B_LT3D" BufferOffset="563" Addr="DO34_04" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="564" Name="DO_W7_LT3D" BufferOffset="564" Addr="DO34_05" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="565" Name="DO_W6_LT3D" BufferOffset="565" Addr="DO34_06" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="566" Name="DO_S4_SW1_LT3D" BufferOffset="566" Addr="DO34_07" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="567" Name="DO_S4_SW2_LT3D" BufferOffset="567" Addr="DO34_08" Description=""/>
+    <DO_ITEM Index="568" Name="" BufferOffset="568" Addr="DO34_09" Description=""/>
+    <DO_ITEM Index="569" Name="" BufferOffset="569" Addr="DO34_10" Description=""/>
+    <DO_ITEM Index="570" Name="" BufferOffset="570" Addr="DO34_11" Description=""/>
+    <DO_ITEM Index="571" Name="" BufferOffset="571" Addr="DO34_12" Description=""/>
+    <DO_ITEM Index="572" Name="" BufferOffset="572" Addr="DO34_13" Description=""/>
+    <DO_ITEM Index="573" Name="" BufferOffset="573" Addr="DO34_14" Description=""/>
+    <DO_ITEM Index="574" Name="" BufferOffset="574" Addr="DO34_15" Description=""/>
+    <DO_ITEM Index="575" Name="" BufferOffset="575" Addr="DO34_16" Description=""/>
+    <DO_ITEM Index="576" Name="DO_Buzzer_LT3" BufferOffset="576" Addr="DO35_01" Description="Value=1，蜂鸣；Value=0，停止蜂鸣"/>
+    <DO_ITEM Index="577" Name="DO_BL_LT3" BufferOffset="577" Addr="DO35_02" Description="Value=1，蓝灯亮；Value=0，蓝灯灭"/>
+    <DO_ITEM Index="578" Name="DO_GR_LT3" BufferOffset="578" Addr="DO35_03" Description="Value=1，绿灯亮；Value=0，绿灯灭"/>
+    <DO_ITEM Index="579" Name="DO_YE_LT3" BufferOffset="579" Addr="DO35_04" Description="Value=1，黄灯亮；Value=0，黄灯灭"/>
+    <DO_ITEM Index="580" Name="DO_RD_LT3" BufferOffset="580" Addr="DO35_05" Description="Value=1，红灯亮；Value=0，红灯灭"/>
+    <DO_ITEM Index="581" Name="" BufferOffset="581" Addr="DO35_06" Description=""/>
+    <DO_ITEM Index="582" Name="" BufferOffset="582" Addr="DO35_07" Description=""/>
+    <DO_ITEM Index="583" Name="" BufferOffset="583" Addr="DO35_08" Description=""/>
+    <DO_ITEM Index="584" Name="" BufferOffset="584" Addr="DO35_9" Description=""/>
+    <DO_ITEM Index="585" Name="" BufferOffset="585" Addr="DO35_10" Description=""/>
+    <DO_ITEM Index="586" Name="" BufferOffset="586" Addr="DO35_11" Description=""/>
+    <DO_ITEM Index="587" Name="" BufferOffset="587" Addr="DO35_12" Description=""/>
+    <DO_ITEM Index="588" Name="" BufferOffset="588" Addr="DO35_13" Description=""/>
+    <DO_ITEM Index="589" Name="" BufferOffset="589" Addr="DO35_14" Description=""/>
+    <DO_ITEM Index="590" Name="" BufferOffset="590" Addr="DO35_15" Description=""/>
+    <DO_ITEM Index="591" Name="" BufferOffset="591" Addr="DO35_16" Description=""/>
+    <DO_ITEM Index="592" Name="SolenoidEnable3" BufferOffset="592" Addr="DO36_1" Description="Value=1，阀岛使能；Value=0，阀岛动力电切断"/>
+    <DO_ITEM Index="593" Name="CDAEnable3" BufferOffset="593" Addr="DO36_2" Description="Value=1，CDA电磁阀打开；Value=0，CDA电磁阀切断"/>
+    <DO_ITEM Index="594" Name="" BufferOffset="594" Addr="DO36_3" Description=""/>
+    <DO_ITEM Index="595" Name="" BufferOffset="595" Addr="DO36_4" Description=""/>
+    <DO_ITEM Index="596" Name="" BufferOffset="596" Addr="DO36_5" Description=""/>
+    <DO_ITEM Index="597" Name="" BufferOffset="597" Addr="DO36_6" Description=""/>
+    <DO_ITEM Index="598" Name="" BufferOffset="598" Addr="DO36_7" Description=""/>
+    <DO_ITEM Index="599" Name="" BufferOffset="599" Addr="DO36_8" Description=""/>
+    <DO_ITEM Index="600" Name="" BufferOffset="600" Addr="DO36_9" Description=""/>
+    <DO_ITEM Index="601" Name="" BufferOffset="601" Addr="DO36_10" Description=""/>
+    <DO_ITEM Index="602" Name="" BufferOffset="602" Addr="DO36_11" Description=""/>
+    <DO_ITEM Index="603" Name="" BufferOffset="603" Addr="DO36_12" Description=""/>
+    <DO_ITEM Index="604" Name="" BufferOffset="604" Addr="DO36_13" Description=""/>
+    <DO_ITEM Index="605" Name="" BufferOffset="605" Addr="DO36_14" Description=""/>
+    <DO_ITEM Index="606" Name="" BufferOffset="606" Addr="DO36_15" Description=""/>
+    <DO_ITEM Index="607" Name="" BufferOffset="607" Addr="DO36_16" Description=""/>
+    <DO_ITEM Index="672" Name="" BufferOffset="672" Addr="DO41_01" Description=""/>
+    <DO_ITEM Index="673" Name="" BufferOffset="673" Addr="DO41_02" Description=""/>
+    <DO_ITEM Index="674" Name="" BufferOffset="674" Addr="DO41_03" Description=""/>
+    <DO_ITEM Index="675" Name="" BufferOffset="675" Addr="DO41_04" Description=""/>
+    <DO_ITEM Index="676" Name="" BufferOffset="676" Addr="DO41_05" Description=""/>
+    <DO_ITEM Index="677" Name="" BufferOffset="677" Addr="DO41_06" Description=""/>
+    <DO_ITEM Index="678" Name="" BufferOffset="678" Addr="DO41_07" Description=""/>
+    <DO_ITEM Index="679" Name="" BufferOffset="679" Addr="DO41_08" Description=""/>
+    <DO_ITEM Index="680" Name="" BufferOffset="680" Addr="DO41_09" Description=""/>
+    <DO_ITEM Index="681" Name="" BufferOffset="681" Addr="DO41_10" Description=""/>
+    <DO_ITEM Index="682" Name="" BufferOffset="682" Addr="DO41_11" Description=""/>
+    <DO_ITEM Index="683" Name="" BufferOffset="683" Addr="DO41_12" Description=""/>
+    <DO_ITEM Index="684" Name="" BufferOffset="684" Addr="DO41_13" Description=""/>
+    <DO_ITEM Index="685" Name="" BufferOffset="685" Addr="DO41_14" Description=""/>
+    <DO_ITEM Index="686" Name="" BufferOffset="686" Addr="DO41_15" Description=""/>
+    <DO_ITEM Index="687" Name="" BufferOffset="687" Addr="DO41_16" Description=""/>
+    <DO_ITEM Index="688" Name="DO_0PV01_LT4" BufferOffset="688" Addr="DO42_01" Description="Value=1，PN2 to LT1A阀开；Value=0，阀关"/>
+    <DO_ITEM Index="689" Name="DO_0PV02_LT4" BufferOffset="689" Addr="DO42_02" Description="Value=1，PN2 to LT1A阀开；Value=0，阀关"/>
+    <DO_ITEM Index="690" Name="DO_0PV03_LT4" BufferOffset="690" Addr="DO42_03" Description="Value=1，PN2 to LT1B阀开；Value=0，阀关"/>
+    <DO_ITEM Index="691" Name="DO_0PV04_LT4" BufferOffset="691" Addr="DO42_04" Description="Value=1，PN2 to LT1B阀开；Value=0，阀关"/>
+    <DO_ITEM Index="692" Name="DO_0PV05_LT4" BufferOffset="692" Addr="DO42_05" Description="Value=1，PN2 to LT1C阀开；Value=0，阀关"/>
+    <DO_ITEM Index="693" Name="DO_0PV06_LT4" BufferOffset="693" Addr="DO42_06" Description="Value=1，PN2 to LT1C阀开；Value=0，阀关"/>
+    <DO_ITEM Index="694" Name="DO_0PV07_LT4" BufferOffset="694" Addr="DO42_07" Description="Value=1，PN2 to LT1D阀开；Value=0，阀关"/>
+    <DO_ITEM Index="695" Name="DO_0PV08_LT4" BufferOffset="695" Addr="DO42_08" Description="Value=1，PN2 to LT1D阀开；Value=0，阀关"/>
+    <DO_ITEM Index="696" Name="DO_0PV09_LT4" BufferOffset="696" Addr="DO42_09" Description="Value=1，UPW阀开；Value=0，阀关"/>
+    <DO_ITEM Index="697" Name="DO_0PV10_LT4" BufferOffset="697" Addr="DO42_10" Description="Value=1，Sample 1 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="698" Name="DO_0PV11_LT4" BufferOffset="698" Addr="DO42_11" Description="Value=1，Sample 1 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="699" Name="DO_0PV12_LT4" BufferOffset="699" Addr="DO42_12" Description="Value=1，Sample 2 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="700" Name="DO_0PV13_LT4" BufferOffset="700" Addr="DO42_13" Description="Value=1，Sample 2 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="701" Name="DO_0PV14_LT4" BufferOffset="701" Addr="DO42_14" Description="Value=1，Sample 3 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="702" Name="DO_0PV15_LT4" BufferOffset="702" Addr="DO42_15" Description="Value=1，Sample 3 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="703" Name="DO_0PV16_LT4" BufferOffset="703" Addr="DO42_16" Description="Value=1，Sample 4 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="704" Name="DO_0PV17_LT4" BufferOffset="704" Addr="DO42_17" Description="Value=1，Sample 4 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="705" Name="" BufferOffset="705" Addr="DO42_18" Description=""/>
+    <DO_ITEM Index="706" Name="" BufferOffset="706" Addr="DO42_19" Description=""/>
+    <DO_ITEM Index="707" Name="" BufferOffset="707" Addr="DO42_20" Description=""/>
+    <DO_ITEM Index="708" Name="" BufferOffset="708" Addr="DO42_21" Description=""/>
+    <DO_ITEM Index="709" Name="" BufferOffset="709" Addr="DO42_22" Description=""/>
+    <DO_ITEM Index="710" Name="" BufferOffset="710" Addr="DO42_23" Description=""/>
+    <DO_ITEM Index="711" Name="" BufferOffset="711" Addr="DO42_24" Description=""/>
+    <DO_ITEM Index="712" Name="DO_W9A_LT4A" BufferOffset="712" Addr="DO43_01" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="713" Name="DO_W9B_LT4A" BufferOffset="713" Addr="DO43_02" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="714" Name="DO_W7_LT4A" BufferOffset="714" Addr="DO43_03" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="715" Name="DO_W6_LT4A" BufferOffset="715" Addr="DO43_04" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="716" Name="DO_S4_SW1_LT4A" BufferOffset="716" Addr="DO43_05" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="717" Name="DO_S4_SW2_LT4A" BufferOffset="717" Addr="DO43_06" Description=""/>
+    <DO_ITEM Index="718" Name="DO_W9A_LT4B" BufferOffset="718" Addr="DO43_07" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="719" Name="DO_W9B_LT4B" BufferOffset="719" Addr="DO43_08" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="720" Name="DO_W7_LT4B" BufferOffset="720" Addr="DO43_09" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="721" Name="DO_W6_LT4B" BufferOffset="721" Addr="DO43_10" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="722" Name="DO_S4_SW1_LT4B" BufferOffset="722" Addr="DO43_11" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="723" Name="DO_S4_SW2_LT4B" BufferOffset="723" Addr="DO43_12" Description=""/>
+    <DO_ITEM Index="724" Name="DO_W9A_LT4C" BufferOffset="724" Addr="DO43_13" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="725" Name="DO_W9B_LT4C" BufferOffset="725" Addr="DO43_14" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="726" Name="DO_W7_LT4C" BufferOffset="726" Addr="DO43_15" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="727" Name="DO_W6_LT4C" BufferOffset="727" Addr="DO43_16" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="728" Name="DO_S4_SW1_LT4C" BufferOffset="728" Addr="DO44_01" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="729" Name="DO_S4_SW2_LT4C" BufferOffset="729" Addr="DO44_02" Description=""/>
+    <DO_ITEM Index="730" Name="DO_W9A_LT4D" BufferOffset="730" Addr="DO44_03" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="731" Name="DO_W9B_LT4D" BufferOffset="731" Addr="DO44_04" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="732" Name="DO_W7_LT4D" BufferOffset="732" Addr="DO44_05" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="733" Name="DO_W6_LT4D" BufferOffset="733" Addr="DO44_06" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="734" Name="DO_S4_SW1_LT4D" BufferOffset="734" Addr="DO44_07" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="735" Name="DO_S4_SW2_LT4D" BufferOffset="735" Addr="DO44_08" Description=""/>
+    <DO_ITEM Index="736" Name="" BufferOffset="736" Addr="DO44_09" Description=""/>
+    <DO_ITEM Index="737" Name="" BufferOffset="737" Addr="DO44_10" Description=""/>
+    <DO_ITEM Index="738" Name="" BufferOffset="738" Addr="DO44_11" Description=""/>
+    <DO_ITEM Index="739" Name="" BufferOffset="739" Addr="DO44_12" Description=""/>
+    <DO_ITEM Index="740" Name="" BufferOffset="740" Addr="DO44_13" Description=""/>
+    <DO_ITEM Index="741" Name="" BufferOffset="741" Addr="DO44_14" Description=""/>
+    <DO_ITEM Index="742" Name="" BufferOffset="742" Addr="DO44_15" Description=""/>
+    <DO_ITEM Index="743" Name="" BufferOffset="743" Addr="DO44_16" Description=""/>
+    <DO_ITEM Index="744" Name="DO_Buzzer_LT4" BufferOffset="744" Addr="DO45_01" Description="Value=1，蜂鸣；Value=0，停止蜂鸣"/>
+    <DO_ITEM Index="745" Name="DO_BL_LT4" BufferOffset="745" Addr="DO45_02" Description="Value=1，蓝灯亮；Value=0，蓝灯灭"/>
+    <DO_ITEM Index="746" Name="DO_GR_LT4" BufferOffset="746" Addr="DO45_03" Description="Value=1，绿灯亮；Value=0，绿灯灭"/>
+    <DO_ITEM Index="747" Name="DO_YE_LT4" BufferOffset="747" Addr="DO45_04" Description="Value=1，黄灯亮；Value=0，黄灯灭"/>
+    <DO_ITEM Index="748" Name="DO_RD_LT4" BufferOffset="748" Addr="DO45_05" Description="Value=1，红灯亮；Value=0，红灯灭"/>
+    <DO_ITEM Index="749" Name="" BufferOffset="749" Addr="DO45_06" Description=""/>
+    <DO_ITEM Index="750" Name="" BufferOffset="750" Addr="DO45_07" Description=""/>
+    <DO_ITEM Index="751" Name="" BufferOffset="751" Addr="DO45_08" Description=""/>
+    <DO_ITEM Index="752" Name="" BufferOffset="752" Addr="DO45_9" Description=""/>
+    <DO_ITEM Index="753" Name="" BufferOffset="753" Addr="DO45_10" Description=""/>
+    <DO_ITEM Index="754" Name="" BufferOffset="754" Addr="DO45_11" Description=""/>
+    <DO_ITEM Index="755" Name="" BufferOffset="755" Addr="DO45_12" Description=""/>
+    <DO_ITEM Index="756" Name="" BufferOffset="756" Addr="DO45_13" Description=""/>
+    <DO_ITEM Index="757" Name="" BufferOffset="757" Addr="DO45_14" Description=""/>
+    <DO_ITEM Index="758" Name="" BufferOffset="758" Addr="DO45_15" Description=""/>
+    <DO_ITEM Index="759" Name="" BufferOffset="759" Addr="DO45_16" Description=""/>
+    <DO_ITEM Index="760" Name="SolenoidEnable4" BufferOffset="760" Addr="DO46_1" Description="Value=1，阀岛使能；Value=0，阀岛动力电切断"/>
+    <DO_ITEM Index="761" Name="CDAEnable4" BufferOffset="761" Addr="DO46_2" Description="Value=1，CDA电磁阀打开；Value=0，CDA电磁阀切断"/>
+    <DO_ITEM Index="762" Name="" BufferOffset="762" Addr="DO46_3" Description=""/>
+    <DO_ITEM Index="763" Name="" BufferOffset="763" Addr="DO46_4" Description=""/>
+    <DO_ITEM Index="764" Name="" BufferOffset="764" Addr="DO46_5" Description=""/>
+    <DO_ITEM Index="765" Name="" BufferOffset="765" Addr="DO46_6" Description=""/>
+    <DO_ITEM Index="766" Name="" BufferOffset="766" Addr="DO46_7" Description=""/>
+    <DO_ITEM Index="767" Name="" BufferOffset="767" Addr="DO46_8" Description=""/>
+    <DO_ITEM Index="768" Name="" BufferOffset="768" Addr="DO46_9" Description=""/>
+    <DO_ITEM Index="769" Name="" BufferOffset="769" Addr="DO46_10" Description=""/>
+    <DO_ITEM Index="770" Name="" BufferOffset="770" Addr="DO46_11" Description=""/>
+    <DO_ITEM Index="771" Name="" BufferOffset="771" Addr="DO46_12" Description=""/>
+    <DO_ITEM Index="772" Name="" BufferOffset="772" Addr="DO46_13" Description=""/>
+    <DO_ITEM Index="773" Name="" BufferOffset="773" Addr="DO46_14" Description=""/>
+    <DO_ITEM Index="774" Name="" BufferOffset="774" Addr="DO46_15" Description=""/>
+    <DO_ITEM Index="775" Name="" BufferOffset="775" Addr="DO46_16" Description=""/>
+    <DO_ITEM Index="840" Name="" BufferOffset="840" Addr="DO51_01" Description=""/>
+    <DO_ITEM Index="841" Name="" BufferOffset="841" Addr="DO51_02" Description=""/>
+    <DO_ITEM Index="842" Name="" BufferOffset="842" Addr="DO51_03" Description=""/>
+    <DO_ITEM Index="843" Name="" BufferOffset="843" Addr="DO51_04" Description=""/>
+    <DO_ITEM Index="844" Name="" BufferOffset="844" Addr="DO51_05" Description=""/>
+    <DO_ITEM Index="845" Name="" BufferOffset="845" Addr="DO51_06" Description=""/>
+    <DO_ITEM Index="846" Name="" BufferOffset="846" Addr="DO51_07" Description=""/>
+    <DO_ITEM Index="847" Name="" BufferOffset="847" Addr="DO51_08" Description=""/>
+    <DO_ITEM Index="848" Name="" BufferOffset="848" Addr="DO51_09" Description=""/>
+    <DO_ITEM Index="849" Name="" BufferOffset="849" Addr="DO51_10" Description=""/>
+    <DO_ITEM Index="850" Name="" BufferOffset="850" Addr="DO51_11" Description=""/>
+    <DO_ITEM Index="851" Name="" BufferOffset="851" Addr="DO51_12" Description=""/>
+    <DO_ITEM Index="852" Name="" BufferOffset="852" Addr="DO51_13" Description=""/>
+    <DO_ITEM Index="853" Name="" BufferOffset="853" Addr="DO51_14" Description=""/>
+    <DO_ITEM Index="854" Name="" BufferOffset="854" Addr="DO51_15" Description=""/>
+    <DO_ITEM Index="855" Name="" BufferOffset="855" Addr="DO51_16" Description=""/>
+    <DO_ITEM Index="856" Name="DO_0PV01_LT5" BufferOffset="856" Addr="DO52_01" Description="Value=1，PN2 to LT1A阀开；Value=0，阀关"/>
+    <DO_ITEM Index="857" Name="DO_0PV02_LT5" BufferOffset="857" Addr="DO52_02" Description="Value=1，PN2 to LT1A阀开；Value=0，阀关"/>
+    <DO_ITEM Index="858" Name="DO_0PV03_LT5" BufferOffset="858" Addr="DO52_03" Description="Value=1，PN2 to LT1B阀开；Value=0，阀关"/>
+    <DO_ITEM Index="859" Name="DO_0PV04_LT5" BufferOffset="859" Addr="DO52_04" Description="Value=1，PN2 to LT1B阀开；Value=0，阀关"/>
+    <DO_ITEM Index="860" Name="DO_0PV05_LT5" BufferOffset="860" Addr="DO52_05" Description="Value=1，PN2 to LT1C阀开；Value=0，阀关"/>
+    <DO_ITEM Index="861" Name="DO_0PV06_LT5" BufferOffset="861" Addr="DO52_06" Description="Value=1，PN2 to LT1C阀开；Value=0，阀关"/>
+    <DO_ITEM Index="862" Name="DO_0PV07_LT5" BufferOffset="862" Addr="DO52_07" Description="Value=1，PN2 to LT1D阀开；Value=0，阀关"/>
+    <DO_ITEM Index="863" Name="DO_0PV08_LT5" BufferOffset="863" Addr="DO52_08" Description="Value=1，PN2 to LT1D阀开；Value=0，阀关"/>
+    <DO_ITEM Index="864" Name="DO_0PV09_LT5" BufferOffset="864" Addr="DO52_09" Description="Value=1，UPW阀开；Value=0，阀关"/>
+    <DO_ITEM Index="865" Name="DO_0PV10_LT5" BufferOffset="865" Addr="DO52_10" Description="Value=1，Sample 1 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="866" Name="DO_0PV11_LT5" BufferOffset="866" Addr="DO52_11" Description="Value=1，Sample 1 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="867" Name="DO_0PV12_LT5" BufferOffset="867" Addr="DO52_12" Description="Value=1，Sample 2 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="868" Name="DO_0PV13_LT5" BufferOffset="868" Addr="DO52_13" Description="Value=1，Sample 2 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="869" Name="DO_0PV14_LT5" BufferOffset="869" Addr="DO52_14" Description="Value=1，Sample 3 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="870" Name="DO_0PV15_LT5" BufferOffset="870" Addr="DO52_15" Description="Value=1，Sample 3 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="871" Name="DO_0PV16_LT5" BufferOffset="871" Addr="DO52_16" Description="Value=1，Sample 4 进样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="872" Name="DO_0PV17_LT5" BufferOffset="872" Addr="DO52_17" Description="Value=1，Sample 4 出样阀开；Value=0，阀关"/>
+    <DO_ITEM Index="873" Name="" BufferOffset="873" Addr="DO52_18" Description=""/>
+    <DO_ITEM Index="874" Name="" BufferOffset="874" Addr="DO52_19" Description=""/>
+    <DO_ITEM Index="875" Name="" BufferOffset="875" Addr="DO52_20" Description=""/>
+    <DO_ITEM Index="876" Name="" BufferOffset="876" Addr="DO52_21" Description=""/>
+    <DO_ITEM Index="877" Name="" BufferOffset="877" Addr="DO52_22" Description=""/>
+    <DO_ITEM Index="878" Name="" BufferOffset="878" Addr="DO52_23" Description=""/>
+    <DO_ITEM Index="879" Name="" BufferOffset="879" Addr="DO52_24" Description=""/>
+    <DO_ITEM Index="880" Name="DO_W9A_LT5A" BufferOffset="880" Addr="DO53_01" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="881" Name="DO_W9B_LT5A" BufferOffset="881" Addr="DO53_02" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="882" Name="DO_W7_LT5A" BufferOffset="882" Addr="DO53_03" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="883" Name="DO_W6_LT5A" BufferOffset="883" Addr="DO53_04" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="884" Name="DO_S4_SW1_LT5A" BufferOffset="884" Addr="DO53_05" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="885" Name="DO_S4_SW2_LT5A" BufferOffset="885" Addr="DO53_06" Description=""/>
+    <DO_ITEM Index="886" Name="DO_W9A_LT5B" BufferOffset="886" Addr="DO53_07" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="887" Name="DO_W9B_LT5B" BufferOffset="887" Addr="DO53_08" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="888" Name="DO_W7_LT5B" BufferOffset="888" Addr="DO53_09" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="889" Name="DO_W6_LT5B" BufferOffset="889" Addr="DO53_10" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="890" Name="DO_S4_SW1_LT5B" BufferOffset="890" Addr="DO53_11" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="891" Name="DO_S4_SW2_LT5B" BufferOffset="891" Addr="DO53_12" Description=""/>
+    <DO_ITEM Index="892" Name="DO_W9A_LT5C" BufferOffset="892" Addr="DO53_13" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="893" Name="DO_W9B_LT5C" BufferOffset="893" Addr="DO53_14" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="894" Name="DO_W7_LT5C" BufferOffset="894" Addr="DO53_15" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="895" Name="DO_W6_LT5C" BufferOffset="895" Addr="DO53_16" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="896" Name="DO_S4_SW1_LT5C" BufferOffset="896" Addr="DO54_01" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="897" Name="DO_S4_SW2_LT5C" BufferOffset="897" Addr="DO54_02" Description=""/>
+    <DO_ITEM Index="898" Name="DO_W9A_LT5D" BufferOffset="898" Addr="DO54_03" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="899" Name="DO_W9B_LT5D" BufferOffset="899" Addr="DO54_04" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="900" Name="DO_W7_LT5D" BufferOffset="900" Addr="DO54_05" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="901" Name="DO_W6_LT5D" BufferOffset="901" Addr="DO54_06" Description="Value=1，LA旋转阀旋转；Value=0，LA旋转阀恢复初始"/>
+    <DO_ITEM Index="902" Name="DO_S4_SW1_LT5D" BufferOffset="902" Addr="DO54_07" Description="Value=00，旋转阀旋转到1号孔位置；Value=01，旋转阀旋转到2号孔位置；Value=10，旋转阀旋转到3号孔位置；Value=11，旋转阀旋转到4号孔位置"/>
+    <DO_ITEM Index="903" Name="DO_S4_SW2_LT5D" BufferOffset="903" Addr="DO54_08" Description=""/>
+    <DO_ITEM Index="904" Name="" BufferOffset="904" Addr="DO54_09" Description=""/>
+    <DO_ITEM Index="905" Name="" BufferOffset="905" Addr="DO54_10" Description=""/>
+    <DO_ITEM Index="906" Name="" BufferOffset="906" Addr="DO54_11" Description=""/>
+    <DO_ITEM Index="907" Name="" BufferOffset="907" Addr="DO54_12" Description=""/>
+    <DO_ITEM Index="908" Name="" BufferOffset="908" Addr="DO54_13" Description=""/>
+    <DO_ITEM Index="909" Name="" BufferOffset="909" Addr="DO54_14" Description=""/>
+    <DO_ITEM Index="910" Name="" BufferOffset="910" Addr="DO54_15" Description=""/>
+    <DO_ITEM Index="911" Name="" BufferOffset="911" Addr="DO54_16" Description=""/>
+    <DO_ITEM Index="912" Name="DO_Buzzer_LT5" BufferOffset="912" Addr="DO55_01" Description="Value=1，蜂鸣；Value=0，停止蜂鸣"/>
+    <DO_ITEM Index="913" Name="DO_BL_LT5" BufferOffset="913" Addr="DO55_02" Description="Value=1，蓝灯亮；Value=0，蓝灯灭"/>
+    <DO_ITEM Index="914" Name="DO_GR_LT5" BufferOffset="914" Addr="DO55_03" Description="Value=1，绿灯亮；Value=0，绿灯灭"/>
+    <DO_ITEM Index="915" Name="DO_YE_LT5" BufferOffset="915" Addr="DO55_04" Description="Value=1，黄灯亮；Value=0，黄灯灭"/>
+    <DO_ITEM Index="916" Name="DO_RD_LT5" BufferOffset="916" Addr="DO55_05" Description="Value=1，红灯亮；Value=0，红灯灭"/>
+    <DO_ITEM Index="917" Name="" BufferOffset="917" Addr="DO55_06" Description=""/>
+    <DO_ITEM Index="918" Name="" BufferOffset="918" Addr="DO55_07" Description=""/>
+    <DO_ITEM Index="919" Name="" BufferOffset="919" Addr="DO55_08" Description=""/>
+    <DO_ITEM Index="920" Name="" BufferOffset="920" Addr="DO55_9" Description=""/>
+    <DO_ITEM Index="921" Name="" BufferOffset="921" Addr="DO55_10" Description=""/>
+    <DO_ITEM Index="922" Name="" BufferOffset="922" Addr="DO55_11" Description=""/>
+    <DO_ITEM Index="923" Name="" BufferOffset="923" Addr="DO55_12" Description=""/>
+    <DO_ITEM Index="924" Name="" BufferOffset="924" Addr="DO55_13" Description=""/>
+    <DO_ITEM Index="925" Name="" BufferOffset="925" Addr="DO55_14" Description=""/>
+    <DO_ITEM Index="926" Name="" BufferOffset="926" Addr="DO55_15" Description=""/>
+    <DO_ITEM Index="927" Name="" BufferOffset="927" Addr="DO55_16" Description=""/>
+    <DO_ITEM Index="928" Name="SolenoidEnable5" BufferOffset="928" Addr="DO56_1" Description="Value=1，阀岛使能；Value=0，阀岛动力电切断"/>
+    <DO_ITEM Index="929" Name="CDAEnable5" BufferOffset="929" Addr="DO56_2" Description="Value=1，CDA电磁阀打开；Value=0，CDA电磁阀切断"/>
+    <DO_ITEM Index="930" Name="" BufferOffset="930" Addr="DO56_3" Description=""/>
+    <DO_ITEM Index="931" Name="" BufferOffset="931" Addr="DO56_4" Description=""/>
+    <DO_ITEM Index="932" Name="" BufferOffset="932" Addr="DO56_5" Description=""/>
+    <DO_ITEM Index="933" Name="" BufferOffset="933" Addr="DO56_6" Description=""/>
+    <DO_ITEM Index="934" Name="" BufferOffset="934" Addr="DO56_7" Description=""/>
+    <DO_ITEM Index="935" Name="" BufferOffset="935" Addr="DO56_8" Description=""/>
+    <DO_ITEM Index="936" Name="" BufferOffset="936" Addr="DO56_9" Description=""/>
+    <DO_ITEM Index="937" Name="" BufferOffset="937" Addr="DO56_10" Description=""/>
+    <DO_ITEM Index="938" Name="" BufferOffset="938" Addr="DO56_11" Description=""/>
+    <DO_ITEM Index="939" Name="" BufferOffset="939" Addr="DO56_12" Description=""/>
+    <DO_ITEM Index="940" Name="" BufferOffset="940" Addr="DO56_13" Description=""/>
+    <DO_ITEM Index="941" Name="" BufferOffset="941" Addr="DO56_14" Description=""/>
+    <DO_ITEM Index="942" Name="" BufferOffset="942" Addr="DO56_15" Description=""/>
+    <DO_ITEM Index="943" Name="" BufferOffset="943" Addr="DO56_16" Description=""/>
   </Dig_Out>
+  <Ana_In>
+    <AI_ITEM Index="0" Name="AI_CtrlBOX_Temp" BufferOffset="0" Addr="AI1_01" Description="0-20mA对应0-32767，其中4-20mA对应-20~60℃，"/>
+    <AI_ITEM Index="1" Name="AI_ICPMS_Temp" BufferOffset="1" Addr="AI1_02" Description="0-20mA对应0-32767，其中4-20mA对应-20~60℃，"/>
+    <AI_ITEM Index="2" Name="AI_DP_Temp" BufferOffset="2" Addr="AI1_03" Description="0-20mA对应0-32767，其中4-20mA对应-20~60℃，"/>
+    <AI_ITEM Index="3" Name="" BufferOffset="3" Addr="AI1_04" Description=""/>
+    <AI_ITEM Index="4" Name="" BufferOffset="4" Addr="AI1_05" Description=""/>
+    <AI_ITEM Index="5" Name="" BufferOffset="5" Addr="AI1_06" Description=""/>
+    <AI_ITEM Index="6" Name="" BufferOffset="6" Addr="AI1_07" Description=""/>
+    <AI_ITEM Index="7" Name="" BufferOffset="7" Addr="AI1_08" Description=""/>
+  </Ana_In>
   <Ana_Out>
-    <AO_ITEM Index="0" Name="AO_Autosampler_Pump" BufferOffset="0" Addr="AO4_1" Description="0-16383对应信号类型0-5V,对应功率0-100%，调节范围10-100%+E48"/>
-    <AO_ITEM Index="1" Name="" BufferOffset="1" Addr="AO4_2" Description=""/>
-    <AO_ITEM Index="2" Name="" BufferOffset="2" Addr="AO4_3" Description=""/>
-    <AO_ITEM Index="3" Name="" BufferOffset="3" Addr="AO4_4" Description=""/>
-    <AO_ITEM Index="4" Name="" BufferOffset="4" Addr="AO4_5" Description=""/>
-    <AO_ITEM Index="5" Name="" BufferOffset="5" Addr="AO4_6" Description=""/>
-    <AO_ITEM Index="6" Name="" BufferOffset="6" Addr="AO4_7" Description=""/>
-    <AO_ITEM Index="7" Name="" BufferOffset="7" Addr="AO4_8" Description=""/>
+    <AO_ITEM Index="24" Name="AO_Autosampler_Pump" BufferOffset="24" Addr="AO4_1" Description="0-16383对应信号类型0-5V,对应功率0-100%，调节范围10-100%+E48"/>
+    <AO_ITEM Index="25" Name="" BufferOffset="25" Addr="AO4_2" Description=""/>
+    <AO_ITEM Index="26" Name="" BufferOffset="26" Addr="AO4_3" Description=""/>
+    <AO_ITEM Index="27" Name="" BufferOffset="27" Addr="AO4_4" Description=""/>
+    <AO_ITEM Index="28" Name="" BufferOffset="28" Addr="AO4_5" Description=""/>
+    <AO_ITEM Index="29" Name="" BufferOffset="29" Addr="AO4_6" Description=""/>
+    <AO_ITEM Index="30" Name="" BufferOffset="30" Addr="AO4_7" Description=""/>
+    <AO_ITEM Index="31" Name="" BufferOffset="31" Addr="AO4_8" Description=""/>
   </Ana_Out>
 </IO_DEFINE>
