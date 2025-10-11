@@ -1,3 +1,4 @@
+import re
 def clean_signal_name(name):
     """
     清理信号名称：

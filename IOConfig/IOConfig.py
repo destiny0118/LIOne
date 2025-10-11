@@ -187,7 +187,10 @@ def getExcel(url,paramMap,IO_List):
 
 if __name__ == '__main__':
     # url="https://pan.leuven-instruments.com:8884/v2/files/databox/?X-LENOVO-SESS-ID=955effc27cdb454ba0f54fafa67f7043_1_1000757_app1&path_type=self&from=1000757&neid=33367651&rev&aid=1&uid=1000757&nsid=759"
-    url="https://pan.leuven-instruments.com:8884/v2/files/databox/?X-LENOVO-SESS-ID=d38f0cd797224544bcd949a8e357fbff_1_1000757_app1&path_type=self&from=1000757&neid=33367651&rev&aid=1&uid=1000757&nsid=759"
+    # url="https://pan.leuven-instruments.com:8884/v2/files/databox/?X-LENOVO-SESS-ID=d38f0cd797224544bcd949a8e357fbff_1_1000757_app1&path_type=self&from=1000757&neid=33367651&rev&aid=1&uid=1000757&nsid=759"
+    # url="https://pan.leuven-instruments.com:8884/v2/files/databox/?X-LENOVO-SESS-ID=3e34d90977544eb6ae9d6afed789af13_1_1000757_app1&path_type=self&from=1000757&neid=33367651&rev&aid=1&uid=1000757&nsid=759"
+
+    url="https://pan.leuven-instruments.com:8884/v2/files/databox/?X-LENOVO-SESS-ID=e485fdda62e241b8a5936aa6582fc12b_1_1000757_app1&path_type=self&from=1000757&neid=33367651&rev&aid=1&uid=1000757&nsid=759"
     '''
     解析Excel，分别读取DI，DO,AI,AO表
     paramMap：映射表，不同参数所在位置
@@ -199,7 +202,7 @@ if __name__ == '__main__':
     IO_List['AO'] = ["AO"]
     paramMap = {
         'DI': {'Name': 3, 'Addr': 2, 'Description': 4, 'start_row': 4, 'Limit':16},
-        'DO': {'Name': 3, 'Addr': 2, 'Description': 4, 'start_row': 4, 'Limit':16},
+        'DO': {'Name': 3, 'Addr': 2, 'Description': 4, 'start_row': 4, 'Limit':32},
         'AI': {'Name': 3, 'Addr': 2, 'Description': 4, 'start_row': 4, 'Limit':8},
         'AO': {'Name': 3, 'Addr': 2, 'Description': 4, 'start_row': 4, 'Limit':8},
     }

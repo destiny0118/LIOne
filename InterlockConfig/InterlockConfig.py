@@ -2,6 +2,7 @@ import pandas as pd
 import requests
 from io import BytesIO
 from xml.dom import minidom
+from utils.nameStandardization import *
 
 from sympy import limit
 
@@ -90,6 +91,7 @@ def buildActionLimit(interlock,actionName,groups,flag2IO,cnt):
                 # flag_di=flag_di+'_' + str(cnt)
                 flag_di=flag_di.replace('*',str(cnt))
 
+            flag_di=clean_signal_name(flag_di)
             limit = ET.SubElement(action, 'Limit')
             limit.set('di', flag_di)
             limit.set('value', 'true' if value == 1 else 'false')
@@ -126,7 +128,7 @@ def getExcel(url,paramMap):
 
     # 美化并保存 XML
     xml_string = prettify_xml(interlock)
-    with open("interlock.xml", 'w', encoding='utf-8') as f:
+    with open("../interlock.xml", 'w', encoding='utf-8') as f:
         f.write(xml_string)
 
     print(f"✅ XML 文件已生成: output_file")
@@ -136,8 +138,9 @@ if __name__ == '__main__':
     # url = "https://pan.leuven-instruments.com:8884/v2/delivery/data/70fc67f5b1414c25bbe9748f46663915/?LBC=app1&token=&aid=1&neid=30272598&nsid=1&X-LENOVO-SESS-ID=6fc9ca0e47ad4757b8e77c7a29a74667_1_1000757_app1&rec_log=true"
 
     # url = "https://pan.leuven-instruments.com:8884/v2/files/databox/?X-LENOVO-SESS-ID=955effc27cdb454ba0f54fafa67f7043_1_1000757_app1&path_type=self&from=1000757&neid=33367651&rev&aid=1&uid=1000757&nsid=759"
-    url = "https://pan.leuven-instruments.com:8884/v2/files/databox/?X-LENOVO-SESS-ID=d38f0cd797224544bcd949a8e357fbff_1_1000757_app1&path_type=self&from=1000757&neid=33367651&rev&aid=1&uid=1000757&nsid=759"
+    # url = "https://pan.leuven-instruments.com:8884/v2/files/databox/?X-LENOVO-SESS-ID=d38f0cd797224544bcd949a8e357fbff_1_1000757_app1&path_type=self&from=1000757&neid=33367651&rev&aid=1&uid=1000757&nsid=759"
 
+    url="https://pan.leuven-instruments.com:8884/v2/files/databox/?X-LENOVO-SESS-ID=3e34d90977544eb6ae9d6afed789af13_1_1000757_app1&path_type=self&from=1000757&neid=33367651&rev&aid=1&uid=1000757&nsid=759"
     paramMap = {
         'Interlock': {'startCol': 'D', 'endCol': 'R', 'actionIndex': 3, 'startRow': 5, 'endRow': 34, 'logicIndex': 37,
                         'limitIndex': 'B'},
