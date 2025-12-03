@@ -135,7 +135,14 @@ def parseExcel(excel_data_in_memory, paramMap,IO_List):
                         })
 
                 else:
-                    num_key = int(preffix[2:])
+                    try:
+                        if(preffix[0]=='S'):
+                            num_key = int(preffix[3:])
+                        else:
+                            num_key = int(preffix[2:])
+                    except:
+                        print(preffix)
+
                     xml_node.setdefault(num_key, []).append({
                         'addr': addr,
                         'name': name,
@@ -191,6 +198,9 @@ if __name__ == '__main__':
     # url="https://pan.leuven-instruments.com:8884/v2/files/databox/?X-LENOVO-SESS-ID=3e34d90977544eb6ae9d6afed789af13_1_1000757_app1&path_type=self&from=1000757&neid=33367651&rev&aid=1&uid=1000757&nsid=759"
 
     url="https://pan.leuven-instruments.com:8884/v2/files/databox/?X-LENOVO-SESS-ID=e485fdda62e241b8a5936aa6582fc12b_1_1000757_app1&path_type=self&from=1000757&neid=33367651&rev&aid=1&uid=1000757&nsid=759"
+    # url="https://pan.leuven-instruments.com:8884/v2/delivery/data/8648e15d3f484f5d87af6d8de584f532/?LBC=app1&token=&aid=1&neid=33914857&nsid=697&rec_log=true"
+    url = "https://pan.leuven-instruments.com:8884/v2/files/databox/?X-LENOVO-SESS-ID=3e34d90977544eb6ae9d6afed789af13_1_1000757_app1&path_type=self&from=1000757&neid=33367651&rev&aid=1&uid=1000757&nsid=759"
+
     '''
     解析Excel，分别读取DI，DO,AI,AO表
     paramMap：映射表，不同参数所在位置
